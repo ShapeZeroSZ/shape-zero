@@ -129,8 +129,9 @@ Each of these is reproducible from a script in this archive.
 - **A zero-parameter bench prediction.** Δω = −2cβ sin(k)·[1 + κA²] with κ
   β-independent to four digits. Reference implementation:
   `session/pinned_asymmetry_reference.py`.
-- **Colour and isospin are transverse halves** of one symmetric-space split of
-  su(3), residuals 10⁻¹⁵.
+- **su(3) = u(2) ⊕ m, a symmetric-space split**: u(2) acts within one quaternion
+  subalgebra; m is not a subalgebra, moves between them, and [m, m] ⊆ u(2); dim m = 4
+  = dim ℂP²; residuals 10⁻¹⁵. [**Corrected 2026-11-12:** formerly labelled "colour and isospin are transverse halves". The particle labels are withdrawn. In the Standard Model, weak isospin SU(2) is not a subgroup of colour SU(3): the two are commuting factors. A u(2) inside su(3) is the flavour-isospin pattern. The label also conflicted with this repository's own result that u(2) and u(3) arise at different node sizes (n = 2 and n = 3). The mathematics is unchanged (PROVENANCE §6ab).]
 - **All three gauge factors from one theorem.** Passivity gives u(n) for a node
   of n dimers, dimension n², verified n = 1…5. U(1), SU(2), SU(3) at node sizes
   1, 2, 3. **n = 3 is the role triad** — blocks of a Steiner triple system have

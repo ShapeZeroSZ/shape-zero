@@ -1794,6 +1794,33 @@ question asked whether "the role-coloring characterization of valid orientations
 correspondence as a research ask**. Question (b)'s closing sentence was removed with it. The census
 numbers themselves (16 of 128; 48 colourings, 3-to-1) are unchanged.
 
+## 6ab. "Colour and isospin are transverse halves" — particle labels withdrawn (2026-11-12)
+
+**Where.** README §5, AUDIT ("What is established"), C1S2 (the u(2)/m/su(3) table and the sentence
+after it).
+
+**What stays.** The mathematics:
+- su(3) = u(2) ⊕ m;
+- m is not a subalgebra, and [m, m] ⊆ u(2), so the split is a symmetric space;
+- dim m = 4 = dim ℂP²;
+- residuals 3.7×10⁻¹⁶ and 1.1×10⁻¹⁵ as stated in C1S2.
+
+**What was withdrawn.** The labels "isospin" for the u(2) and "colour" for su(3), and the reading
+"colour and isospin are transverse halves of one object, not independent factors needing a common
+container".
+
+**Why.**
+- In the Standard Model, weak isospin SU(2) is **not a subgroup** of colour SU(3). The two are
+  commuting, independent factors of SU(3) × SU(2) × U(1).
+- A u(2) sitting inside su(3) is the **flavour-isospin** pattern (as in SU(3)-flavour ⊃ SU(2)-isospin),
+  not the weak gauge factor.
+- The label also **conflicted with this repository's own result**: passivity gives u(n) at node size
+  n, so u(2) and u(3) arise at **different node sizes** (n = 2 and n = 3; README §5, "All three gauge
+  factors from one theorem"), not one inside the other.
+
+**Not changed here** (outside the three documents named): MODEL_SPEC's two ℂP² rows, which still
+call ℂP² "the colour–isospin coset".
+
 ## 7. Recurring failure modes
 
 Each has produced at least two errors in this programme.

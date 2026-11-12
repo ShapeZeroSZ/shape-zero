@@ -101,8 +101,8 @@ and used once. The standing rule: **search before writing a section, not after.*
   because so(1) = 0
 - **Odd-sector residual couplings forbidden outright**, r\* = 0, stable under a
   40× even background
-- **Colour and isospin as transverse halves** of one symmetric-space split,
-  residuals 10⁻¹⁵
+- **su(3) = u(2) ⊕ m as a symmetric-space split** ([m, m] ⊆ u(2), dim m = 4 = dim ℂP²),
+  residuals 10⁻¹⁵ [**Corrected 2026-11-12:** formerly labelled "colour and isospin are transverse halves". The particle labels are withdrawn. In the Standard Model, weak isospin SU(2) is not a subgroup of colour SU(3): the two are commuting factors. A u(2) inside su(3) is the flavour-isospin pattern. The label also conflicted with this repository's own result that u(2) and u(3) arise at different node sizes (n = 2 and n = 3). The mathematics is unchanged (PROVENANCE §6ab).]
 
 ## What is closed negatively
 
