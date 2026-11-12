@@ -119,9 +119,12 @@ Each of these is reproducible from a script in this archive.
   concentration 0.41 with 196 peaks at one section point and 0.998 with 7 peaks
   at another — regular and chaotic regions coexist at the same energy.
   (`session/d1_scope_limit.py`)
-- **q = 3** is the unique spatial dimension admitted by three intersecting
-  requirements: a centrifugal term must exist (q ≥ 2), it must beat the
-  attraction (q ≤ 3), and gravity must have local degrees of freedom (q ≥ 3).
+- **q = 3** — **forced conditionally, on a base existing, and using the premise
+  that gravity has local degrees of freedom** — is the unique spatial dimension
+  admitted by three intersecting requirements: a centrifugal term must exist
+  (q ≥ 2), it must beat the attraction (q ≤ 3), and gravity must have local
+  degrees of freedom (q ≥ 3). [2026-11-12: status made explicit, matching
+  PREMISE_LEDGER C5 and §9 below ("Does a base exist?").]
 - **A hierarchy mechanism exists at D1.** Convergent denominators grow as φⁿ
   (measured growth ratio 1.618), and Greene residues fall **403,000×** from
   q = 2 to q = 21 — faster than exponential. Calibrated: K_c descends to 1.035
