@@ -45,6 +45,7 @@ rtol 10⁻⁹, T = 900, weighted phase regression).
 | first | 44.891° | **14.987°** where theory says 0 | uninterpretable |
 | corrected control | 65.876° | **36.43°** with different strengths | still failing |
 | **current** | **65.12°** vs **64.97°** predicted | **0.0137°** | **passes** |
+| **readout corrected 2026-11-12** (t = 300; §6z) | **65.11°** (65.1124°) vs **64.97°** predicted | **0.0001°** | **passes, at every gap tested** |
 
 **Four defects, found in sequence, each isolated by a test that could fail:**
 
@@ -58,7 +59,7 @@ rtol 10⁻⁹, T = 900, weighted phase regression).
    7.6°.
 4. **Inter-segment propagation** — the prediction has no free-evolution operator
    between segments. At a 60-site gap the Abelian control reads 62°; at 40 sites
-   29°; **at 20 sites 0.0169°.** Residuals scale with the gap.
+   29°; **at 20 sites 0.0169°.** Residuals scale with the gap. [**CORRECTED 2026-11-12 (§6z):** this diagnosis is wrong. The control failed at wider gaps because the packet had not cleared the second segment by the readout at t = 180; read at t = 300 the control is 0.0001° (gap 20), 0.0002° (gap 30) and 0.0004° (gap 40). The result does not depend on the gap once the readout is late enough, and the gap need not be short.]
 
 **The first "control" could not fail** — it ran the identical spec twice, so
 0.0000° was a determinism check, not a commutativity check. A real control needs
@@ -1721,6 +1722,55 @@ Five tests, each with predictions committed before its runs. All scripts and out
 power as 2/p. So the P9 choice is measurable in a realisation: 2/3 for (A′), 1/2 for a smooth force
 such as a pendulum's, whose leading nonlinear term is quartic. The factor does not depend on the
 term's sign.
+
+## 6z. The u(3) platform benchmark: the gap diagnosis was a readout-timing error (2026-11-12)
+
+**Script:** `04_scripts/platform/phi_gauge_u3_working.py`. Readout moved from t = 180 to t = 300; the
+script was re-run (`shape_zero_tests/phi_gauge_u3_working_output_t300.txt`, with a gap scan).
+
+**The old diagnosis** (§2 item 4; MODEL_SPEC §7 "Step 8 is not cosmetic"; the script's header):
+the Abelian control grew with the inter-segment gap (0.0169° at 20 sites, 29° at 40, 62° at 60) because
+"the prediction has no free-evolution operator between segments". So the gap was set to 20 sites and
+recorded as a requirement: "the inter-segment gap must be short".
+
+**Why it was wrong.**
+- A segment-free stretch of lattice acts identically on every internal component. So the missing
+  free-evolution operator cannot move the Bloch vector, and the gap cannot matter by itself.
+- What the gap changes is when the packet clears the second segment. The packet starts at site 20
+  with v_g ≈ 0.482. At t = 180 its centre is at about site 107, so at the wider gaps its trailing part
+  is still inside the second segment when the state is read.
+- Corrected control (same axis, strengths 0.15/0.10, both orders) at κ = 0.5:
+
+  | gap | control, t = 180 | control, t = 300 | ordering split, t = 300 |
+  |---|---|---|---|
+  | 20 | 0.0137° | **0.0001°** | 65.1124° |
+  | 30 | 1.137° | **0.0002°** | 65.1125° |
+  | 40 | 36.21° | **0.0004°** | 65.1122° |
+
+- The result is gap-independent once the readout is late enough.
+
+**Corrected record at t = 300, gap 20:**
+- Abelian control 0.0001°.
+- sim vs prediction: 0.2831° / 0.2831° commuting, 0.5996° / 0.5996° non-commuting.
+- Ordering splitting **65.1124° measured, 64.9712° predicted** (formerly 65.1166° / 64.9712°, "65.12°").
+- Drift 5×10⁻⁷.
+- The 62° (gap 60) and 29° (gap 40) values are kept as recorded; they were not re-run.
+
+**How it was caught.**
+- The correction (packet not cleared at t = 180) came in a review on 2026-11-12.
+- It was confirmed here by re-running the script at both readout times and three gaps (table above).
+- The same trap had already been found and fixed in `model.py`'s gate 7, which reads only after
+  every segment window holds < 10⁻⁶ of the packet (MODEL_SPEC §3 and §4d.1, trap 6). The platform
+  script kept its fixed readout time, and its "gap must be short" explanation was never tested
+  against a later readout.
+
+**The recurring failure mode.** A fixed readout time silently assumes the packet has left every
+coupling region; with a fixed time, changing the geometry changes what is being read.
+
+**Documents updated** with dated notes, old numbers kept: README §5, MODEL_SPEC (§3: the recorded-results
+list, the "Not re-run" list and the §6b-label notes; §6b rows 7–8; §7 table and "Step 8"), INPUT_LEDGER §2b2, PREMISE_LEDGER C25,
+§2 above. `model.py`'s and the archived models' module docstrings still carry the old "65.12° vs
+64.97°" line (code comments, not documents; unchanged).
 
 ## 7. Recurring failure modes
 

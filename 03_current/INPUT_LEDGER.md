@@ -186,6 +186,7 @@ at 20-site separation:
 | non-commuting sim vs prediction | 0.61°, 0.57° |
 | **ordering splitting** | **65.12° measured, 64.97° predicted** |
 | energy drift | 10⁻⁷ throughout |
+| **corrected readout, 2026-11-12** (t = 300, any gap tested) | Abelian control **0.0001°** (gap 20), 0.0004° (gap 40); sim vs prediction 0.2831°, 0.2831° (commuting) and 0.5996°, 0.5996° (non-commuting); splitting **65.1124° measured, 64.9712° predicted**; drift 5×10⁻⁷ — the table above was read at t = 180, before the packet had cleared (PROVENANCE §6z) |
 
 Same footing as the u(2) benchmark (59.86° vs 59.84°). [Both benchmarks are at
 κ = 0.5 (platform scripts) — superseded by the change of operating point

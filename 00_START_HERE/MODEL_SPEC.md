@@ -667,7 +667,7 @@ chosen at short wavelength:
   open-channel values (0.0762 → 0.1278, 0.0699 → 0.1165) — all would be closed-channel,
   ∝ g; the status line "CHOSEN at short" (becomes derived); `shape_zero_tests/README.md`'s
   kscan instrument check (π/2 ratio 0.0883); the gate tables' chirality purity 0.9834
-  and ordering splittings (101.12/100.80, 59.86/59.84, 65.12/64.97, and the
+  and ordering splittings (101.12/100.80, 59.86/59.84, 65.12/64.97 [2026-11-12: 65.11/64.97 at the corrected readout, PROVENANCE §6z], and the
   `INPUT_LEDGER.md` benchmark rows); the `gate7_readout.py` clearing values (105.89°, …)
   and `q3_gate.py` values (κ enters through ω and v_g; not re-run); the P-3
   simulation instance **C = −0.0896 → −0.0491** at κ\* (same formula,
@@ -806,7 +806,7 @@ and the operating point κ = κ\*.**
   evolution too, so not from the segments — plausibly the u² term, not investigated),
   and 0.98829 / 0.98715 on the carrier readout, constant in time.
 - **Not re-run:** the platform benchmarks at κ = 0.5 (`04_scripts/platform/`: the u(2)
-  59.86° / 59.84° and u(3) 65.12° / 64.97° orderings, `INPUT_LEDGER.md` §3), and
+  59.86° / 59.84° and u(3) 65.12° / 64.97° orderings, `INPUT_LEDGER.md` §3) [2026-11-12: the u(3) benchmark was re-run at κ = 0.5 with its readout moved to t = 300 — 65.11° / 64.97°, control 0.0001° (PROVENANCE §6z)], and
   `grid.py`, `checks.py`, `resid.py` (§4, §5 of `shape_zero_tests/README.md`). They
   stand as κ = 0.5 records.
 
@@ -3120,8 +3120,8 @@ three scripts with three node types. Run it:
 | 5 n=1 asymmetry, measured | **0.100003** vs −2cβ sin k = 0.100000 |
 | 6 κ and the β-collapse | **κ = 0.0798 ± 0.00089** across a tenfold β range — RETRACTED (swapped seeding, §5); corrected −0.0184 ± 0.00033 |
 | 7 u(2) ordering | sim-vs-pred **0.285°, 0.165°**; splitting 101.12 measured, 100.80 predicted |
-| 7 u(3) ordering | sim-vs-pred **0.615°, 0.566°**; splitting **65.1166** measured, **64.9712** predicted [**LABEL CORRECTED 2026-09-25:** these numbers are the **platform benchmark** `04_scripts/platform/phi_gauge_u3_working.py` (κ = 0.5, N = 200, segments 60/80, equal strengths 0.15), which reproduces them exactly (`shape_zero_tests/phi_gauge_u3_working_output.txt`: 0.6147°, 0.5658°, 65.1166°, 64.9712°) — **not `model.py`'s gate 7**, whose u(3) line at κ = 0.5 was split 117.92° measured, 118.29° predicted, per-order 0.44° / 0.29° (`shape_zero_tests/jcompat_gates_k0.5.txt`)] |
-| 8 Abelian control | **0.0169°** where theory says 0 [**LABEL CORRECTED 2026-09-25:** 0.0169° is the **platform script's** Abelian control (`04_scripts/platform/phi_gauge_u3_working.py`, "run-vs-run splitting", u(3), κ = 0.5), not `model.py`'s gate 8, which read **0.0164°** at κ = 0.5 with the carrier launch (`shape_zero_tests/jcompat_gates_k0.5.txt`). With the per-mode launch now in gate 8, `model.py` reads 0.0169° at κ = 0.5 — equal to the platform's by coincidence — and 0.0498° at κ\*] |
+| 7 u(3) ordering | sim-vs-pred **0.615°, 0.566°**; splitting **65.1166** measured, **64.9712** predicted [**LABEL CORRECTED 2026-09-25:** these numbers are the **platform benchmark** `04_scripts/platform/phi_gauge_u3_working.py` (κ = 0.5, N = 200, segments 60/80, equal strengths 0.15), which reproduces them exactly (`shape_zero_tests/phi_gauge_u3_working_output.txt`: 0.6147°, 0.5658°, 65.1166°, 64.9712°) — **not `model.py`'s gate 7**, whose u(3) line at κ = 0.5 was split 117.92° measured, 118.29° predicted, per-order 0.44° / 0.29° (`shape_zero_tests/jcompat_gates_k0.5.txt`)] [**CORRECTED 2026-11-12:** read at t = 180, before the packet had cleared the second segment; at t = 300 the script gives splitting **65.11°** (65.1124°) against 64.9712° predicted, Abelian control **0.0001°**, independent of the inter-segment gap (PROVENANCE §6z); sim-vs-pred 0.5996° / 0.5996°] |
+| 8 Abelian control | **0.0169°** where theory says 0 [**2026-11-12:** at the platform script's corrected readout (t = 300) this run-vs-run value is 0.0002° and the corrected control 0.0001° (PROVENANCE §6z)] [**LABEL CORRECTED 2026-09-25:** 0.0169° is the **platform script's** Abelian control (`04_scripts/platform/phi_gauge_u3_working.py`, "run-vs-run splitting", u(3), κ = 0.5), not `model.py`'s gate 8, which read **0.0164°** at κ = 0.5 with the carrier launch (`shape_zero_tests/jcompat_gates_k0.5.txt`). With the per-mode launch now in gate 8, `model.py` reads 0.0169° at κ = 0.5 — equal to the platform's by coincidence — and 0.0498° at κ\*] |
 | residual sector | present, C_r = 0 by default, inert to 4.5×10⁻¹⁹ |
 
 [The gate values above are at κ = 0.5 — superseded by the change of operating point (2026-09-25), not retracted. At κ\* (`model.py`
@@ -3181,13 +3181,13 @@ That is now a concrete edit rather than an open design question.
 | 4 | n = 1 velocity coupling | Δω = −2cβ sin k reproduced |
 | 5 | nonlinear regime | κ = 0.0799 reproduced, β-collapse holds — κ RETRACTED (§5); gate now reports −0.0184, collapse still holds |
 | 6 | n = 2 nodes, Pauli W | ordering 59.86° vs 59.84° |
-| 7 | n = 3 nodes, Gell-Mann W | ordering 65.12° vs 64.97°, control ~0 |
-| 8 | segments at ≤ 20-site separation | Abelian control 0.0137° |
+| 7 | n = 3 nodes, Gell-Mann W | ordering 65.12° vs 64.97°, control ~0 [2026-11-12: 65.11° vs 64.97° at t = 300] |
+| 8 | segments at ≤ 20-site separation | Abelian control 0.0137° [**CORRECTED 2026-11-12:** the separation is not the condition — the readout time is; at t = 300 the control is 0.0001–0.0004° at gaps 20–40 (PROVENANCE §6z)] |
 
 [Rows 3, 6–8 were done at κ = 0.5 — superseded by the change of operating point (2026-09-25), not retracted; values at κ\* in §3, "ADOPTED".]
 
 **Step 8 is not cosmetic.** The prediction has no free-evolution operator between
-segments; at a 60-site gap the Abelian control reads 62° where theory says 0.
+segments; at a 60-site gap the Abelian control reads 62° where theory says 0. [**CORRECTED 2026-11-12:** wrong diagnosis. A segment-free stretch of lattice acts identically on every internal component, so the prediction needs no free-evolution operator; the wide-gap failures came from reading at t = 180, before the packet had cleared the second segment. At t = 300 the control is 0.0001° (gap 20), 0.0002° (gap 30), 0.0004° (gap 40) (PROVENANCE §6z).]
 
 ---
 

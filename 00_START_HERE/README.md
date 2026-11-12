@@ -136,7 +136,7 @@ Each of these is reproducible from a script in this archive.
   1, 2, 3. **n = 3 is the role triad** — blocks of a Steiner triple system have
   cardinality three because there are three roles, and the node carries one
   block. u(3) is dynamically measured: ordering splitting 65.12° against 64.97°
-  predicted, Abelian control 0.0169°.
+  predicted, Abelian control 0.0169°. [**CORRECTED 2026-11-12:** read at t = 180, before the packet had cleared the second segment; at t = 300 the script gives splitting **65.11°** (65.1124°) against 64.9712° predicted, Abelian control **0.0001°**, independent of the inter-segment gap (PROVENANCE §6z)]
 
 ## 6. What is superseded — READ BEFORE TRUSTING ANY DOCUMENT
 
