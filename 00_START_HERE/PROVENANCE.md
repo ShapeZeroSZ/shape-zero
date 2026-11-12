@@ -1772,6 +1772,28 @@ list, the "Not re-run" list and the §6b-label notes; §6b rows 7–8; §7 table
 §2 above. `model.py`'s and the archived models' module docstrings still carry the old "65.12° vs
 64.97°" line (code comments, not documents; unchanged).
 
+## 6aa. The octonion cover note's "theorem awaiting proof" withdrawn (2026-11-12)
+
+`01_source/cover_notes/octonion_program.md`, Addendum 2.
+
+**The original text** called the 48/48 role-colouring census "a numerically established theorem
+awaiting proof": of 128 Fano-line orientations exactly 16 give valid normed algebras, and all 48
+proper role colourings induce valid octonion multiplications, 3-to-1 onto those 16. Its closing
+question asked whether "the role-coloring characterization of valid orientations" is known.
+
+**Why it was wrong to present it so.**
+- **The 16-of-128 count is classical.** There are 480 octonion multiplication tables: 30 labellings
+  of the Fano plane on seven points (7!/168), times 16 valid orientations each.
+- **Its structure is elementary.** Negating one basis element reverses the orientation of the three
+  lines through that point. So the valid orientations form a coset of the GF(2) span of the seven
+  point-stars, a 16-element subspace (checked: the span has exactly 16 elements).
+- **The role-colouring correspondence** is plausibly forced by how proper role colourings are
+  constructed. It does not stand as an open theorem.
+
+**Change.** Addendum 2 now states the classical count and the coset structure, and **withdraws the
+correspondence as a research ask**. Question (b)'s closing sentence was removed with it. The census
+numbers themselves (16 of 128; 48 colourings, 3-to-1) are unchanged.
+
 ## 7. Recurring failure modes
 
 Each has produced at least two errors in this programme.

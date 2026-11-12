@@ -16,14 +16,19 @@ octonions admit any dynamical realization at all? (2) is there a known
 reason the combinatorial and algebraic roads must meet at PG(2,2)?
 (3) does Im(𝕆) = ℝ⁷ play a shadow role analogous to Im(ℍ) = ℝ³?
 
-**Addendum 2 (D8 attempt, `z1_d8_attempt.py`):** we report a numerically
-established theorem awaiting proof: of the 128 orientation assignments of
-the standard Fano lines, exactly 16 yield valid normed algebras; ALL 48
-proper role colorings (role-complete, role-minimal — s3_roles.py) induce
-valid octonion multiplications, bijecting 3-to-1 with those 16. The role
-structure IS an octonion orientation. Also measured: exact Clifford
+**Addendum 2 (D8 attempt, `z1_d8_attempt.py`):** of the 128 orientation
+assignments of the standard Fano lines, exactly 16 yield valid normed
+algebras. That count is classical: there are 480 = 30 × 16 octonion
+multiplication tables, 30 labellings of the Fano plane times 16 valid
+orientations each. The valid orientations form a coset of the GF(2) span of
+the point-stars, because negating a basis element reverses the three lines
+through that point, and the seven point-stars span a 16-element subspace.
+All 48 proper role colorings (role-complete, role-minimal — s3_roles.py)
+induce valid octonion multiplications, 3-to-1 onto those 16. That
+correspondence is plausibly forced by how the role colorings are built,
+and it is **withdrawn as a research ask** (corrected 2026-11-12;
+`00_START_HERE/PROVENANCE.md` §6aa). Also measured: exact Clifford
 relations for the pulse generators; the 21-dim holonomy sector partitioned
 by Fano lines (3 pairs each); and the triadic-closure transport identity
 L_aL_b = ±L_c with exact Z2 grading (coherent on the line's quaternionic
-plane, anti-coherent on the complement). Question (b) is now sharpest: is
-the role-coloring characterization of valid orientations known?
+plane, anti-coherent on the complement).
