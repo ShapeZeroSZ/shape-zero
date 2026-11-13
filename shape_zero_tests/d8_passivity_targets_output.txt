@@ -1,0 +1,15 @@
+checks: |xy| - |x||y| = 8.9e-16;  |J^2 + 1| = 0.0e+00;  |J + J^T| = 0.0e+00
+1. symmetric 8x8 (passivity alone):                        dim 36
+2. symmetric, commuting with J = L_e1:                     dim 16
+3. ... and commuting with the projector onto span{1, e1}:  dim 10
+4. |[R_e1, L_e1]| = 0.0000   |[R_e1, L_e2]| = 4.0000   (Frobenius)
+   min over b = 2..7 of |[R_e1, L_eb]| = 4.0000   (zero only for b parallel to e1 or 1)
+5. u(4) = antisymmetric, commuting with J:                 dim 16
+   g2 = Der(O), nullspace of D(xy) = D(x)y + xD(y):        dim 14
+   max |D + D^T| over the g2 basis: 6.7e-15 (derivations are antisymmetric)
+   rank of the stacked bases 22  ->  dim (u(4) ∩ g2) = 8
+   stabiliser of e1 in g2 (D e1 = 0): dim 8;  max |[D, J]| on it 1.9e-15
+   on it: max |D restricted to span{1, e1}| 6.2e-16;  max |tr(J D)| on C^3 1.8e-16  ->  su(3), dim 8
+6. scope -- dim (u(4)_J ∩ g2) for other complex structures J:
+   J = R_e1 (right multiplication): dim u(4)_J 16, intersection 8
+   J = model.py's block J (pairs (0,1),(2,3),(4,5),(6,7)) in this basis: dim u(4)_J 16, intersection 3

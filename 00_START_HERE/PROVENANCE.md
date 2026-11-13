@@ -1821,6 +1821,52 @@ container".
 **Not changed here** (outside the three documents named): MODEL_SPEC's two ℂP² rows, which still
 call ℂP² "the colour–isospin coset".
 
+## 6ac. Passivity plus J at D8 contains no G₂ action, only its su(3) part (2026-11-13)
+
+**Script:** `04_scripts/session/d8_passivity_targets.py` (output:
+`shape_zero_tests/d8_passivity_targets_output.txt`). Octonions from the lines (1,2,4), (2,3,5),
+(3,4,6), (4,5,7), (5,6,1), (6,7,2), (7,1,3); J = L_e1. Every value below was run and confirmed
+before being written here.
+
+**Recorded values re-derived** (MODEL_SPEC §3, "Second route, agreeing"; §9, the D8 two-generator row):
+
+| quantity | value |
+|---|---|
+| symmetric 8×8 (passivity alone) | dimension **36** |
+| symmetric, commuting with J | dimension **16** |
+| also commuting with the projector onto span{1, e₁} | dimension **10** |
+| ‖[R_e1, L_e1]‖ (Frobenius) | **0** |
+| ‖[R_e1, L_e2]‖, and for every e_b with b = 2…7 | **4.0** |
+
+**New result.**
+- The transport algebra of the J-compatible class is u(4): the antisymmetric 8×8 matrices commuting
+  with J, dimension **16**.
+- The derivation algebra of the octonions is g₂: the nullspace of D(xy) = D(x)y + xD(y), dimension
+  **14**.
+- Their intersection has dimension exactly **8** (rank of the stacked bases: 22 = 16 + 14 − 8).
+- The intersection is **su(3), the stabiliser in G₂ of the unit defining J**. Reason:
+  [D, L_e1] = L_(D e1), so a derivation commutes with J exactly when it fixes e₁. Checked: the
+  stabiliser has dimension 8, commutes with J to 1.9×10⁻¹⁵, annihilates span{1, e₁}, and acts on
+  ℂ³ = span{e₂…e₇} with zero complex trace.
+
+**Consequences.**
+- Passivity plus J-compatibility contains **no G₂ action**, only its su(3) part.
+- Imposing J-compatibility at D8 is **the same act as selecting a unit**. So the u(3) factor follows
+  from the J premise and needs no separate unit choice.
+- The lattice **cannot carry the full octonionic structure** while J-compatibility holds.
+
+**Scope (checked, not asked for).** The second and third statements assume J is multiplication by a
+unit.
+- J = R_e1 gives the same intersection, dimension 8.
+- `model.py`'s block J, written in this script's labelling of the units, is not an octonionic
+  multiplication, and its intersection with g₂ has dimension **3**. This agrees with the §9 row's
+  finding that 𝕁 is not an octonionic multiplication "in the model's present identification" (an
+  unrecorded labelling choice).
+- So "no G₂ action" holds in every case tested. "J-compatibility = selecting a unit" holds when J is
+  identified with multiplication by a unit, which the present model identification does not do.
+
+**Status of Phase 2.1** (BUILD_CHECKLIST): answered, by target — README §9, AUDIT, BUILD_CHECKLIST 2.1.
+
 ## 7. Recurring failure modes
 
 Each has produced at least two errors in this programme.
