@@ -92,7 +92,21 @@ say so rather than paper over it.
 
 ### 2.1 The octonionic analogue of antisymmetric velocity coupling
 - [ ] Write down the D8 inter-node term
-- [ ] **Verify passivity still forces the right structure at D8**
+- [x] **Verify passivity still forces the right structure at D8** — **ANSWERED
+      (status corrected 2026-11-13): the answer depends on the target.**
+
+| target | status |
+|---|---|
+| u(n) at the D8 node size, u(4) | **met**, only with J-compatibility imposed (passivity alone gives all symmetric 8×8 matrices, dimension 36; with J, 16) |
+| u(1) ⊕ u(3) after selecting a unit | **met** (dimension 10 = 1 + 9) |
+| the D8 rung's own two-generator flow, ψ̇ = ψa + bψ | **fails**: exact J-compatibility forbids the second generator, [R_a, L_b] = 0 only for b ∥ a |
+| a G₂ action on the node | **fails**: u(4) ∩ g₂ = su(3), dimension 8 — passivity plus J contains only the su(3) part of G₂ (PROVENANCE §6ac) |
+
+Sources: `MODEL_SPEC.md` §3, "Second route, agreeing", and §9, the row "the D8 two-generator flow is not realised in the lattice"; `04_scripts/session/d8_passivity_targets.py`.
+
+**The open question that replaces this item:** Can J-compatibility be derived, or weakened to admit a second generator? It is a premise (`ERRATUM_Theorem_6.1` point 3), and it is what excludes both the D8 two-generator flow and G₂ from the lattice.
+
+*The original text of this item, kept:*
 
 **This can fail and it is the most informative item on the list.** At D4,
 passivity forces the coupling matrix skew, hence u(2) — that is a derived result
@@ -186,4 +200,7 @@ session that produced this list was an instrument failure, and the two most
 serious reached documents intended for other people.
 
 Phase 2.1 is the item most likely to fail, and failing early is worth more than a
-model built on an unverified coupling.
+model built on an unverified coupling. [**2026-11-13:** Phase 2.1 is answered, by target
+(table in §2.1): the u(4) and u(1) ⊕ u(3) targets are met with J-compatibility imposed; the D8
+two-generator flow and a G₂ action fail. What it leaves open is whether J-compatibility can be
+derived, or weakened to admit a second generator.]

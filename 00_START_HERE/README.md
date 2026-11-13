@@ -191,8 +191,20 @@ document intended for other people.
 
 - **Does a base exist?** C1S2 §§1–3 are conditional on it. This is the largest
   open question in the program.
-- **Does passivity still force the right structure at D8?** Unverified, and it is
-  Phase 2.1 of the build checklist — the item most likely to fail.
+- ~~**Does passivity still force the right structure at D8?** Unverified, and it is
+  Phase 2.1 of the build checklist — the item most likely to fail.~~
+  [**ANSWERED — status corrected 2026-11-13.** Phase 2.1 is answered, and the answer
+  depends on the target:
+
+  | target | status |
+  |---|---|
+  | u(n) at the D8 node size, u(4) | **met**, only with J-compatibility imposed (passivity alone gives all symmetric 8×8 matrices, dimension 36; with J, 16) |
+  | u(1) ⊕ u(3) after selecting a unit | **met** (dimension 10 = 1 + 9) |
+  | the D8 rung's own two-generator flow, ψ̇ = ψa + bψ | **fails**: exact J-compatibility forbids the second generator, [R_a, L_b] = 0 only for b ∥ a |
+  | a G₂ action on the node | **fails**: u(4) ∩ g₂ = su(3), dimension 8 — passivity plus J contains only the su(3) part of G₂ (PROVENANCE §6ac) |
+
+  Sources: `MODEL_SPEC.md` §3, "Second route, agreeing", and §9, the row "the D8 two-generator flow is not realised in the lattice"; `04_scripts/session/d8_passivity_targets.py`.]
+- **Can J-compatibility be derived, or weakened to admit a second generator?** It is a premise (`ERRATUM_Theorem_6.1` point 3), and it is what excludes both the D8 two-generator flow and G₂ from the lattice. (This replaces Phase 2.1 as the open question.)
 - **Is the reduced Laplacian construction new?** Searched, not located, weak
   evidence either way.
 - **Three untested hierarchy mechanisms** — rarity weights, thermodynamic
