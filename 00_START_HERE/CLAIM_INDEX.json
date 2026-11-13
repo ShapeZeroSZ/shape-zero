@@ -10441,6 +10441,18 @@
   },
   {
    "file": "./00_START_HERE/MODEL_SPEC.md",
+   "line": 1237,
+   "section": "4b.1 The coupling form \u2014 determined, not chosen",
+   "text": "| **reduces correctly at B = 0** | there the state *is* octonionic, so the term becomes the existing D8 structure [**CORRECTED 2026-11-13:** this overstates it. At B = 0 the term is L_g alone, **one generator**. That is ",
+   "numbers": [
+    "2026",
+    "11",
+    "13"
+   ],
+   "status": []
+  },
+  {
+   "file": "./00_START_HERE/MODEL_SPEC.md",
    "line": 1247,
    "section": "4b.1 The coupling form \u2014 determined, not chosen",
    "text": "**velocity**, F\u00b7v = 2.2\u00d710\u207b\u00b9\u2075, which is the same mechanism as the D4 gyroscopic",
@@ -17156,9 +17168,15 @@
     "26",
     "2026",
     "09",
-    "26"
+    "26",
+    "2026",
+    "11",
+    "13"
    ],
-   "status": []
+   "status": [
+    "OPEN",
+    "VERIFIED"
+   ]
   },
   {
    "file": "./00_START_HERE/MODEL_SPEC.md",
@@ -23768,7 +23786,95 @@
   },
   {
    "file": "./00_START_HERE/PROVENANCE.md",
-   "line": 1829,
+   "line": 1824,
+   "section": "6ac. Passivity plus J at D8 contains no G\u2082 action, only its su(3) part (2026-11-13)",
+   "text": "## 6ac. Passivity plus J at D8 contains no G\u2082 action, only its su(3) part (2026-11-13)",
+   "numbers": [
+    "2026",
+    "11",
+    "13"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./00_START_HERE/PROVENANCE.md",
+   "line": 1835,
+   "section": "6ac. Passivity plus J at D8 contains no G\u2082 action, only its su(3) part (2026-11-13)",
+   "text": "| symmetric 8\u00d78 (passivity alone) | dimension **36** |",
+   "numbers": [
+    "36"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./00_START_HERE/PROVENANCE.md",
+   "line": 1836,
+   "section": "6ac. Passivity plus J at D8 contains no G\u2082 action, only its su(3) part (2026-11-13)",
+   "text": "| symmetric, commuting with J | dimension **16** |",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./00_START_HERE/PROVENANCE.md",
+   "line": 1837,
+   "section": "6ac. Passivity plus J at D8 contains no G\u2082 action, only its su(3) part (2026-11-13)",
+   "text": "| also commuting with the projector onto span{1, e\u2081} | dimension **10** |",
+   "numbers": [
+    "10"
+   ],
+   "status": []
+  },
+  {
+   "file": "./00_START_HERE/PROVENANCE.md",
+   "line": 1843,
+   "section": "6ac. Passivity plus J at D8 contains no G\u2082 action, only its su(3) part (2026-11-13)",
+   "text": "with J, dimension **16**.",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./00_START_HERE/PROVENANCE.md",
+   "line": 1845,
+   "section": "6ac. Passivity plus J at D8 contains no G\u2082 action, only its su(3) part (2026-11-13)",
+   "text": "**14**.",
+   "numbers": [
+    "14"
+   ],
+   "status": []
+  },
+  {
+   "file": "./00_START_HERE/PROVENANCE.md",
+   "line": 1846,
+   "section": "6ac. Passivity plus J at D8 contains no G\u2082 action, only its su(3) part (2026-11-13)",
+   "text": "- Their intersection has dimension exactly **8** (rank of the stacked bases: 22 = 16 + 14 \u2212 8).",
+   "numbers": [
+    "22",
+    "16",
+    "14"
+   ],
+   "status": []
+  },
+  {
+   "file": "./00_START_HERE/PROVENANCE.md",
+   "line": 1849,
+   "section": "6ac. Passivity plus J at D8 contains no G\u2082 action, only its su(3) part (2026-11-13)",
+   "text": "stabiliser has dimension 8, commutes with J to 1.9\u00d710\u207b\u00b9\u2075, annihilates span{1, e\u2081}, and acts on",
+   "numbers": [
+    "10"
+   ],
+   "status": []
+  },
+  {
+   "file": "./00_START_HERE/PROVENANCE.md",
+   "line": 1875,
    "section": "7. Recurring failure modes",
    "text": "2. **An uncalibrated instrument.** \u2192 \u03ba = 0.0305; four estimator failures in one",
    "numbers": [
@@ -23780,7 +23886,7 @@
   },
   {
    "file": "./00_START_HERE/PROVENANCE.md",
-   "line": 1836,
+   "line": 1882,
    "section": "7. Recurring failure modes",
    "text": "5. **A relative-only rank threshold.** \u2192 rank 67 against a true 22; spurious",
    "numbers": [
@@ -24058,7 +24164,41 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 206,
+   "line": 196,
+   "section": "9. What is open",
+   "text": "[**ANSWERED \u2014 status corrected 2026-11-13.** Phase 2.1 is answered, and the answer",
+   "numbers": [
+    "2026",
+    "11"
+   ],
+   "status": []
+  },
+  {
+   "file": "./00_START_HERE/README.md",
+   "line": 201,
+   "section": "9. What is open",
+   "text": "| u(n) at the D8 node size, u(4) | **met**, only with J-compatibility imposed (passivity alone gives all symmetric 8\u00d78 matrices, dimension 36; with J, 16) |",
+   "numbers": [
+    "36",
+    "16"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./00_START_HERE/README.md",
+   "line": 202,
+   "section": "9. What is open",
+   "text": "| u(1) \u2295 u(3) after selecting a unit | **met** (dimension 10 = 1 + 9) |",
+   "numbers": [
+    "10"
+   ],
+   "status": []
+  },
+  {
+   "file": "./00_START_HERE/README.md",
+   "line": 218,
    "section": "10. What is closed, negatively",
    "text": "- **Nekhoroshev** \u2014 practically inaccessible. A GPU run of ~4,455 s per family",
    "numbers": [
@@ -24163,7 +24303,42 @@
   },
   {
    "file": "./03_current/BUILD_CHECKLIST.md",
-   "line": 144,
+   "line": 96,
+   "section": "2.1 The octonionic analogue of antisymmetric velocity coupling",
+   "text": "(status corrected 2026-11-13): the answer depends on the target.**",
+   "numbers": [
+    "2026",
+    "11",
+    "13"
+   ],
+   "status": []
+  },
+  {
+   "file": "./03_current/BUILD_CHECKLIST.md",
+   "line": 100,
+   "section": "2.1 The octonionic analogue of antisymmetric velocity coupling",
+   "text": "| u(n) at the D8 node size, u(4) | **met**, only with J-compatibility imposed (passivity alone gives all symmetric 8\u00d78 matrices, dimension 36; with J, 16) |",
+   "numbers": [
+    "36",
+    "16"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./03_current/BUILD_CHECKLIST.md",
+   "line": 101,
+   "section": "2.1 The octonionic analogue of antisymmetric velocity coupling",
+   "text": "| u(1) \u2295 u(3) after selecting a unit | **met** (dimension 10 = 1 + 9) |",
+   "numbers": [
+    "10"
+   ],
+   "status": []
+  },
+  {
+   "file": "./03_current/BUILD_CHECKLIST.md",
+   "line": 158,
    "section": "4.1 Reproduce what is already verified",
    "text": "- [ ] Pinned asymmetry with \u03ba = 0.0799 (phase-regression estimator, \u03b2-sweep) [RETRACTED \u2192 \u22120.0184 \u00b1 0.00033, PROVENANCE \u00a76o]",
    "numbers": [
@@ -24177,7 +24352,7 @@
   },
   {
    "file": "./03_current/BUILD_CHECKLIST.md",
-   "line": 146,
+   "line": 160,
    "section": "4.1 Reproduce what is already verified",
    "text": "- [ ] D8 flow: one frequency parameter-free, two generic, all 14 terms",
    "numbers": [
@@ -24187,7 +24362,7 @@
   },
   {
    "file": "./03_current/BUILD_CHECKLIST.md",
-   "line": 174,
+   "line": 188,
    "section": "Not on this list, deliberately",
    "text": "3.3\u00d710\u207b\u00b9\u2076 from either side and exactly 0.00e+00 for the isometry at D64, D256",
    "numbers": [
@@ -24195,6 +24370,20 @@
     "0.00e+00"
    ],
    "status": []
+  },
+  {
+   "file": "./03_current/BUILD_CHECKLIST.md",
+   "line": 203,
+   "section": "Order of work",
+   "text": "model built on an unverified coupling. [**2026-11-13:** Phase 2.1 is answered, by target",
+   "numbers": [
+    "2026",
+    "11",
+    "13"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
   },
   {
    "file": "./03_current/C1S2.md",
@@ -35307,6 +35496,15 @@
    "docstring": " d1_scope_limit.py \u2014 where Lemma 2.1 stops holding  WHY THIS EXISTS. A Henon-Heiles result establishing a scope limit on D1 was computed in an earlier session, reported in conversation, and never writ"
   },
   {
+   "file": "./04_scripts/session/d8_passivity_targets.py",
+   "lines": 130,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " d8_passivity_targets.py -- Phase 2.1 (BUILD_CHECKLIST): what passivity forces at D8, by target.  Octonions from the lines (1,2,4),(2,3,5),(3,4,6),(4,5,7),(5,6,1),(6,7,2),(7,1,3), with e_a e_b = e_c c"
+  },
+  {
    "file": "./04_scripts/session/dimensions.py",
    "lines": 115,
    "banner": false,
@@ -36739,7 +36937,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 2879,
-  "scripts": 213
+  "doc_claims": 2895,
+  "scripts": 214
  }
 }
