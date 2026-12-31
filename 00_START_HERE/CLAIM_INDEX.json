@@ -2861,6 +2861,28 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 839,
+   "section": "The cross with a longer upright (2026-12-31)",
+   "text": "## The cross with a longer upright (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 859,
+   "section": "The cross with a longer upright (2026-12-31)",
+   "text": "- **Even crosses never finish; the triad does.** Repeating the right angle by halves gives ever more lines. Repeating the triad's corner, 60\u00b0, gives",
+   "numbers": [
+    "60"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -37028,6 +37050,15 @@
    "docstring": " drawing_check.py -- EXPLORATORY, not part of the model. The owner's drawing (2026-12-31): 0 above, 1 below, a line; a cross; keep doubling the lines to a circle; flip it sideways and repeat to a sphe"
   },
   {
+   "file": "./05_exploratory/fish_check.py",
+   "lines": 54,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " fish_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"the cross is three things and yet 1 ... it breaks its own rule when drawn and I have to draw another cross and eventually"
+  },
+  {
    "file": "./05_exploratory/inversion_check.py",
    "lines": 39,
    "banner": false,
@@ -39091,7 +39122,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3068,
-  "scripts": 235
+  "doc_claims": 3070,
+  "scripts": 236
  }
 }
