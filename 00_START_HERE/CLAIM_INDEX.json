@@ -911,7 +911,7 @@
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
    "line": 27,
    "section": "In order",
-   "text": "**How it stays (the owner, 2026-12-31):** \"It can run forward and backwards through itself.\"",
+   "text": "**How it stays (the owner, 2026-12-31):** \"It can run forward and backwards through itself.\" And: \"it could go as far as it wants, it's a potential.\"",
    "numbers": [
     "2026",
     "12",
@@ -956,6 +956,18 @@
    "text": "| The old self stays in the whole, unturned and \u221a2 fainter each doubling, while the whole stays 1 | follows from the equation, checked to 128 parts | `ghost_equation_check.py` |",
    "numbers": [
     "128"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 55,
+   "section": "What is assumed",
+   "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
    ],
    "status": []
   },
@@ -3502,6 +3514,18 @@
    "status": [
     "FAILED"
    ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1102,
+   "section": "Forward and backwards through itself (2026-12-31)",
+   "text": "**\"It could go as far as it wants, it's a potential\" (the owner, 2026-12-31).** This removes an assumption: nothing has to force the doubling. In the equation the angle \u03b8, the number of rounds, and how far a whole runs t",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
   },
   {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
@@ -39912,7 +39936,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3129,
+  "doc_claims": 3131,
   "scripts": 250
  }
 }

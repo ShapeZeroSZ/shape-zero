@@ -24,7 +24,7 @@ Every level is the same four moves: **line, cross, double, full.** Between level
 
 **What it is for (the owner, 2026-12-31):** **"It's doubling to stay what it is."**
 
-**How it stays (the owner, 2026-12-31):** "It can run forward and backwards through itself."
+**How it stays (the owner, 2026-12-31):** "It can run forward and backwards through itself." And: "it could go as far as it wants, it's a potential."
 
 ## As an equation
 
@@ -52,8 +52,8 @@ All scripts are in this folder; `construction_picture.py` draws the picture.
 ## What is assumed
 
 - That being full makes it split. The mathematics says there is no room without a second sphere, not that one must appear.
-- That a whole must go on adding its 2. In the equation a whole that is left alone also stays what it is (θ = 0), so "doubling to stay" needs a reason why it cannot be left alone. The
-  owner's is that it is full; that is the first assumption above.
+- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** "it could go as far as it wants, it's a potential." Doubling is something a whole can do, not
+  something it is made to do. Likewise, being full says where it can go next, not that it must.
 - That the split is equal.
 - That the grid of cross-steps, used to measure room, belongs to the construction.
 
@@ -71,3 +71,4 @@ which the drawing does not.
 - Why there is only one weak force; why three families.
 - Size and weight. The construction gives ratios only.
 - Time enters only as the order of the steps.
+- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why.

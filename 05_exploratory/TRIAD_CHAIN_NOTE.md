@@ -1099,3 +1099,7 @@ Asked why a whole cannot just sit still, the owner: "I think It can run forward 
 (likeness). **What it does not answer:** why it should then double. A whole that can run through itself for ever has no need to; the step from one to the other is still assumed. Running through itself never
 leaves one flat circle, the plane of 1 and the whole's own direction, so nothing new arises from it.
 
+**"It could go as far as it wants, it's a potential" (the owner, 2026-12-31).** This removes an assumption: nothing has to force the doubling. In the equation the angle θ, the number of rounds, and how far a whole runs through
+itself are all free, so it agrees with what is written. **The cost:** a rule that allows every level predicts none. What picks the level, and what turns a potential into something that happened, is now the open question.
+It is also open in quantum mechanics, where a state gives the chances and not the outcome (the measurement problem). "Potential" here is the philosopher's word, what could be, and not the physicist's potential energy.
+
