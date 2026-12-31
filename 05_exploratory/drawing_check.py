@@ -55,6 +55,21 @@ def main():
         G = rounds(k); N = 2 ** k
         ok = all(np.allclose(a @ a, np.eye(N)) for a in G) and all(np.allclose(a @ b + b @ a, 0) for a, b in itertools.combinations(G, 2))
         print("   %d round(s): %2d states, %2d lines, %s" % (k, N, len(G), ok))
+    print("4. room inside: most lines all at right angles to each other, and a try at one more")
+    for k in (1, 2):
+        N = 2 ** k; G = rounds(k); H = [np.zeros((N, N), complex) for _ in range(N * N)]; q = 0
+        for a in range(N):
+            for b in range(a, N):
+                for z in ((1,) if a == b else (1, 1j)): H[q][a, b] += z; H[q][b, a] += np.conj(z); H[q] = H[q] / (1 + (a == b)); q += 1
+        A = np.array([np.concatenate([(h @ g + g @ h).ravel() for g in G]) for h in H]).T; A = np.vstack([A.real, A.imag])
+        print("   %d round(s): %d fit; directions left for another: %d" % (k, len(G), N * N - np.linalg.matrix_rank(A, tol=1e-9)))
+    print("5. inside points: two joined spheres, each seen alone")
+    w = 0
+    for _ in range(500):
+        z = rng.normal(size=(2, 2)) + 1j * rng.normal(size=(2, 2)); z /= np.linalg.norm(z); P = rounds(1)
+        d = [np.linalg.norm([np.trace(r @ p).real for p in P]) for r in (z @ z.conj().T, z.T @ z.conj())]
+        w = max(w, abs(d[0] - d[1]), abs(d[0] - np.sqrt(max(0, 1 - 4 * abs(np.linalg.det(z)) ** 2))))
+    print("   both sit at the same depth, sqrt(1 - joining^2), to %.0e; on the skin only when not joined" % w)
 
 
 def picture(fn):
@@ -65,16 +80,21 @@ def picture(fn):
         for a in np.arange(n) * np.pi / max(n, 1): ax.plot([np.sin(a), -np.sin(a)], [np.cos(a), -np.cos(a)], color=blue, lw=1.4 if n < 9 else .7)
         ax.text(0, 1.12, "0", ha="center", fontsize=14); ax.text(0, -1.36, "1", ha="center", fontsize=14)
     flat(1, "1. A line from 0 to 1", 1); flat(2, "2. A cross", 2); flat(3, "3. Keep doubling", 8); flat(4, "4. A full circle", 90)
-    def ball(ax, c, r, col, k, up=1):
-        for a in np.arange(k) * np.pi / k: ax.plot(c[0] + r * np.sin(th) * np.cos(a), c[1] + r * np.sin(th) * np.sin(a), c[2] + up * r * np.cos(th), color=col, lw=.7)
     def solid(i, t, lim=1.05):
         ax = fig.add_subplot(2, 4, i, projection="3d"); ax.set_axis_off(); ax.set_box_aspect((1, 1, 1)); ax.view_init(14, 35); ax.set_title(t, fontsize=11)
         ax.set_xlim(-lim, lim); ax.set_ylim(-lim, lim); ax.set_zlim(-lim, lim); return ax
-    ball(solid(5, "5. Flip sideways, repeat"), (0, 0, 0), 1, blue, 3); ball(solid(6, "6. A full sphere"), (0, 0, 0), 1, blue, 16)
-    ax = solid(7, "7. Mirror: a new 0 and 1", 1.25); ball(ax, (0, 0, .75), .55, blue, 12); ball(ax, (0, 0, -.75), .55, red, 12, -1); ax.plot([0, 0], [0, 0], [-.2, .2], color="k", lw=1.5)
+    def full(ax, c, r, col, k):                          # lines through the middle, filling the whole inside
+        for a in np.arange(k) * np.pi / k:
+            for b in np.arange(k) * np.pi / k:
+                d = r * np.array([np.sin(b) * np.cos(a), np.sin(b) * np.sin(a), np.cos(b)]); ax.plot(*[[c[i] - d[i], c[i] + d[i]] for i in range(3)], color=col, lw=.45)
+    ax = solid(5, "5. Flip sideways, repeat")
+    for a in (0, np.pi / 3, 2 * np.pi / 3):
+        for b in np.arange(16) * np.pi / 16: d = np.array([np.sin(b) * np.cos(a), np.sin(b) * np.sin(a), np.cos(b)]); ax.plot(*[[-x, x] for x in d], color=blue, lw=.6)
+    full(solid(6, "6. Filled right through"), (0, 0, 0), 1, blue, 26)
+    ax = solid(7, "7. No room left: it splits", 1.25); full(ax, (0, 0, .75), .55, blue, 20); full(ax, (0, 0, -.75), .55, red, 20); ax.plot([0, 0], [0, 0], [-.2, .2], color="k", lw=1.5)
     ax.text(0, 0, 1.42, "0", ha="center", fontsize=14); ax.text(0, 0, -1.62, "1", ha="center", fontsize=14)
     ax = solid(8, "8. Begin again, with spheres", 1.25)
-    for j in range(8): a = j * np.pi / 4; ball(ax, (0, np.sin(a), np.cos(a)), .3, blue if j < 4 else red, 6)
+    for j in range(8): a = j * np.pi / 4; full(ax, (0, np.sin(a), np.cos(a)), .3, blue if j < 4 else red, 9)
     ax.view_init(8, 12); fig.tight_layout(); fig.savefig(fn, dpi=130)
 
 

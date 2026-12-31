@@ -10,3 +10,8 @@
    3 round(s):  8 states,  7 lines, True
    4 round(s): 16 states,  9 lines, True
    5 round(s): 32 states, 11 lines, True
+4. room inside: most lines all at right angles to each other, and a try at one more
+   1 round(s): 3 fit; directions left for another: 0
+   2 round(s): 5 fit; directions left for another: 0
+5. inside points: two joined spheres, each seen alone
+   both sit at the same depth, sqrt(1 - joining^2), to 2e-15; on the skin only when not joined

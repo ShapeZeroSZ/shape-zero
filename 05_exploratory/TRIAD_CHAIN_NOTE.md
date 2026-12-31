@@ -364,3 +364,35 @@ This agrees with the triad log's Q1 (opposites of different kind only for an odd
 connects that to the 3 + 2 of colour and the weak pair: the property belongs to the whole state after a round, not
 to the choice added in it. It was noticed after the run. **Not a result.**
 
+## Filled, then split (2026-12-31; corrects "The drawing" and "Are steps missing")
+
+The owner: "you have a solid sphere after the first sphere is complete ... the lines have completely filled it. When
+there's no room for doubling to fill anymore then it splits because there's no place inside itself that it can
+go." The picture now shows this. Script: `05_exploratory/drawing_check.py`, parts 4 and 5.
+
+- **It is a full ball, not a skin**: the lines pass through the middle.
+- **It splits into two; it is not copied by a mirror.** Each half is a sphere of its own. So the step called
+  missing above (the second sphere turning on its own) was missing from this note's reading, not from the
+  owner's account.
+
+**"No room" has an exact meaning (known).** Doubling by itself never runs out: there is always a finer line. What runs
+out is lines wholly independent of each other, all at right angles.
+
+| | fit | room for another |
+|---|---|---|
+| one sphere | 3 | **none** (checked) |
+| after one split | 5 | none (checked) |
+| after each further split | 2 more | none (known) |
+
+So a fourth independent line exists only if the sphere becomes two.
+
+**What the inside is (known).** A sphere alone has its states on the skin. **A point inside means it is joined to a second
+one**: both then sit at the same depth, sqrt(1 - joining²), and the middle is full joining (checked). A ball whose
+inside is in use therefore already implies a partner.
+
+**Not shown:** that being full *makes* it split. The mathematics says there is no room without a second sphere, not
+that one must appear. That is the owner's rule and would be a premise.
+
+**Left open:** whether a later split adds one sphere (1, 2, 3, 4, 5) or splits everything there (1, 2, 4, 8). The first
+reaches the five of the family code; the second skips it.
+
