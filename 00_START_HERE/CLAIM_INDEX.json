@@ -909,19 +909,39 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 42,
-   "section": "What stands",
-   "text": "| The inversion undoes the whole at 1, 2, 4, 8 parts and fails at 16 | known, checked | `inversion_check.py` |",
+   "line": 27,
+   "section": "In order",
+   "text": "**How it stays (the owner, 2026-12-31):** \"It can run forward and backwards through itself.\"",
    "numbers": [
-    "16"
+    "2026",
+    "12",
+    "31"
    ],
-   "status": [
-    "FAILED"
-   ]
+   "status": []
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 43,
+   "line": 44,
+   "section": "What stands",
+   "text": "| A whole can run forward and back **through itself** and return exactly, at every size tried (to 64 parts) | the owner's words; known, checked | `through_itself_check.py` |",
+   "numbers": [
+    "64"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 45,
+   "section": "What stands",
+   "text": "| What a whole does **to something else**, its inversion undoes at 1, 2, 4, 8 parts and not at 16 | known, checked | `inversion_check.py` |",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 46,
    "section": "What stands",
    "text": "| Past 8, the largest stretch is \u221a2 for each doubling | **the owner's prediction, then measured to 128 parts** | `root_two_check.py` |",
    "numbers": [
@@ -931,7 +951,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 45,
+   "line": 48,
    "section": "What stands",
    "text": "| The old self stays in the whole, unturned and \u221a2 fainter each doubling, while the whole stays 1 | follows from the equation, checked to 128 parts | `ghost_equation_check.py` |",
    "numbers": [
@@ -941,7 +961,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 57,
+   "line": 60,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -952,7 +972,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 63,
+   "line": 66,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -3447,6 +3467,41 @@
     "16"
    ],
    "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1088,
+   "section": "Forward and backwards through itself (2026-12-31)",
+   "text": "## Forward and backwards through itself (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1092,
+   "section": "Forward and backwards through itself (2026-12-31)",
+   "text": "- **Through itself: exact at every size tried**, 2 to 64 parts. Seven times forward and seven back returns the same whole (known: these numbers are power-associative).",
+   "numbers": [
+    "64"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1094,
+   "section": "Forward and backwards through itself (2026-12-31)",
+   "text": "- **Correction.** \"The inversion undoes the whole ... and fails at 16\" was too loose here and in the conversation. A whole and its inversion always undo each other. What fails at 16 is undoing what the whole did **to",
+   "numbers": [
+    "16",
+    "16"
+   ],
+   "status": [
+    "FAILED"
+   ]
   },
   {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
@@ -37866,6 +37921,15 @@
    "docstring": " texture_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"The middle is every two spheres touching in all of the doubling until it's a full 3d sphere. So space inside ends up b"
   },
   {
+   "file": "./05_exploratory/through_itself_check.py",
+   "lines": 38,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " through_itself_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31), asked why a whole cannot just sit still: \"I think It can run forward and backwards through itself\". usage: pytho"
+  },
+  {
    "file": "./05_exploratory/top_funnel_check.py",
    "lines": 46,
    "banner": false,
@@ -39848,7 +39912,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3124,
-  "scripts": 249
+  "doc_claims": 3129,
+  "scripts": 250
  }
 }

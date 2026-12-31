@@ -24,6 +24,8 @@ Every level is the same four moves: **line, cross, double, full.** Between level
 
 **What it is for (the owner, 2026-12-31):** **"It's doubling to stay what it is."**
 
+**How it stays (the owner, 2026-12-31):** "It can run forward and backwards through itself."
+
 ## As an equation
 
     |2⟩ = ( |0⟩ + e^(iφ) |1⟩ ) / √2                         the cross; φ is the flip
@@ -39,7 +41,8 @@ before. At the equal split the old self is √2 fainter each time, and what the 
 | The cross is where turning begins: twice a quarter turn is the opposite | known | `von_neumann_check.py` |
 | Doubling the lines never quite finishes; what is missing at each step is what builds the circle (√2 over and over gives π) | known, checked | `calculus_check.py` |
 | Only 3 independent lines fit in one sphere; a fourth needs a second sphere | known, checked | `drawing_check.py` |
-| The inversion undoes the whole at 1, 2, 4, 8 parts and fails at 16 | known, checked | `inversion_check.py` |
+| A whole can run forward and back **through itself** and return exactly, at every size tried (to 64 parts) | the owner's words; known, checked | `through_itself_check.py` |
+| What a whole does **to something else**, its inversion undoes at 1, 2, 4, 8 parts and not at 16 | known, checked | `inversion_check.py` |
 | Past 8, the largest stretch is √2 for each doubling | **the owner's prediction, then measured to 128 parts** | `root_two_check.py` |
 | Doubling a whole into its own gaps, with balls √2 apart, fits exactly at 8 directions and leaves no room for a third | known, checked | `room_check.py` |
 | The old self stays in the whole, unturned and √2 fainter each doubling, while the whole stays 1 | follows from the equation, checked to 128 parts | `ghost_equation_check.py` |

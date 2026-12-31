@@ -1085,3 +1085,17 @@ this is not a spiral winding in one plane: size falls as on the √2 spiral, but
 each doubling also gives up a property (known): at 4 parts the order of multiplying begins to matter, at 8 the grouping, at 16 sizes no longer multiply and the inversion no longer undoes. So it keeps its *amount*, and up to 8 its
 undoing, while its behaviour changes.
 
+## Forward and backwards through itself (2026-12-31)
+
+Asked why a whole cannot just sit still, the owner: "I think It can run forward and backwards through itself." Script: `05_exploratory/through_itself_check.py`, output beside it.
+
+- **Through itself: exact at every size tried**, 2 to 64 parts. Seven times forward and seven back returns the same whole (known: these numbers are power-associative).
+- **Through something else: exact up to 8, fails at 16.**
+- **Correction.** "The inversion undoes the whole ... and fails at 16" was too loose here and in the conversation. A whole and its inversion always undo each other. What fails at 16 is undoing what the whole did **to
+  another**.
+- **Both ways at once, in equal shares:** the turning cancels and what is left stays in one place, swelling and fading (2, 0, −2, 0, 2 over one round): a standing wave.
+
+**What it answers.** It gives a sense in which a whole sits still without being idle: it runs both ways at once. That fits the pair of opposite light-like motions above, which has mass and does not move
+(likeness). **What it does not answer:** why it should then double. A whole that can run through itself for ever has no need to; the step from one to the other is still assumed. Running through itself never
+leaves one flat circle, the plane of 1 and the whole's own direction, so nothing new arises from it.
+
