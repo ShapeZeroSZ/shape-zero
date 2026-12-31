@@ -27,13 +27,15 @@ Every level is the same four moves: **line, cross, double, full.** Between level
 
 ## What stands
 
-| | status |
-|---|---|
-| The cross is where turning begins: twice a quarter turn is the opposite | known |
-| Doubling the lines never quite finishes; what is missing at each step is what builds the circle (√2 over and over gives π) | known, checked |
-| Only 3 independent lines fit in one sphere; a fourth needs a second sphere | known, checked |
-| The inversion undoes the whole at 1, 2, 4, 8 parts and fails at 16 | known, checked |
-| Past 8, the largest stretch is √2 for each doubling | **the owner's prediction, then measured to 128 parts** |
+| | status | script |
+|---|---|---|
+| The cross is where turning begins: twice a quarter turn is the opposite | known | `von_neumann_check.py` |
+| Doubling the lines never quite finishes; what is missing at each step is what builds the circle (√2 over and over gives π) | known, checked | `calculus_check.py` |
+| Only 3 independent lines fit in one sphere; a fourth needs a second sphere | known, checked | `drawing_check.py` |
+| The inversion undoes the whole at 1, 2, 4, 8 parts and fails at 16 | known, checked | `inversion_check.py` |
+| Past 8, the largest stretch is √2 for each doubling | **the owner's prediction, then measured to 128 parts** | `root_two_check.py` |
+
+All scripts are in this folder; `construction_picture.py` draws the picture.
 
 ## What is assumed
 
