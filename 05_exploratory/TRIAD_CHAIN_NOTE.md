@@ -396,3 +396,37 @@ that one must appear. That is the owner's rule and would be a premise.
 **Left open:** whether a later split adds one sphere (1, 2, 3, 4, 5) or splits everything there (1, 2, 4, 8). The first
 reaches the five of the family code; the second skips it.
 
+## Joined in the middle: the triad (2026-12-31)
+
+The owner: "the spheres don't separate, they would be connected in the middle and the doubling after that would
+eventually overlap the spheres to fill in all the space again because only then would it need to double."
+Picture: `05_exploratory/shared_middle.png`. Script: `05_exploratory/shared_middle_check.py`, output beside it.
+
+![joined in the middle](shared_middle.png)
+
+**Read exactly, this is the space of three wholly distinct things** (the complex projective plane; known). One
+sphere holds the blends of two. Spheres sharing one point, turned until all is filled, hold the blends of
+three: the middle M, and the pair 0 and 1.
+
+| | one sphere | the filled whole |
+|---|---|---|
+| wholly distinct members | 2 | **3** |
+| turns | 3 | **8** |
+
+- Every state lies on a sphere through the middle, and on only one (500 of 500; the exception is M itself).
+- The spheres meet at the middle and nowhere else. **The overlap in the flat picture comes from drawing it on a page.**
+- The spheres are labelled by the blends of 0 and 1, so together they form a sphere too: a sphere of spheres.
+- **Hold the middle and 4 of the 8 turns are left; the other 4 move it.** That is the settled triad of the
+  owner's log (E124: 3 turns of space and 1 spare), with the 2 as the middle.
+
+**What it supplies.** A third member and the 8 turns that colour has, from the same picture that gives the pair and
+its 3; and a member singled out by its place in the construction: every sphere passes through it.
+
+**Limits.**
+- The identification with three members is a reading of the owner's words, made after hearing them.
+- M is singled out only by how the whole is built. The finished shape has no marked point: any of its points
+  could serve as the middle. So "what holds the middle" is still open.
+- It gives a set of 8 turns, not the strong force. It gives no charges and no dynamics.
+- Repeating it adds one member each time (2, 3, 4, 5, with 3, 8, 15, 24 turns). That is a different count from the
+  yes/no rounds of "The drawing", and it does not stop at three by itself.
+

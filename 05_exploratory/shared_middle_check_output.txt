@@ -1,0 +1,5 @@
+1. states on a sphere through the middle: 500 of 500; also on a second, random one: 0
+2. two spheres picked anywhere meet in exactly one point: 500 of 500; two through the middle meet only there
+3. each sphere through the middle has one far point, a blend of 0 and 1: so the spheres form a sphere themselves
+4. turns: one sphere 3; the filled whole 8; the whole with its middle held 4, moving the middle 4
+   members wholly distinct from each other: one sphere 2, the filled whole 3
