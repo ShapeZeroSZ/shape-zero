@@ -2292,6 +2292,148 @@
    ]
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 620,
+   "section": "The square root of 2, over and over (2026-12-31)",
+   "text": "## The square root of 2, over and over (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 630,
+   "section": "The square root of 2, over and over (2026-12-31)",
+   "text": "| 8 | 1 | 1.000000000 | 40 of 40 |",
+   "numbers": [
+    "1.000000000",
+    "40",
+    "40"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 631,
+   "section": "The square root of 2, over and over (2026-12-31)",
+   "text": "| 16 | \u221a2 = 1.414214 | 1.414213562 | 200 of 200 |",
+   "numbers": [
+    "16",
+    "1.414214",
+    "1.414213562",
+    "200",
+    "200"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 632,
+   "section": "The square root of 2, over and over (2026-12-31)",
+   "text": "| 32 | 2 | 2.000000000 | 200 of 200 |",
+   "numbers": [
+    "32",
+    "2.000000000",
+    "200",
+    "200"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 633,
+   "section": "The square root of 2, over and over (2026-12-31)",
+   "text": "| 64 | 2\u221a2 = 2.828427 | 2.828427125 | 120 of 120 |",
+   "numbers": [
+    "64",
+    "2.828427",
+    "2.828427125",
+    "120",
+    "120"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 634,
+   "section": "The square root of 2, over and over (2026-12-31)",
+   "text": "| 128 | 4 | 4.000000000 | 40 of 40 |",
+   "numbers": [
+    "128",
+    "4.000000000",
+    "40",
+    "40"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 636,
+   "section": "The square root of 2, over and over (2026-12-31)",
+   "text": "**HIT, at every size.** 16 was not blind (random tries had already shown 1.407); 64 and 128 were. The search gives values",
+   "numbers": [
+    "16",
+    "1.407",
+    "64",
+    "128"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 640,
+   "section": "The square root of 2, over and over (2026-12-31)",
+   "text": "evenly between a whole and its doubled half, 1/\u221a2 each, which is \u03b8 = 45\u00b0. For one plain pair of directions at 16 parts, as the",
+   "numbers": [
+    "45",
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 643,
+   "section": "The square root of 2, over and over (2026-12-31)",
+   "text": "| \u03b8 | 0\u00b0 | 15\u00b0 | 30\u00b0 | **45\u00b0** | 60\u00b0 | 90\u00b0 |",
+   "numbers": [
+    "15",
+    "30",
+    "45",
+    "60",
+    "90"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 645,
+   "section": "The square root of 2, over and over (2026-12-31)",
+   "text": "| largest stretch, \u221a(1 + sin 2\u03b8) | 1 | 1.225 | 1.366 | **\u221a2** | 1.366 | 1 |",
+   "numbers": [
+    "1.225",
+    "1.366",
+    "1.366"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 646,
+   "section": "The square root of 2, over and over (2026-12-31)",
+   "text": "| smallest stretch, \u221a(1 \u2212 sin 2\u03b8) | 1 | 0.707 | 0.366 | **0** | 0.366 | 1 |",
+   "numbers": [
+    "0.707",
+    "0.366",
+    "0.366"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -36441,6 +36583,15 @@
    "docstring": " missing_steps_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"I might be skipping doubling ... or maybe not doing enough.\"   A  how many independent ways to move does each ve"
   },
   {
+   "file": "./05_exploratory/root_two_check.py",
+   "lines": 53,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " root_two_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31), asked whether the leftover past 8 parts has a size of its own: \"It's the square root of 2 applied over and over\".  MAR"
+  },
+  {
    "file": "./05_exploratory/scale_check.py",
    "lines": 73,
    "banner": false,
@@ -38441,7 +38592,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3019,
-  "scripts": 226
+  "doc_claims": 3030,
+  "scripts": 227
  }
 }
