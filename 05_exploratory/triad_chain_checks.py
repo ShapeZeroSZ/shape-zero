@@ -10,6 +10,7 @@ Doubling rule (Cayley-Dickson): (a + b l)(c + d l) = (ac - d* b) + (da + b c*) l
   4  the third-turn that first exists at 16 parts against the triad's own (triad log, Q2)
   5  dimension of the turns that keep the multiplication at 4, 8, 16, 32 parts (triad log, NEW)
   6  the weak pair: turns of 16 parts = two 8s that commute with colour su(3)
+  7  the last mirror, 16 -> 32: the pair's turning on one 16 only (triad log's test, own code)
 
 usage: python3 triad_chain_checks.py     (under a minute)
 """
@@ -159,6 +160,33 @@ def main():
     H = T16[1].T                                         # the held turn as the 16-part algebra itself applies it
     print("   the algebra's own e1 on the coloured parts = +-(third pair turning): %s; on the uncoloured parts: %s"
           % (np.allclose(onc(H), onc(2 * W[2])), np.allclose(H[np.ix_(unc, unc)], (2 * W[2])[np.ix_(unc, unc)])))
+
+    print("7. 32 = 16 + 16")
+    O = np.zeros((16, 16)); on = lambda A, B: np.block([[A, O], [O, B]])
+    W1, W2 = [on(w, O) for w in W], [on(O, w) for w in W]
+    col32 = [on(two(D), two(D)) for D in su3]
+    su2 = lambda V: any(all(np.allclose(cm(V[i], V[(i + 1) % 3]), e * V[(i + 2) % 3]) for i in range(3)) for e in (1, -1))
+    print("   turning on the first 16 only: closes %s, commutes with colour %s, second 16 untouched %s"
+          % (su2(W1), all(np.allclose(cm(w, D), 0) for w in W1 for D in col32), np.allclose(sum(w @ w for w in W1)[16:, 16:], 0)))
+    print("   the second 16 has its own equal one: closes %s, commutes with the first %s; swapping the 16s exchanges them: %s"
+          % (su2(W2), all(np.allclose(cm(a, b), 0) for a in W1 for b in W2),
+             all(np.allclose(np.block([[O, np.eye(16)], [np.eye(16), O]]) @ a @ np.block([[O, np.eye(16)], [np.eye(16), O]]), b) for a, b in zip(W1, W2))))
+    X = two((C / 6 - P / 2) @ J); J16 = two(J); Pi = (np.eye(32) - 1j * on(J16, J16)) / 2      # one complex half (J = +i)
+    for name, A in (("first 16", on(W[2] + X, O)), ("second 16", on(O, W[2] + X))):
+        keep = on(np.eye(16), O) if name[0] == "f" else on(O, np.eye(16)); Pk = Pi @ keep
+        w, V = np.linalg.eigh(Pk @ (-1j * A) @ Pk + 50 * (np.eye(32) - Pk))
+        print("   charges on the %s:" % name, dict(Counter(str(F(float(q)).limit_denominator(12)) for q in w if q < 10)))
+    print("   on the second 16 the phase needed splits its pairs by its own third pair turning")
+    l32 = np.zeros(32); l32[16] = 1; E = np.eye(32)
+    Rl = np.array([mul(e, l32) for e in E]).T; Ll = np.array([mul(l32, e) for e in E]).T
+    K = np.array([conj(e) for e in np.eye(16)]).T
+    for name, M, twin in (("x -> x l", Rl, lambda w: w), ("x -> l x", Ll, lambda w: K @ w @ K)):
+        # A on the first 16, B on the second: solve M diag(A, B) = diag(A, B) M  ->  B fixed by A
+        one = [bool(np.allclose(cm(M, w), 0)) for w in W1]; both = [bool(np.allclose(cm(M, on(w, twin(w))), 0)) for w in W]
+        print("   respects %s: turning one 16 only %s; both together %s" % (name, one, both))
+    ph = on(J16, O); full = [on(w, w) for w in W]        # weak turning on both 16s, plus a phase on the first only
+    print("   converse fails: a phase on one 16 only ignores x -> x l (%s), while the weak turning still acts on both and respects it (%s); they commute (%s)"
+          % (not np.allclose(cm(Rl, ph), 0), all(np.allclose(cm(Rl, w), 0) for w in full), all(np.allclose(cm(ph, w), 0) for w in full)))
 
 
 if __name__ == "__main__":

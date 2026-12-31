@@ -17,6 +17,9 @@ and were re-checked here. Script: `05_exploratory/triad_chain_checks.py`; output
   weak pair together; with six or more, families and mirror families share a hand and cancel. This
   says where nature sits. **It does not say why**, and the chain did not predict it.
 - Left turning minus right turning was tried as the source of handedness and **failed**.
+- **Retracted (triad log, 2026-12-31):** that the third-turn new at 16 is "the right shape for
+  families". Inside this construction it is, on the coloured parts, a third of a turn of the weak pair
+  (see "A conflict found here"), so it cannot serve for families here.
 
 ## The rule
 
@@ -77,12 +80,14 @@ apart; using the same su(2) on coloured and uncoloured parts; ignoring turns tha
 not commute with colour (there are many).
 
 **Not explained:** why only one hand feels it. The 16 parts hold only paired states; the partners that
-do not feel the weak force have no place in them yet.
+do not feel the weak force have no place in them. [Answered in part below: they are in the other 16.]
 
 **A conflict found here.** On the coloured parts the third-turn that is new at 16 **is** a third of a
 turn of this same su(2). It does not commute with the su(2) as a whole. So in this construction one
 cannot use that third-turn for families *and* this su(2) for the weak force as independent things.
 Whether this touches the published three-family models was not checked; their set-up differs.
+[Added 2026-12-31: Gresnigt, arXiv 2601.07857, avoids it by *defining* the forces as what commutes with
+the S₃, in ℂℓ(10). Title and abstract checked; the paper itself was not read here.]
 
 **A lead.** The 16-part algebra's own multiplication by the held unit acts on the coloured parts as the
 third direction of the pair's turning. So holding that unit also singles out one weak direction there,
@@ -93,12 +98,34 @@ though not on the uncoloured parts.
 | | |
 |---|---|
 | known mathematics | the rule; the mirror; 16 + 16; the dimensions; both third-turns |
-| put in by hand | 3 + 2; the hand; the held unit; commuting with colour; stopping |
-| missing | three families; what holds the unit; the unpaired partners; matter over antimatter; strengths; masses; any rule for change |
+| put in by hand | 3 + 2; the hand; the held unit; commuting with colour; the phase that sets the charges; stopping |
+| missing | three families; what holds the unit; what tips the last mirror; matter over antimatter; strengths; masses; any rule for change |
 | failed | left minus right as the source of handedness |
+| retracted | the third-turn at 16 as the source of families, inside this construction |
 
-## Next test
+## The last mirror, 16 → 32 (triad log's test; re-checked here with separate code)
 
-Do the partners that do not feel the weak force appear when the last mirror (16 → 32) is added, with
-the pair's turning acting on one 16 and leaving the other alone? **It fails** if the turning must act
-on both, because the weak force would then act on both hands.
+The expected answer was written in the triad log before that run. It was not committed in this
+repository.
+
+1. **Passes.** The pair's turning can act on one 16 only. It still closes, and it commutes with colour.
+2. **The missing partners are there.** The other 16 holds exactly the eight that ignore this turning,
+   6 coloured and 2 uncoloured. With one phase added **by hand** the charges are 2/3 (×3), −1/3 (×3),
+   0 and −1 on **both** sides.
+3. **Nothing picks a side.** The other 16 has an equally good weak turning of its own, and swapping the
+   two 16s exchanges them. Known shape: Pati and Salam 1974.
+4. **A turning that respects the last copying must act on both 16s.** This holds whether "respects"
+   means commuting with x → xℓ or with x → ℓx.
+
+**What 4 does and does not say.** If the weak force acts on one hand only, the last mirror is not exact.
+The triad log called these "the same statement". **Checked: only that one direction holds.** The mirror
+can also be uneven while the weak turning still acts on both 16s, for example through a phase that
+acts on one 16 only. So finding something that tips the mirror would not by itself give a one-handed
+weak force; it has to tip the weak turning.
+
+**Where it stops.** The chain has no rule of change, so nothing in it can tip the last mirror.
+
+## Open, being worked on in the triad log
+
+Can the lowest state be uneven by itself? By point 4 as corrected, a useful answer has to show the
+unevenness in the weak turning, not only somewhere.

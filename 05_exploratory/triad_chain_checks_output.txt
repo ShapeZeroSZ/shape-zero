@@ -23,3 +23,12 @@
    new third-turn on the coloured parts = a third of a turn of the pair itself: True
    new third-turn commutes with W: [False, True, False]
    the algebra's own e1 on the coloured parts = +-(third pair turning): True; on the uncoloured parts: False
+7. 32 = 16 + 16
+   turning on the first 16 only: closes True, commutes with colour True, second 16 untouched True
+   the second 16 has its own equal one: closes True, commutes with the first True; swapping the 16s exchanges them: True
+   charges on the first 16: {'-1': 1, '-1/3': 3, '0': 1, '2/3': 3}
+   charges on the second 16: {'-1': 1, '-1/3': 3, '0': 1, '2/3': 3}
+   on the second 16 the phase needed splits its pairs by its own third pair turning
+   respects x -> x l: turning one 16 only [False, False, False]; both together [True, True, True]
+   respects x -> l x: turning one 16 only [False, False, False]; both together [True, True, True]
+   converse fails: a phase on one 16 only ignores x -> x l (True), while the weak turning still acts on both and respects it (True); they commute (True)
