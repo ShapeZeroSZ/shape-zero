@@ -900,3 +900,30 @@ tips the mirror": two equal ends, and nothing yet that takes one of them. The fi
 
 The √5 here and the √5 in the model's force law (PREMISE_LEDGER P9, K9) are not connected by anything shown; there it is a choice of units.
 
+## Where the spiral starts, and what interacts (2026-12-31)
+
+The owner: "where does the golden ratio spiral start that way. I'm thinking what if these all interact." Script:
+`05_exploratory/spiral_check.py`, output beside it. Geometry, checked.
+
+![spiral](spiral.png)
+
+The standing cross offers a golden rectangle without choosing a size: as tall as the upright, as wide as the almond is tall. Its first square is centred
+on the crossing.
+
+- **The spiral has an eye, not a start.** The eye is at √15/10 × (−1, −3): below the almond, above the foot, beside the upright. Each full turn inward is
+  1/6.85 the size of the last; it nears the eye for ever and never arrives.
+- **There are two, left and right, mirror images.** The figure offers both and takes neither.
+- **In this figure the roots meet:** the first step, corner to corner, runs through the crossing and is √2 × √3 long; the next steps shrink by the golden
+  ratio.
+
+**What the spiral adds to the rule of change.** "Change always at right angles to where you are" draws a circle, and size never changes ("As calculus").
+The golden spiral travels at 72.97° to the line to its eye: it **leans 17.03° off the right angle**. That lean, and only that, makes size change with every
+turn. So turning and size become one motion:
+
+    circle    dz/dt = i z              turning, size fixed
+    spiral    dz/dt = (i + g) z        turning, size growing or shrinking by the same share every turn
+
+"Repeating" above needed a rule that is not exactly the same each round for scale to appear. A lean is such a rule, in its simplest form. **Not shown:** that
+anything leans. The golden lean is one of endlessly many, chosen by this figure and not required by the construction; and a steady lean gives sizes in
+a fixed ratio, still no size that stands out. A lean also breaks "size is kept", which holds for every isolated quantum system.
+
