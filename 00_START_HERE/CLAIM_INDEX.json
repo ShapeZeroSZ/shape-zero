@@ -3338,6 +3338,60 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1057,
+   "section": "The ghost: a reason for the lean (2026-12-31)",
+   "text": "## The ghost: a reason for the lean (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1065,
+   "section": "The ghost: a reason for the lean (2026-12-31)",
+   "text": "- **The golden rectangle already draws it.** Each step cuts off a square and leaves it; what remains is the same shape, a quarter turn on. By area 0.618 is left behind and 0.382 kept.",
+   "numbers": [
+    "0.618",
+    "0.382"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1066,
+   "section": "The ghost: a reason for the lean (2026-12-31)",
+   "text": "- **The share is not given by the ghost idea.** The golden spiral needs 0.618 left behind each quarter turn. The owner's own equal split, taken once each quarter turn, leaves half: size falls by \u221a2 each",
+   "numbers": [
+    "0.618"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1067,
+   "section": "The ghost: a reason for the lean (2026-12-31)",
+   "text": "time and the lean is 12.44\u00b0, not 17.03\u00b0. So **his rule, read this way, makes a \u221a2 spiral and not the golden one.** One split per quarter turn is an assumption.",
+   "numbers": [
+    "12.44",
+    "17.03"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1070,
+   "section": "The ghost: a reason for the lean (2026-12-31)",
+   "text": "**Quantum spin (known).** One full turn of a spin-1/2 gives minus itself, two give itself again. A turning spin left alone leaves nothing behind; the ghost appears when something else keeps a trace",
+   "numbers": [
+    "1/2"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -37593,6 +37647,15 @@
    "docstring": " four_spirals_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"sounds like we would need two more spirals to get 1/4. I guess if it were 3 dimensional maybe the other side has "
   },
   {
+   "file": "./05_exploratory/ghost_check.py",
+   "lines": 31,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " ghost_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"each turn of itself is like a quantum spin where it leave it's old self behind like a ghost\". Reading (this side's): at "
+  },
+  {
    "file": "./05_exploratory/inversion_check.py",
    "lines": 39,
    "banner": false,
@@ -39719,7 +39782,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3114,
-  "scripts": 247
+  "doc_claims": 3119,
+  "scripts": 248
  }
 }

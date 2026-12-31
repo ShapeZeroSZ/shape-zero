@@ -1054,3 +1054,19 @@ Script: `05_exploratory/four_spirals_check.py`, output beside it. Inward part on
 The 1/4 is known (Gauss's law): anything drawn evenly into a point in three directions thins as 1/r². It holds for any inward pull, so it is not evidence for the spirals. The owner's flip gives
 the third direction; that the pull spreads evenly, and why it is inward, are assumed.
 
+## The ghost: a reason for the lean (2026-12-31)
+
+The owner: "each turn of itself is like a quantum spin where it leave it's old self behind like a ghost." Script: `05_exploratory/ghost_check.py`, output beside it. The reading of
+"leaves behind" as handing over a share each quarter turn is this side's.
+
+- **It gives the lean a cause.** A state that turns and leaves a fixed share behind each time shrinks by the same share each time: that is a spiral with a steady lean. With nothing left
+  behind it is a circle.
+- **It mends an objection made above** ("a lean also breaks 'size is kept'"). The part shrinks; the part and its ghosts together keep their size exactly.
+- **The golden rectangle already draws it.** Each step cuts off a square and leaves it; what remains is the same shape, a quarter turn on. By area 0.618 is left behind and 0.382 kept.
+- **The share is not given by the ghost idea.** The golden spiral needs 0.618 left behind each quarter turn. The owner's own equal split, taken once each quarter turn, leaves half: size falls by √2 each
+  time and the lean is 12.44°, not 17.03°. So **his rule, read this way, makes a √2 spiral and not the golden one.** One split per quarter turn is an assumption.
+- **It needs room.** With only four places for ghosts, reused, they come back and the state regrows to 0.998. With always a fresh place it never regrows.
+
+**Quantum spin (known).** One full turn of a spin-1/2 gives minus itself, two give itself again. A turning spin left alone leaves nothing behind; the ghost appears when something else keeps a trace
+(decoherence). **Not shown:** that this shrinking pulls anything else inward. It is a state losing share, not an attraction.
+

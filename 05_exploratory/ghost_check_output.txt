@@ -1,0 +1,9 @@
+1. the golden rectangle: cut off the square, and what remains is the same shape, a quarter turn on
+   share of the area left behind 0.618034, kept 0.381966; size of what is kept 0.618034 = 1/golden
+2. a state that hands over a share each quarter turn, always to a fresh place
+   golden: size x 1/1.618           size after each quarter turn [0.618 0.382 0.236 0.146]  lean 17.03 deg  whole kept: True
+   his equal split: size x 1/sqrt2  size after each quarter turn [0.707 0.5   0.354 0.25 ]  lean 12.44 deg  whole kept: True
+   no ghost                         size after each quarter turn [1. 1. 1. 1.]  lean -0.00 deg  whole kept: True
+3. equal split, room for 4 ghosts: largest size seen again after the first round of 4 steps: 0.998
+3. equal split, room for 1000 ghosts: largest size seen again after the first round of 4 steps: 0.177
+4. quantum spin: one full turn gives -1 times itself, two give +1
