@@ -1887,6 +1887,18 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 367,
+   "section": "Filled, then split (2026-12-31; corrects \"The drawing\" and \"Are steps missing\")",
+   "text": "## Filled, then split (2026-12-31; corrects \"The drawing\" and \"Are steps missing\")",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -36001,7 +36013,7 @@
   },
   {
    "file": "./05_exploratory/drawing_check.py",
-   "lines": 83,
+   "lines": 103,
    "banner": false,
    "blocked": false,
    "fixes": [],
@@ -37982,7 +37994,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 2984,
+  "doc_claims": 2985,
   "scripts": 220
  }
 }
