@@ -2883,6 +2883,51 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 867,
+   "section": "The almond and the golden ratio (2026-12-31)",
+   "text": "## The almond and the golden ratio (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 870,
+   "section": "The almond and the golden ratio (2026-12-31)",
+   "text": "output beside it. Known geometry (constructions of this kind: K. Hofstetter 2002; reference from memory, not looked up).",
+   "numbers": [
+    "2002"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 876,
+   "section": "The almond and the golden ratio (2026-12-31)",
+   "text": "1.618034 to 1, the golden ratio exactly: (\u221a3 + \u221a15)/2 over \u221a3. Of the four enlargements tried (1.5, 2, 3, 4 times), only doubling gives it.",
+   "numbers": [
+    "1.618034",
+    "15"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 877,
+   "section": "The almond and the golden ratio (2026-12-31)",
+   "text": "- **The golden ratio is 1 plus its own inversion**: \u03c6 = 1 + 1/\u03c6. Started from 1 and repeated, it gives 1, 2, 3/2, 5/3, 8/5, ..., short by exactly one unit",
+   "numbers": [
+    "3/2",
+    "5/3",
+    "8/5"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -36987,6 +37032,15 @@
  ],
  "scripts": [
   {
+   "file": "./05_exploratory/almond_check.py",
+   "lines": 49,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " almond_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): the almond, \"and I think the golden ratio is made with that image somehow as well\". The almond of fish_check.py: 0 and 1"
+  },
+  {
    "file": "./05_exploratory/always_missing_check.py",
    "lines": 26,
    "banner": false,
@@ -39122,7 +39176,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3070,
-  "scripts": 236
+  "doc_claims": 3074,
+  "scripts": 237
  }
 }
