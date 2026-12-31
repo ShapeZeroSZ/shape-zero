@@ -299,3 +299,34 @@ the table gives how many independent ones fit:
 **Not shown:** that nature uses a second ladder, or that matter or the rules appear in it. Also, this repeats a
 *pattern of turns*; it does not make the chain's own multiplication keep sizes past 8.
 
+## The drawing (2026-12-31)
+
+The owner's construction: draw 0, below it 1, and a line between them; a horizontal line to make a cross; keep
+doubling the lines until the circle is full; flip it sideways, where it looks like a line again, and repeat
+until the sphere is full; then the only move left is to mirror it, which gives a new 0 and 1 made of spheres;
+begin again. Picture: `05_exploratory/the_drawing.png`. Script: `05_exploratory/drawing_check.py`.
+
+![the drawing](the_drawing.png)
+
+**It is the owner's equation.** Turning in the page is θ, from 0 to 1. Flipping sideways is φ. One round is
+
+    Ψₖ₊₁ = cos θ · |0⟩ ⊗ Ψₖ + e^(iφ) sin θ · |1⟩ ⊗ Ψ′ₖ
+
+This is the "strands" reading of the chain. It needs no multiplication of states, so **nothing in it breaks at
+16**, unlike the rule at the top of this note. The two agree on the spheres, not on the multiplication.
+
+| step | checked |
+|---|---|
+| line, cross, doubling to a circle | 2, 4, 8, ... rays; doubling comes as close as wanted but never finishes |
+| **a shorter way to the sphere** | with the cross only, turning and flipping reach **6 points** and stop. Double **once** more (45°) and turning and flipping together keep finding new points: 20,828 in the run, largest hole 3.2°. Known: they fill the sphere as closely as wanted |
+| the mirror | sign −1, every turn +1: no turning reaches it |
+| one full round | adds one yes/no choice: 2, 4, 8, 16, 32 states after 1 to 5 rounds |
+
+- **Five rounds give the 32 states of the five yes/no code**, one family and its opposites. The match is in the
+  count; the 3 + 2 split and the charges are still put in by hand.
+- **k rounds hold 2k + 1 mutually perpendicular lines**: 3 after the first (the three directions of the
+  sphere), then 5, 7, 9, 11.
+
+**All of this is known mathematics.** What is the owner's is reaching it by drawing. It says what can exist; it is
+not a rule of change, and it does not stop at five by itself.
+
