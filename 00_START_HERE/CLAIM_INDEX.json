@@ -2928,6 +2928,28 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 885,
+   "section": "The standing cross (2026-12-31)",
+   "text": "## The standing cross (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 894,
+   "section": "The standing cross (2026-12-31)",
+   "text": "- **Below the bar is \u221a5 times above it**, exactly (\u221a15 over \u221a3).",
+   "numbers": [
+    "15"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -37212,6 +37234,15 @@
    "docstring": " solid_round_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31), on the picture of spheres joined in the middle: \"Yes, that's one dimension, then flip and do it again until you dou"
   },
   {
+   "file": "./05_exploratory/standing_cross_check.py",
+   "lines": 42,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " standing_cross_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"The cross is longer on the bottom, I'd say put it below. That may be significant\". The figure of almond_check.p"
+  },
+  {
    "file": "./05_exploratory/texture_check.py",
    "lines": 61,
    "banner": false,
@@ -39176,7 +39207,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3074,
-  "scripts": 237
+  "doc_claims": 3076,
+  "scripts": 238
  }
 }
