@@ -237,3 +237,35 @@ one assumption with another, more general one.
 
 **What it does not give:** colour itself, a weak force, a held turn, or matter. Settling is not a rule of
 change either: it says where states rest, not how or when they get there.
+
+## Keep folding (2026-12-31)
+
+The owner: "keep going, keep folding." The same settling (by hand), carried on to 128 parts. Script:
+`05_exploratory/keep_folding_test.py`, output beside it. Marks were written in the script before its first
+run; two faults were repaired after it (listed in the script).
+
+| mark | expected | result |
+|---|---|---|
+| K1 new kinds of label appear with further folds | no | **no**: every settled state still carries one direction of the 7 and one copy label |
+| K2 a weak pair appears | no | **no**: 1, 2, 3, 4 turns of the copies at 16, 32, 64, 128, and they all commute |
+| K3 the 7 narrows by itself | no | **no**: all 21 turns kept at every size |
+| K4 something cannot settle | no | **no**: every start settled |
+
+**Seen after the first run, so not a marked result: folding on empties the 7s.**
+
+| parts | median size left in the 7s | median size on the circle (start, newest fold) | by chance |
+|---|---|---|---|
+| 16 | 0.73 | 0.27 | 0.12 |
+| 32 | 0.58 | 0.36 | 0.06 |
+| 64 | 0.13 | 0.85 | 0.03 |
+| 128 | 0.00 | 1.00 | 0.02 |
+
+- That circle is cos α + sin α ℓ, step 1 of the chain. **Fold long enough and typical states settle back to
+  the first turn.** Medians over random starts; at 128 parts 43 of 150 still kept more than 0.02 in the 7s.
+- **All starts share it.** Its second direction is the newest ℓ, which the doubling itself sets apart from every
+  other unit. So one turn is singled out without a choice. **It is not the held turn that gives colour**: that
+  one has to lie inside a 7, and this ℓ leaves all 21 turns of the 7 free.
+- **What it says about the idea:** in this test distinctions are richest at 16 and fade with further folds. Matter
+  and the rules did not enter by folding on.
+- **Limits:** one settling rule, put in by hand; states settle one at a time, not against each other.
+
