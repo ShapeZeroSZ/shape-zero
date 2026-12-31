@@ -759,6 +759,9 @@ been held still. Holding one is still put in by hand, and nothing in the cube pi
 
 ## The solid cube (2026-12-31)
 
+> **Order corrected by the owner:** this section goes from spheres to the cube. The construction goes the other way; see "Circle the
+> square". The facts below stand.
+
 The owner, on the drawn cube: "That's hollow though, that's not an object." Script: `05_exploratory/solid_cube_check.py`, output beside
 it. The filling is a known fact about spheres (Archimedes).
 
@@ -777,4 +780,27 @@ as three filled spheres and note, for every state, how far each member is from e
 separate; joined ones land in the same cube but are not told apart by it. One thing in it does bear on real solidity: "each member is empty
 or full" means a second cannot go where one already is, and that rule (Pauli's) is why matter does not pass through matter. Here it
 is put in, not derived.
+
+## Circle the square (2026-12-31)
+
+The owner: "You have to circle the square so I'm guessing you have the order backwards." Script: `05_exploratory/circle_the_square.py`,
+output beside it. Known (Archimedes).
+
+![circle the square](circle_the_square.png)
+
+**The order is square first, sphere after.** Two ways, both checked:
+
+1. **Wind it.** Take a flat sheet, the 0-1 line by one full turn. Wind it round and close it at 0 and at 1: it is the sphere, and every patch
+   keeps its area exactly (factor 1.000000 at 2,000 places; 4π in all).
+2. **Double it.** Put a cube in a ball, cut every face in four, push the corners out to the ball, and repeat. Skin and inside go to the
+   ball's: 8.000 to 12.566, and 1.540 to 4.189. In the flat this is the cross's four ends doubled to a circle ("As calculus").
+
+**Why the direction matters.** Going from sphere to cube loses the turn: different points of the sphere land on the same place on the line,
+and the three spheres' 6 numbers become 3. **The cube is what a sphere leaves behind, so it cannot be where a sphere is rebuilt from
+unless the turn is added.** Circling the square is adding the turn.
+
+So the order is: a line, 0 to 1; three lines, the solid cube; each circled, three spheres.
+
+**Limits.** The sheet's long side is one full turn, 2π, so the circle is already in it; doubling never finishes. This is not the old problem of
+squaring the circle with ruler and compass, which cannot be done (Lindemann 1882).
 
