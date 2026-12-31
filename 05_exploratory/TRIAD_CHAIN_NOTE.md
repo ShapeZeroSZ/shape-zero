@@ -10,7 +10,7 @@ and were re-checked here. Script: `05_exploratory/triad_chain_checks.py`; output
 
 ## Correction, read first
 
-- **The chain stops at five copyings:** 32 = 16 + 16.
+- **The chain stops at five copyings:** 32 parts, which is 16 complex states, one family.
 - **The 72 and the 240 (E₆ and E₈ patterns) are set aside.** They are known mathematics with no
   observation behind them here: they bring mirror families and 11 unseen states per family.
 - Five is bounded on both sides by observation. With fewer there is no room for three colours and a
@@ -56,10 +56,21 @@ for this step.
 - "The last mirror, 16 → 32" below is about **mirror 1** only.
 - Mirror 2 is the cancelling partner that appears at six or more choices. The triad log adds that a
   web always brings it.
-- **Correction to this note.** "32 = 16 + 16" was used for two different splits of the same 32: by
-  opposites (even and odd fillings of five choices), and by mirror 1 (the two 16s of the chain, each
-  holding 8 states and their 8 opposites). The chain's last copying is the second. It was called
-  antimatter in the conversation behind this note; **that was wrong**.
+- **Correction to this note.** The chain's last copying, 16 → 32, is mirror 1. It was called antimatter
+  in the conversation behind this note; **that was wrong**.
+
+### Mind the count (triad log, corrected 2026-12-31)
+
+| | size | what it holds |
+|---|---|---|
+| the chain after five copyings | 32 parts = **16 complex states** | 8 that feel the weak turning, 8 that do not |
+| the five yes/no code | **32 complex states** | those 16 and their 16 opposites |
+
+The code is one doubling larger than the chain at five copyings. An earlier version of this note called
+them two splits of "the same 32"; **that was wrong**. They agree only if a state and its opposite are
+counted as one thing. What matches five copyings is **one half** of the code: the even fillings of n
+choices are 2ⁿ⁻¹ complex states, which is 2ⁿ parts. So the bounds at the top stand when read for one
+half: five choices ↔ 32 parts ↔ one family; six ↔ 64 parts ↔ a family and its mirror 2 copy.
 
 ## The rule
 
@@ -140,8 +151,8 @@ though not on the uncoloured parts.
 | known mathematics | the rule; the mirror; 16 + 16; the dimensions; both third-turns |
 | put in by hand | 3 + 2; the hand; the held unit; commuting with colour; the phase that sets the charges; stopping |
 | missing | three families; what holds the unit; what tips mirror 1; why a rule would act on mirror 2 only; matter over antimatter; strengths; masses; any rule for change |
-| failed | left minus right as the source of handedness |
-| retracted | the third-turn at 16 as the source of families, inside this construction |
+| failed | left minus right as the source of handedness; the four-strand rule at 32 parts as the source of a single weak force |
+| retracted | the third-turn at 16 as the source of families, inside this construction; "16 first reached at five" as a reason for five |
 
 ## The last mirror, 16 → 32 (triad log's test; re-checked here with separate code)
 
@@ -164,24 +175,37 @@ mirror 1 would not by itself give a one-handed weak force; it has to tip the wea
 
 **Where it stops.** The chain has no rule of change, so nothing in it can tip mirror 1.
 
-## Mirror 2: a candidate for removing it (triad log; **not audited**)
+## Mirror 2: a candidate for removing it (triad log N215; audited there, passed with revisions)
 
 - **Claim.** The strands of mirror 2 can take on weight with no two of them tied, by a four-strand rule
   read off the chain's own 8-part multiplication.
 - **On one spot: 8 strands. Checked here with separate code.** The 14 four-strand terms from that
   multiplication give a single lowest state, a gap, and no two-strand tie. **This holds for one overall
   sign of the rule only**; with the other sign there are 7 lowest states. So the sign is an input.
-  Known: Fidkowski and Kitaev 2010.
+  The rule is exactly that of Fidkowski and Kitaev 2010.
 - **In three directions: 16 of one hand.** From the literature (Wen 2013; You, BenTov, Xu 2014), not
   checked here. That it works in three directions is argued for in print, not proven.
-- **The chain first has 16 of one hand at five copyings** (with the hand counted in, which is by hand).
-  That is a reason for five that does not use the weak force. It is separate from the bounds at the top.
+- ~~The chain first has 16 of one hand at five copyings: a reason for five that does not use the weak
+  force.~~ **Struck (triad log, audit of N215):** 16 is a least number, not a stop.
+- **In its place (triad log; not audited).** A copy can vanish only if it holds a multiple of 16 states.
+
+  | doubling | 2 | 3 | 4 | 5 (mirror 1) | 6 (mirror 2) | 7 |
+  |---|---|---|---|---|---|---|
+  | states in the copy | 1 | 2 | 4 | 8 | 16 | 32 |
+
+  So everything up to the fifth doubling must stay in sight, and from the sixth on copies *may* be hidden.
+  This would say where the visible part ends, **not that the chain ends**, and not that the copies are
+  in fact hidden. Two cautions from this side: the 16 is a necessary condition, not a sufficient one; and
+  it applies to a copy vanishing by itself with its symmetries kept, so those have to be stated.
 - **By hand:** that such a rule acts at all, that it acts on the mirror copy and not on the family, its
   sign and its strength.
 - It leaves mirror 1 exact, so it does not explain the one-handed weak force.
 
-## Open: mirror 1
+## Mirror 1: tested, failed
 
-**Why is there no second weak force?** Pass mark, agreed on both sides before any run: starting even, and
-with no strength set by hand, the lowest state must be uneven **in the weak turning**, keeping the first
-and losing the second.
+**Why is there no second weak force?** The pass mark was agreed before the run: starting even, and with no
+strength set by hand, the lowest state must be uneven **in the weak turning**, keeping the first and
+losing the second.
+
+**FAILED (triad log; not re-run here).** The four-strand rule read off the 32 parts leaves colour alone
+but keeps **neither** weak turning. **The chain does not choose a weak force.** Still open.
