@@ -18,6 +18,8 @@
 
 Every level is the same four moves: **line, cross, double, full.** Between levels it flips or splits.
 
+**It is numbers and space at once:** each doubling is a √2, and each uses up room.
+
 **Why it goes on:** "after having a new whole I'm missing the 2 and have to keep adding it but the act of adding it creates a new 1."
 
 ## As an equation
@@ -34,6 +36,7 @@ Every level is the same four moves: **line, cross, double, full.** Between level
 | Only 3 independent lines fit in one sphere; a fourth needs a second sphere | known, checked | `drawing_check.py` |
 | The inversion undoes the whole at 1, 2, 4, 8 parts and fails at 16 | known, checked | `inversion_check.py` |
 | Past 8, the largest stretch is √2 for each doubling | **the owner's prediction, then measured to 128 parts** | `root_two_check.py` |
+| Doubling a whole into its own gaps, with balls √2 apart, fits exactly at 8 directions and leaves no room for a third | known, checked | `room_check.py` |
 
 All scripts are in this folder; `construction_picture.py` draws the picture.
 
@@ -41,8 +44,10 @@ All scripts are in this folder; `construction_picture.py` draws the picture.
 
 - That being full makes it split. The mathematics says there is no room without a second sphere, not that one must appear.
 - That a whole must go on adding its 2.
-- That doubling a sphere by its inversion, in the equation, is the same as splitting and refilling, in the drawing. They agree on the first
-  sphere. **Beyond it this has not been shown.**
+- That the grid of cross-steps, used to measure room, belongs to the construction.
+
+**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,
+which the drawing does not.
 
 ## What failed or was withdrawn
 

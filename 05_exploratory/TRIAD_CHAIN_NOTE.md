@@ -804,3 +804,35 @@ a line, then make a cross. It has to start that way." The order is in `THE_CONST
 
 **Limits.** The sheet's long side is one full turn, 2π, so the circle is already in it; doubling never finishes. This is not the old problem of
 squaring the circle with ruler and compass, which cannot be done (Lindemann 1882).
+
+## Doubling uses up the room (2026-12-31)
+
+The owner: "It's just a repeated square root of two but I guess it's calculus or geometry because it's doubling uses up available space,
+not just doing numbers, it's both." Script: `05_exploratory/room_check.py`, output beside it. Worked out on paper before the run, so a
+check, not a blind test. Known (lattice packings).
+
+![room](room.png)
+
+**Set-up.** The ends of a cross are √2 apart. Repeat that step and put equal touching balls at every point reached. A second copy of the whole,
+moved to the middle of the cubes, then needs √2 of room. The room there is half the cube's diagonal, √n/2 in n directions.
+
+| directions | 4 | 7 | **8** | 9 |
+|---|---|---|---|---|
+| room | 1 | 1.323 | **1.414** | 1.5 |
+| a second copy | overlaps | overlaps | **fits exactly** | loose |
+
+- **Doubling fits exactly at 8 and nowhere else.** The copy touches everything around it, the filled share of space doubles (0.127 to 0.254),
+  and the deepest gap left is 1.000, too small for a third.
+- **So 8 is reached twice, by separate routes:** the inversion undoes for the last time at 8 (multiplying), and a whole doubled into its own gaps
+  fits exactly at 8 (room). Mathematicians know these are connected (the whole-number octonions).
+- **The √2 per doubling is a length.** The largest stretch past 8 (√2, 2, 2√2, 4) is the cube's diagonal over that of the 8: √(n/8), equal at every
+  size measured.
+
+**The drawing and the equation.** They have the same ways to move at every round compared: 2, 6, 14, 30 for rounds 1 to 4. Each writes a new state as a
+blend of two of the last kind. **As shapes they are the same.** The equation also multiplies states; the drawing does not. The √2 past 8 and the
+undoing belong to the multiplying; the room is geometry, and it finds the 8 without it.
+
+**Limits.** "Used up" means no third copy fits, not that space is full: 0.254 is the most equal balls can fill in 8 directions (Viazovska 2016). Repeating
+the cross-step into a grid, and the half-step move, are choices made here. In 2 and 3 directions there are deeper gaps than the one used. This is
+the 240 pattern set aside earlier: it returns as geometry, and still has no observation behind it.
+

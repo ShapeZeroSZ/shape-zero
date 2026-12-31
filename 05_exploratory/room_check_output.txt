@@ -1,0 +1,21 @@
+1. directions   middle of the gap: distance sqrt(n)/2   room needed sqrt(2)   a second copy
+        2                         0.7071                 1.4142   overlaps
+        3                         0.8660                 1.4142   overlaps
+        4                         1.0000                 1.4142   overlaps
+        5                         1.1180                 1.4142   overlaps
+        6                         1.2247                 1.4142   overlaps
+        7                         1.3229                 1.4142   overlaps
+        8                         1.4142                 1.4142   FITS EXACTLY
+        9                         1.5000                 1.4142   loose, room to spare
+       10                         1.5811                 1.4142   loose, room to spare
+       11                         1.6583                 1.4142   loose, room to spare
+       12                         1.7321                 1.4142   loose, room to spare
+2. in 8 directions: nearest distance between the copy and the first balls 1.414214; space filled before 0.1268, after 0.2537
+   deepest gap found by search: before the copy 1.4142, after it 1.0000 (a ball needs 1.4142): no third copy fits
+3. parts   diagonal of the cube sqrt(n)   over the 8's sqrt(8)   largest stretch measured
+      8                 2.828427               1.000000               1.000000
+     16                 4.000000               1.414214               1.414214
+     32                 5.656854               2.000000               2.000000
+     64                 8.000000               2.828427               2.828427
+    128                11.313708               4.000000               4.000000
+4. ways to move: the equation at 4, 8, 16, 32 parts, less its size and its overall turn: [2, 6, 14, 30]  the drawing, rounds 1 to 4 (missing_steps_check.py): [2, 6, 14, 30]
