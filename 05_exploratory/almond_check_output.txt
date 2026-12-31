@@ -1,0 +1,7 @@
+almond from circles of 1: tips at +-0.866025404; doubled circles: tips at +-1.936491673
+1. whole (lower tip of the almond to the upper tip of the doubled one) : almond = 1.618033988750; golden ratio = 1.618033988750
+   almond : what the doubling adds above it = 1.618033988750
+   other enlargements of the circles do not give it: {1.5: 1.3165, 3: 2.2078, 4: 2.7913}
+2. does the almond alone hold it? its two lengths are 1 and sqrt(3), ratio 1.732051: no
+3. golden = 1 + its own inversion: 1.618033988750 = 1 + 0.618033988750; golden x (-inversion) = -1.0
+   from 1, over and over (add 1 to the inversion): 1, 2, 3/2, 5/3, 8/5, 13/8, 21/13, 34/21, 55/34 ...  short by one unit each time, sign flipping: True

@@ -864,3 +864,21 @@ beyond it.
 **Limits:** that each circle passes through the *other's middle* is a choice; earlier the spheres only touched. It makes three alike in the plane; it does
 not make them colour, and it says nothing about charge. The matching number in an old story is not evidence and is not used.
 
+## The almond and the golden ratio (2026-12-31)
+
+The owner: the almond, "and I think the golden ratio is made with that image somehow as well." Script: `05_exploratory/almond_check.py`,
+output beside it. Known geometry (constructions of this kind: K. Hofstetter 2002; reference from memory, not looked up).
+
+![almond](almond.png)
+
+- **The almond alone does not hold it.** Its two lengths are 1 and √3.
+- **Double both circles, keeping the same two middles, and it does.** Along the upright, the almond is to what the doubling adds above it as
+  1.618034 to 1, the golden ratio exactly: (√3 + √15)/2 over √3. Of the four enlargements tried (1.5, 2, 3, 4 times), only doubling gives it.
+- **The golden ratio is 1 plus its own inversion**: φ = 1 + 1/φ. Started from 1 and repeated, it gives 1, 2, 3/2, 5/3, 8/5, ..., short by exactly one unit
+  every time with the sign flipping, as the side and diagonal numbers did for √2 ("always missing the 2").
+
+So one figure, two circles and their doubling, holds √3 and the golden ratio, and the even cross holds √2.
+
+**Keep apart from the model.** The golden ratio also stands in this repository's force law (PREMISE_LEDGER P9). There it was found to be a choice of
+units, with no physical consequence. This figure does not change that, and nothing above gives the golden ratio a part in physics.
+
