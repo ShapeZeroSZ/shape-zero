@@ -1781,6 +1781,63 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 302,
+   "section": "The drawing (2026-12-31)",
+   "text": "## The drawing (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 316,
+   "section": "The drawing (2026-12-31)",
+   "text": "16**, unlike the rule at the top of this note. The two agree on the spheres, not on the multiplication.",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 321,
+   "section": "The drawing (2026-12-31)",
+   "text": "| **a shorter way to the sphere** | with the cross only, turning and flipping reach **6 points** and stop. Double **once** more (45\u00b0) and turning and flipping together keep finding new points: 20,828 in the run, largest ",
+   "numbers": [
+    "45",
+    "20",
+    "828"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 323,
+   "section": "The drawing (2026-12-31)",
+   "text": "| one full round | adds one yes/no choice: 2, 4, 8, 16, 32 states after 1 to 5 rounds |",
+   "numbers": [
+    "16",
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 325,
+   "section": "The drawing (2026-12-31)",
+   "text": "- **Five rounds give the 32 states of the five yes/no code**, one family and its opposites. The match is in the",
+   "numbers": [
+    "32"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -35894,6 +35951,15 @@
    "docstring": " crossover_test.py -- EXPLORATORY, not part of the model. The owner's idea (2026-12-31): put in enough crossover and distinctions have to take place, \"like compressing until something has to emerge\". "
   },
   {
+   "file": "./05_exploratory/drawing_check.py",
+   "lines": 83,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " drawing_check.py -- EXPLORATORY, not part of the model. The owner's drawing (2026-12-31): 0 above, 1 below, a line; a cross; keep doubling the lines to a circle; flip it sideways and repeat to a sphe"
+  },
+  {
    "file": "./05_exploratory/keep_folding_test.py",
    "lines": 83,
    "banner": false,
@@ -37858,7 +37924,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 2975,
-  "scripts": 218
+  "doc_claims": 2980,
+  "scripts": 219
  }
 }
