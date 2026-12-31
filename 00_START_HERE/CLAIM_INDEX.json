@@ -2993,6 +2993,28 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
+   "line": 7,
+   "section": "Two figures in the grid: predictions, committed before any run",
+   "text": "| | the owner (2026-12-31) | this side |",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
+   "line": 16,
+   "section": "Two figures in the grid: predictions, committed before any run",
+   "text": "- **PULL (the owner's hit):** at every separation where the movement is more than 100 times the movement of one alone, it is toward the other, in 1 and in 3",
+   "numbers": [
+    "100"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -37313,6 +37335,15 @@
    "docstring": " triad_chain_checks.py -- checks for TRIAD_CHAIN_NOTE.md. EXPLORATORY: not part of the model.  Doubling rule (Cayley-Dickson): (a + b l)(c + d l) = (ac - d* b) + (da + b c*) l.    1  the size rule |xy"
   },
   {
+   "file": "./05_exploratory/two_figures_test.py",
+   "lines": 50,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " two_figures_test.py -- EXPLORATORY, not part of the model. Two things set down at rest in this repository's grid of places: do they move toward each other, apart, or not at all? Marks: TWO_FIGURES_PR"
+  },
+  {
    "file": "./05_exploratory/von_neumann_check.py",
    "lines": 50,
    "banner": false,
@@ -39259,7 +39290,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3080,
-  "scripts": 239
+  "doc_claims": 3082,
+  "scripts": 240
  }
 }
