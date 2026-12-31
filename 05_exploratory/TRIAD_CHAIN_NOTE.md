@@ -927,3 +927,25 @@ turn. So turning and size become one motion:
 anything leans. The golden lean is one of endlessly many, chosen by this figure and not required by the construction; and a steady lean gives sizes in
 a fixed ratio, still no size that stands out. A lean also breaks "size is kept", which holds for every isolated quantum system.
 
+## Two figures in the grid (2026-12-31)
+
+The owner predicted, before the run, that two of them pull toward each other. **Miss, under this repository's rule for how places act on each other: they
+push apart**, and only where they overlap. Marks, result and limits: `TWO_FIGURES_PREDICTIONS.md`.
+
+## The star on the cross (2026-12-31)
+
+The owner: "You build your cube at the head with the 0 at the zero in the middle and you have a star of David and your building block ratios ... It's like a
+halo." And: "Where your golden ratio crosses at the top is where the head would be." Script: `05_exploratory/star_check.py`, output beside it. Geometry, checked.
+
+![star](star.png)
+
+- **The cube of members, on its 0 corner and seen from above, is the star.** The 0 and the full corner both fall in the middle. The three corners of charge 1/3 make one
+  triangle and the three of charge 2/3 the other, exactly opposite.
+- **The ratios:** each side is √2 of the cube's edge; side to halo is √3.
+- **Laid on the crossing with two points on the almond's tips, the star's inner corners fall exactly on 0 and 1**, the ends of the bar.
+- **The two spirals cross on the upright twice:** at 0.7085 of the way from the bar to the top, inside the halo, and just above the foot (−1.925, foot −1.936).
+  Neither is an exact point of the figure; 0.7085 is near √2/2 = 0.7071 and is not it.
+
+In physics the same star is drawn for the strong force: the three colours are one triangle and the three anticolours the opposite one (known). Here it is the
+charge table once more in another view, so **it is no new evidence**.
+

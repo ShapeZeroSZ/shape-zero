@@ -2993,6 +2993,74 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 930,
+   "section": "Two figures in the grid (2026-12-31)",
+   "text": "## Two figures in the grid (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 935,
+   "section": "The star on the cross (2026-12-31)",
+   "text": "## The star on the cross (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 942,
+   "section": "The star on the cross (2026-12-31)",
+   "text": "- **The cube of members, on its 0 corner and seen from above, is the star.** The 0 and the full corner both fall in the middle. The three corners of charge 1/3 make one",
+   "numbers": [
+    "1/3"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 943,
+   "section": "The star on the cross (2026-12-31)",
+   "text": "triangle and the three of charge 2/3 the other, exactly opposite.",
+   "numbers": [
+    "2/3"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 946,
+   "section": "The star on the cross (2026-12-31)",
+   "text": "- **The two spirals cross on the upright twice:** at 0.7085 of the way from the bar to the top, inside the halo, and just above the foot (\u22121.925, foot \u22121.936).",
+   "numbers": [
+    "0.7085",
+    "1.925",
+    "1.936"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 947,
+   "section": "The star on the cross (2026-12-31)",
+   "text": "Neither is an exact point of the figure; 0.7085 is near \u221a2/2 = 0.7071 and is not it.",
+   "numbers": [
+    "0.7085",
+    "2/2",
+    "0.7071"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -3011,6 +3079,27 @@
    "text": "- **PULL (the owner's hit):** at every separation where the movement is more than 100 times the movement of one alone, it is toward the other, in 1 and in 3",
    "numbers": [
     "100"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
+   "line": 38,
+   "section": "Result (added after the run; predictions above unchanged, commit d371e50)",
+   "text": "- **Fall-off in 3 directions** (held turn off, less the edge effect), step by step from 6 to 16 apart: powers of about \u22122.6, \u22124.3, \u22125.2, \u22126.0. Gravity is \u22122",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
+   "line": 40,
+   "section": "Result (added after the run; predictions above unchanged, commit d371e50)",
+   "text": "- **Edge effect.** At 14 and 16 apart in 3 directions the raw late numbers turn toward (+). One thing alone at the same place shows the same drift, because it",
+   "numbers": [
+    "14",
+    "16"
    ],
    "status": []
   },
@@ -37317,6 +37406,15 @@
    "docstring": " standing_cross_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"The cross is longer on the bottom, I'd say put it below. That may be significant\". The figure of almond_check.p"
   },
   {
+   "file": "./05_exploratory/star_check.py",
+   "lines": 56,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " star_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"You build your cube at the head with the 0 at the zero in the middle and you have a star of David and your building block"
+  },
+  {
    "file": "./05_exploratory/texture_check.py",
    "lines": 61,
    "banner": false,
@@ -37333,6 +37431,15 @@
    "fixes": [],
    "predictions": 2,
    "docstring": " triad_chain_checks.py -- checks for TRIAD_CHAIN_NOTE.md. EXPLORATORY: not part of the model.  Doubling rule (Cayley-Dickson): (a + b l)(c + d l) = (ac - d* b) + (da + b c*) l.    1  the size rule |xy"
+  },
+  {
+   "file": "./05_exploratory/two_figures_edge_check.py",
+   "lines": 29,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " two_figures_edge_check.py -- EXPLORATORY. Added AFTER two_figures_test.py had run (post hoc): at 14 and 16 apart in 3 directions the late movement changed sign. Suspect: the things spread until they "
   },
   {
    "file": "./05_exploratory/two_figures_test.py",
@@ -39290,7 +39397,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3082,
-  "scripts": 240
+  "doc_claims": 3090,
+  "scripts": 242
  }
 }

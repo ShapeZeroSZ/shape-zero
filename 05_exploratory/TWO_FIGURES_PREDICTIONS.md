@@ -21,3 +21,25 @@ away from denser regions.
 
 **What this does and does not test.** It tests the owner's guess in the model's existing rule for how places affect each other. The construction (line, cross,
 double, full) does not yet have a rule of its own for that, so a miss is a miss for this rule, not for every rule the construction might be given.
+
+---
+
+# Result (added after the run; predictions above unchanged, commit d371e50)
+
+Output: `two_figures_output.txt`. Edge check, added after the run: `two_figures_edge_check.py` and its output.
+
+| | verdict |
+|---|---|
+| the instrument (softening well shows the opposite sign) | **works**: toward, at every separation, by the end |
+| **PULL** (the owner) | **MISS**: by the end of the run the two are further apart at every separation, in 1 and 3 directions, held turn on or off |
+| **PUSH** (this side) | **by the end, yes at every separation; not at every moment**: with the held turn on, the things wobble and briefly move toward each other. As written, the mark did not allow for that |
+| **like gravity** | **no**: away, not toward, and it dies much faster than gravity |
+
+- **Fall-off in 3 directions** (held turn off, less the edge effect), step by step from 6 to 16 apart: powers of about −2.6, −4.3, −5.2, −6.0. Gravity is −2
+  throughout. They affect each other only where they overlap, and the reach grows only because each one spreads.
+- **Edge effect.** At 14 and 16 apart in 3 directions the raw late numbers turn toward (+). One thing alone at the same place shows the same drift, because it
+  spreads to the edge of the box. Taken off, the movement is away there too.
+
+**Reading.** In this repository's rule a fuller place is stiffer, so things leave each other. The softening well pulls, but it is not the model and nothing
+derives it. The owner's construction has still not been given a rule of its own for how two figures act on each other; this miss is for the model's rule.
+
