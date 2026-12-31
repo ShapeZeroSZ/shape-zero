@@ -464,3 +464,34 @@ all, and a family's 32 states are the ways of filling five members (known). Agai
 - the three middles arrive one after another, while colour needs three that are fully alike;
 - it conflicts with "Joined in the middle", where the 8 turns came from 0, 1 and the *first* middle. Both cannot be colour.
 
+## The texture inside (2026-12-31)
+
+The owner: "The middle is every two spheres touching in all of the doubling until it's a full 3d sphere. So space inside
+ends up being highly [textured] and made from many lines and spheres built from them." Script:
+`05_exploratory/texture_check.py`; the question and the expected answer were written in it before the run.
+
+![texture](texture.png)
+
+**Within a round there is one middle**, shared by every touching pair (the owner). That each later round has a middle of
+its own is still an assumption here.
+
+**Asked:** after four rounds, are the three middles alike, as colour's three are, or does the texture remember their
+order? **Expected: it remembers. Result: it remembers.** Average share of each member:
+
+| | 0 | 1 | 1st middle | 2nd middle | 3rd middle |
+|---|---|---|---|---|---|
+| as built | 0.063 | 0.063 | 0.125 | 0.250 | 0.500 |
+| if all alike | 0.2 | 0.2 | 0.2 | 0.2 | 0.2 |
+
+- **The lead "pair and three middles" fails for colour**, as long as the texture counts: the three are ranked, each
+  twice the one before. The pair is exactly alike, always.
+- **The middle is marked after all.** "Joined in the middle" said the finished shape has no marked point. True of the bare
+  shape, not of the shape as built: after round 2 the texture is about nine times thicker near the middle than
+  far from it. So the construction itself singles out the middle, and nothing has to choose it.
+- **Drawn as balls, the texture has a skin inside the ball**, at half its radius, where the centres of the small balls
+  lie. The next round would leave its own, so the layers record the rounds.
+
+**By hand:** laying the lines evenly over each sphere in each round; reading thickness as something that counts.
+**Not shown:** that anything in nature follows this texture. Turning the whole shape carries the texture with it, so
+where the middle sits is still a matter of where the drawing began.
+
