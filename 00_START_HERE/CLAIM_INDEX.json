@@ -956,6 +956,18 @@
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
    "line": 24,
+   "section": "Correction, read first",
+   "text": "- **Added 2026-12-31: the owner's rule is \"a whole and its inversion\"** (last section). Five sections that add a new",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 28,
    "section": "The mirror, as the owner defines it (added 2026-12-31)",
    "text": "## The mirror, as the owner defines it (added 2026-12-31)",
    "numbers": [
@@ -967,7 +979,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 30,
+   "line": 34,
    "section": "The mirror, as the owner defines it (added 2026-12-31)",
    "text": "16 parts:",
    "numbers": [
@@ -977,7 +989,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 42,
+   "line": 46,
    "section": "The mirror, as the owner defines it (added 2026-12-31)",
    "text": "is the one the rule supplies. It works at 16 as at the earlier steps, so **it does not explain the stop",
    "numbers": [
@@ -987,7 +999,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 48,
+   "line": 52,
    "section": "Three things called \"mirror\" \u2014 keep them apart (added 2026-12-31)",
    "text": "## Three things called \"mirror\" \u2014 keep them apart (added 2026-12-31)",
    "numbers": [
@@ -999,7 +1011,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 56,
+   "line": 60,
    "section": "Three things called \"mirror\" \u2014 keep them apart (added 2026-12-31)",
    "text": "- \"The last mirror, 16 \u2192 32\" below is about **mirror 1** only.",
    "numbers": [
@@ -1010,7 +1022,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 59,
+   "line": 63,
    "section": "Three things called \"mirror\" \u2014 keep them apart (added 2026-12-31)",
    "text": "- **Correction to this note.** The chain's last copying, 16 \u2192 32, is mirror 1. It was called antimatter",
    "numbers": [
@@ -1021,7 +1033,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 62,
+   "line": 66,
    "section": "Mind the count (triad log, corrected 2026-12-31)",
    "text": "### Mind the count (triad log, corrected 2026-12-31)",
    "numbers": [
@@ -1033,7 +1045,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 66,
+   "line": 70,
    "section": "Mind the count (triad log, corrected 2026-12-31)",
    "text": "| the chain after five copyings | 32 parts = **16 complex states** | 8 that feel the weak turning, 8 that do not |",
    "numbers": [
@@ -1044,7 +1056,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 67,
+   "line": 71,
    "section": "Mind the count (triad log, corrected 2026-12-31)",
    "text": "| the five yes/no code | **32 complex states** | those 16 and their 16 opposites |",
    "numbers": [
@@ -1056,7 +1068,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 70,
+   "line": 74,
    "section": "Mind the count (triad log, corrected 2026-12-31)",
    "text": "them two splits of \"the same 32\"; **that was wrong**. They agree only if a state and its opposite are",
    "numbers": [
@@ -1066,7 +1078,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 73,
+   "line": 77,
    "section": "Mind the count (triad log, corrected 2026-12-31)",
    "text": "half: five choices \u2194 32 parts \u2194 one family; six \u2194 64 parts \u2194 a family and its mirror 2 copy.",
    "numbers": [
@@ -1077,7 +1089,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 82,
+   "line": 86,
    "section": "The rule",
    "text": "The owner's equation is step 2 at \u03b8 = 45\u00b0, up to an overall turn: |2\u27e9 = (|0\u27e9 + e^(i\u03c6)|1\u27e9)/\u221a2.",
    "numbers": [
@@ -1087,7 +1099,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 89,
+   "line": 93,
    "section": "What five yes/no choices hold",
    "text": "fillings: 16 states with the charges of one family and a neutrino partner; odd fillings are their",
    "numbers": [
@@ -1097,7 +1109,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 94,
+   "line": 98,
    "section": "Answers (triad log), re-checked",
    "text": "**Q1. The hand.** Count the hand as a sixth yes/no and keep only an even total: 16 states of one hand",
    "numbers": [
@@ -1107,7 +1119,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 95,
+   "line": 99,
    "section": "Answers (triad log), re-checked",
    "text": "and their 16 opposites of the other. **Counting the hand in is by hand.** A filling and its opposite",
    "numbers": [
@@ -1117,7 +1129,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 100,
+   "line": 104,
    "section": "Answers (triad log), re-checked",
    "text": "| | parts left fixed (of 16) | mixes the two 8s |",
    "numbers": [
@@ -1127,7 +1139,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 102,
+   "line": 106,
    "section": "Answers (triad log), re-checked",
    "text": "| the one that first exists at 16 | 2 | yes |",
    "numbers": [
@@ -1137,7 +1149,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 107,
+   "line": 111,
    "section": "Answers (triad log), re-checked",
    "text": "**Q3. In print.** Five-bit code: Baez, Huerta 2010. The third-turn at 16 used for three families:",
    "numbers": [
@@ -1147,7 +1159,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 108,
+   "line": 112,
    "section": "Answers (triad log), re-checked",
    "text": "Gillard, Gresnigt 2019; Gresnigt, Gourlay, Varma 2023. The orbifold step: Dixon, Harvey, Vafa,",
    "numbers": [
@@ -1157,7 +1169,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 111,
+   "line": 115,
    "section": "Answers (triad log), re-checked",
    "text": "**The turns that keep the multiplication** have dimension 3, 14, 14, 14 at 4, 8, 16, 32 parts. They",
    "numbers": [
@@ -1171,7 +1183,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 112,
+   "line": 116,
    "section": "Answers (triad log), re-checked",
    "text": "hold colour (hold one unit still: 14 \u2192 8). They do not hold the weak pair's turning.",
    "numbers": [
@@ -1181,7 +1193,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 119,
+   "line": 123,
    "section": "Where the weak pair's turning can come from",
    "text": "- On the 12 coloured parts these are u(2), dimension 4: **one** weak-type su(2) and one phase, and no",
    "numbers": [
@@ -1191,7 +1203,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 122,
+   "line": 126,
    "section": "Where the weak pair's turning can come from",
    "text": "colour, and all 16 parts sit in pairs under it: three colours and one uncoloured, the pattern of a",
    "numbers": [
@@ -1201,7 +1213,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 133,
+   "line": 137,
    "section": "Where the weak pair's turning can come from",
    "text": "**Not explained:** why only one hand feels it. The 16 parts hold only paired states; the partners that",
    "numbers": [
@@ -1211,7 +1223,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 136,
+   "line": 140,
    "section": "Where the weak pair's turning can come from",
    "text": "**A conflict found here.** On the coloured parts the third-turn that is new at 16 **is** a third of a",
    "numbers": [
@@ -1221,7 +1233,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 140,
+   "line": 144,
    "section": "Where the weak pair's turning can come from",
    "text": "[Added 2026-12-31: Gresnigt, arXiv 2601.07857, avoids it by *defining* the forces as what commutes with",
    "numbers": [
@@ -1234,7 +1246,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 141,
+   "line": 145,
    "section": "Where the weak pair's turning can come from",
    "text": "the S\u2083, in \u2102\u2113(10). Title and abstract checked; the paper itself was not read here.]",
    "numbers": [
@@ -1244,7 +1256,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 143,
+   "line": 147,
    "section": "Where the weak pair's turning can come from",
    "text": "**A lead.** The 16-part algebra's own multiplication by the held unit acts on the coloured parts as the",
    "numbers": [
@@ -1254,7 +1266,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 151,
+   "line": 155,
    "section": "Status",
    "text": "| known mathematics | the rule; the mirror; 16 + 16; the dimensions; both third-turns |",
    "numbers": [
@@ -1265,7 +1277,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 154,
+   "line": 158,
    "section": "Status",
    "text": "| failed | left minus right as the source of handedness; the four-strand rule at 32 parts as the source of a single weak force |",
    "numbers": [
@@ -1277,7 +1289,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 155,
+   "line": 159,
    "section": "Status",
    "text": "| retracted | the third-turn at 16 as the source of families, inside this construction; \"16 first reached at five\" as a reason for five |",
    "numbers": [
@@ -1290,7 +1302,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 157,
+   "line": 161,
    "section": "The last mirror, 16 \u2192 32 (triad log's test; re-checked here with separate code)",
    "text": "## The last mirror, 16 \u2192 32 (triad log's test; re-checked here with separate code)",
    "numbers": [
@@ -1301,7 +1313,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 162,
+   "line": 166,
    "section": "The last mirror, 16 \u2192 32 (triad log's test; re-checked here with separate code)",
    "text": "1. **Passes.** The pair's turning can act on one 16 only. It still closes, and it commutes with colour.",
    "numbers": [
@@ -1313,7 +1325,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 163,
+   "line": 167,
    "section": "The last mirror, 16 \u2192 32 (triad log's test; re-checked here with separate code)",
    "text": "2. **The missing partners are there.** The other 16 holds exactly the eight that ignore this turning,",
    "numbers": [
@@ -1323,7 +1335,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 164,
+   "line": 168,
    "section": "The last mirror, 16 \u2192 32 (triad log's test; re-checked here with separate code)",
    "text": "6 coloured and 2 uncoloured. With one phase added **by hand** the charges are 2/3 (\u00d73), \u22121/3 (\u00d73),",
    "numbers": [
@@ -1334,7 +1346,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 166,
+   "line": 170,
    "section": "The last mirror, 16 \u2192 32 (triad log's test; re-checked here with separate code)",
    "text": "3. **Nothing picks a side.** The other 16 has an equally good weak turning of its own, and swapping the",
    "numbers": [
@@ -1344,7 +1356,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 172,
+   "line": 176,
    "section": "The last mirror, 16 \u2192 32 (triad log's test; re-checked here with separate code)",
    "text": "is not exact\". **The reverse does not hold:** a phase that acts on one 16 only makes the mirror uneven",
    "numbers": [
@@ -1354,7 +1366,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 182,
+   "line": 186,
    "section": "Mirror 2: a candidate for removing it (triad log N215; audited there, passed with revisions)",
    "text": "- **On one spot: 8 strands. Checked here with separate code.** The 14 four-strand terms from that",
    "numbers": [
@@ -1364,7 +1376,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 186,
+   "line": 190,
    "section": "Mirror 2: a candidate for removing it (triad log N215; audited there, passed with revisions)",
    "text": "- **In three directions: 16 of one hand.** From the literature (Wen 2013; You, BenTov, Xu 2014), not",
    "numbers": [
@@ -1376,7 +1388,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 188,
+   "line": 192,
    "section": "Mirror 2: a candidate for removing it (triad log N215; audited there, passed with revisions)",
    "text": "- ~~The chain first has 16 of one hand at five copyings: a reason for five that does not use the weak",
    "numbers": [
@@ -1386,7 +1398,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 189,
+   "line": 193,
    "section": "Mirror 2: a candidate for removing it (triad log N215; audited there, passed with revisions)",
    "text": "force.~~ **Struck (triad log, audit of N215):** 16 is a least number, not a stop.",
    "numbers": [
@@ -1396,7 +1408,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 190,
+   "line": 194,
    "section": "Mirror 2: a candidate for removing it (triad log N215; audited there, passed with revisions)",
    "text": "- **In its place (triad log; not audited).** A copy can vanish only if it holds a multiple of 16 states.",
    "numbers": [
@@ -1406,7 +1418,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 194,
+   "line": 198,
    "section": "Mirror 2: a candidate for removing it (triad log N215; audited there, passed with revisions)",
    "text": "| states in the copy | 1 | 2 | 4 | 8 | 16 | 32 |",
    "numbers": [
@@ -1417,7 +1429,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 198,
+   "line": 202,
    "section": "Mirror 2: a candidate for removing it (triad log N215; audited there, passed with revisions)",
    "text": "in fact hidden. Two cautions from this side: the 16 is a necessary condition, not a sufficient one; and",
    "numbers": [
@@ -1427,7 +1439,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 210,
+   "line": 214,
    "section": "Mirror 1: tested, failed",
    "text": "**FAILED (triad log; not re-run here).** The four-strand rule read off the 32 parts leaves colour alone",
    "numbers": [
@@ -1439,7 +1451,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 213,
+   "line": 217,
    "section": "Crossover: do distinctions emerge by themselves? (2026-12-31)",
    "text": "## Crossover: do distinctions emerge by themselves? (2026-12-31)",
    "numbers": [
@@ -1451,7 +1463,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 221,
+   "line": 225,
    "section": "Crossover: do distinctions emerge by themselves? (2026-12-31)",
    "text": "with no direction preferred. All 40 starts settled exactly, at each level.",
    "numbers": [
@@ -1461,7 +1473,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 225,
+   "line": 229,
    "section": "Crossover: do distinctions emerge by themselves? (2026-12-31)",
    "text": "| M1 distinctions emerge at 16 and not at 8 | yes | **yes** |",
    "numbers": [
@@ -1471,7 +1483,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 226,
+   "line": 230,
    "section": "Crossover: do distinctions emerge by themselves? (2026-12-31)",
    "text": "| M2 colour emerges, and no more than colour | no | **no**: all 21 turns of the 7 are kept, not only colour's 8 |",
    "numbers": [
@@ -1481,7 +1493,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 227,
+   "line": 231,
    "section": "Crossover: do distinctions emerge by themselves? (2026-12-31)",
    "text": "| M3 a weak pair emerges between the copies | no | **no**: 1 turn of the copies at 16, 2 at 32; a weak pair needs 3 |",
    "numbers": [
@@ -1492,7 +1504,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 230,
+   "line": 234,
    "section": "Crossover: do distinctions emerge by themselves? (2026-12-31)",
    "text": "**What emerges.** At 8 nothing needs to settle. At 16 and 32 every settled state splits into two independent",
    "numbers": [
@@ -1503,7 +1515,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 232,
+   "line": 236,
    "section": "Crossover: do distinctions emerge by themselves? (2026-12-31)",
    "text": "turns that keep the settled set act on the 7 **or** on the copies and **never mix them** (checked to 1e-11).",
    "numbers": [
@@ -1513,7 +1525,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 241,
+   "line": 245,
    "section": "Keep folding (2026-12-31)",
    "text": "## Keep folding (2026-12-31)",
    "numbers": [
@@ -1525,7 +1537,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 243,
+   "line": 247,
    "section": "Keep folding (2026-12-31)",
    "text": "The owner: \"keep going, keep folding.\" The same settling (by hand), carried on to 128 parts. Script:",
    "numbers": [
@@ -1535,7 +1547,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 250,
+   "line": 254,
    "section": "Keep folding (2026-12-31)",
    "text": "| K2 a weak pair appears | no | **no**: 1, 2, 3, 4 turns of the copies at 16, 32, 64, 128, and they all commute |",
    "numbers": [
@@ -1548,7 +1560,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 251,
+   "line": 255,
    "section": "Keep folding (2026-12-31)",
    "text": "| K3 the 7 narrows by itself | no | **no**: all 21 turns kept at every size |",
    "numbers": [
@@ -1558,7 +1570,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 258,
+   "line": 262,
    "section": "Keep folding (2026-12-31)",
    "text": "| 16 | 0.73 | 0.27 | 0.12 |",
    "numbers": [
@@ -1571,7 +1583,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 259,
+   "line": 263,
    "section": "Keep folding (2026-12-31)",
    "text": "| 32 | 0.58 | 0.36 | 0.06 |",
    "numbers": [
@@ -1584,7 +1596,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 260,
+   "line": 264,
    "section": "Keep folding (2026-12-31)",
    "text": "| 64 | 0.13 | 0.85 | 0.03 |",
    "numbers": [
@@ -1597,7 +1609,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 261,
+   "line": 265,
    "section": "Keep folding (2026-12-31)",
    "text": "| 128 | 0.00 | 1.00 | 0.02 |",
    "numbers": [
@@ -1610,7 +1622,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 264,
+   "line": 268,
    "section": "Keep folding (2026-12-31)",
    "text": "the first turn.** Medians over random starts; at 128 parts 43 of 150 still kept more than 0.02 in the 7s.",
    "numbers": [
@@ -1625,7 +1637,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 267,
+   "line": 271,
    "section": "Keep folding (2026-12-31)",
    "text": "one has to lie inside a 7, and this \u2113 leaves all 21 turns of the 7 free.",
    "numbers": [
@@ -1635,7 +1647,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 268,
+   "line": 272,
    "section": "Keep folding (2026-12-31)",
    "text": "- **What it says about the idea:** in this test distinctions are richest at 16 and fade with further folds. Matter",
    "numbers": [
@@ -1645,7 +1657,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 272,
+   "line": 276,
    "section": "The second ladder: 16 as the new unit (2026-12-31)",
    "text": "## The second ladder: 16 as the new unit (2026-12-31)",
    "numbers": [
@@ -1658,7 +1670,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 274,
+   "line": 278,
    "section": "The second ladder: 16 as the new unit (2026-12-31)",
    "text": "The owner: \"that 128 is not a dot. 32 is two spheres made up of spheres, right? Then 64 is 4 and 128 is 8, has",
    "numbers": [
@@ -1671,7 +1683,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 279,
+   "line": 283,
    "section": "The second ladder: 16 as the new unit (2026-12-31)",
    "text": "states. It is not about the shape: 128 parts is a full sphere. That test also carried **one** ladder on past 8,",
    "numbers": [
@@ -1681,7 +1693,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 282,
+   "line": 286,
    "section": "The second ladder: 16 as the new unit (2026-12-31)",
    "text": "**The count is right, and known** (Radon 1922, Hurwitz 1923, Adams 1962). A *clean turn* keeps every size exactly;",
    "numbers": [
@@ -1693,7 +1705,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 288,
+   "line": 292,
    "section": "The second ladder: 16 as the new unit (2026-12-31)",
    "text": "| **16** | **1** | 8 | **8 + 0** |",
    "numbers": [
@@ -1703,7 +1715,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 289,
+   "line": 293,
    "section": "The second ladder: 16 as the new unit (2026-12-31)",
    "text": "| 32 | 2 | 9 | 8 + 1 |",
    "numbers": [
@@ -1713,7 +1725,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 290,
+   "line": 294,
    "section": "The second ladder: 16 as the new unit (2026-12-31)",
    "text": "| 64 | 4 | 11 | 8 + 3 |",
    "numbers": [
@@ -1724,7 +1736,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 291,
+   "line": 295,
    "section": "The second ladder: 16 as the new unit (2026-12-31)",
    "text": "| 128 | 8 | 15 | 8 + 7 |",
    "numbers": [
@@ -1735,7 +1747,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 292,
+   "line": 296,
    "section": "The second ladder: 16 as the new unit (2026-12-31)",
    "text": "| **256** | **16** | 16 | **16 + 0** |",
    "numbers": [
@@ -1748,7 +1760,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 294,
+   "line": 298,
    "section": "The second ladder: 16 as the new unit (2026-12-31)",
    "text": "- **0, 1, 3, 7 comes back.** At 16 the ladder starts again with a whole sphere of spheres in the place of the",
    "numbers": [
@@ -1758,7 +1770,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 295,
+   "line": 299,
    "section": "The second ladder: 16 as the new unit (2026-12-31)",
    "text": "first dot. The turns were built and checked exactly to 1024 parts; that no more fit is the theorem.",
    "numbers": [
@@ -1770,7 +1782,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 296,
+   "line": 300,
    "section": "The second ladder: 16 as the new unit (2026-12-31)",
    "text": "- **128 is the second ladder filled, as 8 is the first.** The sideways step is the next doubling, 256 = 16 x 16.",
    "numbers": [
@@ -1782,7 +1794,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 302,
+   "line": 306,
    "section": "The drawing (2026-12-31)",
    "text": "## The drawing (2026-12-31)",
    "numbers": [
@@ -1794,7 +1806,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 316,
+   "line": 320,
    "section": "The drawing (2026-12-31)",
    "text": "16**, unlike the rule at the top of this note. The two agree on the spheres, not on the multiplication.",
    "numbers": [
@@ -1804,7 +1816,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 321,
+   "line": 325,
    "section": "The drawing (2026-12-31)",
    "text": "| **a shorter way to the sphere** | with the cross only, turning and flipping reach **6 points** and stop. Double **once** more (45\u00b0) and turning and flipping together keep finding new points: 20,828 in the run, largest ",
    "numbers": [
@@ -1816,7 +1828,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 323,
+   "line": 327,
    "section": "The drawing (2026-12-31)",
    "text": "| one full round | adds one yes/no choice: 2, 4, 8, 16, 32 states after 1 to 5 rounds |",
    "numbers": [
@@ -1827,7 +1839,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 325,
+   "line": 329,
    "section": "The drawing (2026-12-31)",
    "text": "- **Five rounds give the 32 states of the five yes/no code**, one family and its opposites. The match is in the",
    "numbers": [
@@ -1839,7 +1851,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 333,
+   "line": 337,
    "section": "Are steps missing from the drawing? (2026-12-31)",
    "text": "## Are steps missing from the drawing? (2026-12-31)",
    "numbers": [
@@ -1851,7 +1863,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 345,
+   "line": 349,
    "section": "Are steps missing from the drawing? (2026-12-31)",
    "text": "| 3 | 6 | 10 | **14** | 14 |",
    "numbers": [
@@ -1863,7 +1875,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 346,
+   "line": 350,
    "section": "Are steps missing from the drawing? (2026-12-31)",
    "text": "| 4 | 8 | 14 | **30** | 30 |",
    "numbers": [
@@ -1875,7 +1887,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 347,
+   "line": 351,
    "section": "Are steps missing from the drawing? (2026-12-31)",
    "text": "| 5 | 10 | 18 | **62** | 62 |",
    "numbers": [
@@ -1888,7 +1900,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 367,
+   "line": 371,
    "section": "Filled, then split (2026-12-31; corrects \"The drawing\" and \"Are steps missing\")",
    "text": "## Filled, then split (2026-12-31; corrects \"The drawing\" and \"Are steps missing\")",
    "numbers": [
@@ -1900,7 +1912,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 399,
+   "line": 403,
    "section": "Joined in the middle: the triad (2026-12-31)",
    "text": "## Joined in the middle: the triad (2026-12-31)",
    "numbers": [
@@ -1912,7 +1924,19 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 416,
+   "line": 405,
+   "section": "Joined in the middle: the triad (2026-12-31)",
+   "text": "> **Not the owner's rule (corrected 2026-12-31).** This section adds one new member, a \"middle\", each round. That was",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 424,
    "section": "Joined in the middle: the triad (2026-12-31)",
    "text": "- Every state lies on a sphere through the middle, and on only one (500 of 500; the exception is M itself).",
    "numbers": [
@@ -1923,7 +1947,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 430,
+   "line": 438,
    "section": "Joined in the middle: the triad (2026-12-31)",
    "text": "- Repeating it adds one member each time (2, 3, 4, 5, with 3, 8, 15, 24 turns). That is a different count from the",
    "numbers": [
@@ -1934,7 +1958,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 433,
+   "line": 441,
    "section": "One round, complete (2026-12-31; corrects the last panel of \"Joined in the middle\")",
    "text": "## One round, complete (2026-12-31; corrects the last panel of \"Joined in the middle\")",
    "numbers": [
@@ -1946,7 +1970,19 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 454,
+   "line": 443,
+   "section": "One round, complete (2026-12-31; corrects the last panel of \"Joined in the middle\")",
+   "text": "> **Not the owner's rule (corrected 2026-12-31).** This section adds one new member, a \"middle\", each round. That was",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 466,
    "section": "One round, complete (2026-12-31; corrects the last panel of \"Joined in the middle\")",
    "text": "owner's first equation. Drawn as balls, the joined balls fill one solid ball twice as wide (98% with 242 balls).",
    "numbers": [
@@ -1957,7 +1993,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 462,
+   "line": 474,
    "section": "One round, complete (2026-12-31; corrects the last panel of \"Joined in the middle\")",
    "text": "all, and a family's 32 states are the ways of filling five members (known). Against it:",
    "numbers": [
@@ -1967,7 +2003,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 467,
+   "line": 479,
    "section": "The texture inside (2026-12-31)",
    "text": "## The texture inside (2026-12-31)",
    "numbers": [
@@ -1979,7 +2015,19 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 483,
+   "line": 481,
+   "section": "The texture inside (2026-12-31)",
+   "text": "> **Not the owner's rule (corrected 2026-12-31).** This section adds one new member, a \"middle\", each round. That was",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 499,
    "section": "The texture inside (2026-12-31)",
    "text": "| as built | 0.063 | 0.063 | 0.125 | 0.250 | 0.500 |",
    "numbers": [
@@ -1993,7 +2041,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 498,
+   "line": 514,
    "section": "Repeating: does scale appear inside? (2026-12-31)",
    "text": "## Repeating: does scale appear inside? (2026-12-31)",
    "numbers": [
@@ -2005,7 +2053,19 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 508,
+   "line": 516,
+   "section": "Repeating: does scale appear inside? (2026-12-31)",
+   "text": "> **Not the owner's rule (corrected 2026-12-31).** This section adds one new member, a \"middle\", each round. That was",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 528,
    "section": "Repeating: does scale appear inside? (2026-12-31)",
    "text": "| S1 a ladder of different sizes appears inside | yes | **yes**: each middle's share is half the next, 1/2, 1/4, 1/8, ... |",
    "numbers": [
@@ -2017,7 +2077,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 509,
+   "line": 529,
    "section": "Repeating: does scale appear inside? (2026-12-31)",
    "text": "| S2 one step stands out, a size of its own | no | **no**: every step is a factor 2, to round 12 |",
    "numbers": [
@@ -2027,7 +2087,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 511,
+   "line": 531,
    "section": "Repeating: does scale appear inside? (2026-12-31)",
    "text": "| S4 two built states keep a fixed chance of being found the same (worked out beforehand) | 1/3 | **1/3** |",
    "numbers": [
@@ -2038,7 +2098,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 523,
+   "line": 543,
    "section": "Repeating: does scale appear inside? (2026-12-31)",
    "text": "found the same settles at 1/3, as for exactly three equal members: 2, 2.67, 2.91, 2.98, 3.00, ... It is the first thing",
    "numbers": [
@@ -2052,7 +2112,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 528,
+   "line": 548,
    "section": "Repeating: does scale appear inside? (2026-12-31)",
    "text": "there after round 2 and blurs from round 3 on. The drawn sphere also becomes **thin at its joining point** (0.19 of average",
    "numbers": [
@@ -2062,7 +2122,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 532,
+   "line": 552,
    "section": "von Neumann's numbers (2026-12-31)",
    "text": "## von Neumann's numbers (2026-12-31)",
    "numbers": [
@@ -2074,7 +2134,19 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 543,
+   "line": 554,
+   "section": "von Neumann's numbers (2026-12-31)",
+   "text": "> **Not the owner's rule (corrected 2026-12-31).** This section adds one new member, a \"middle\", each round. That was",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 567,
    "section": "von Neumann's numbers (2026-12-31)",
    "text": "| occurs inside 5 | 16 | 8 | 4 | 2 | 1 |",
    "numbers": [
@@ -2084,7 +2156,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 544,
+   "line": 568,
    "section": "von Neumann's numbers (2026-12-31)",
    "text": "| share in the drawing | 1/16 | 1/16 | 1/8 | 1/4 | 1/2 |",
    "numbers": [
@@ -2098,7 +2170,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 545,
+   "line": 569,
    "section": "von Neumann's numbers (2026-12-31)",
    "text": "| the two multiplied | 1 | 1/2 | 1/2 | 1/2 | 1/2 |",
    "numbers": [
@@ -2111,7 +2183,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 554,
+   "line": 578,
    "section": "von Neumann's numbers (2026-12-31)",
    "text": "**The four operations.** Adding and multiplying stay inside the whole numbers. Subtracting and dividing do not: 2 - 5 and 2/5",
    "numbers": [
@@ -2121,7 +2193,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 559,
+   "line": 583,
    "section": "von Neumann's numbers (2026-12-31)",
    "text": "Collecting in *every way* what is there, which is premise P0 of this repository, grows 0, 1, 2, 4, 16, 65,536: steps of",
    "numbers": [
@@ -2133,7 +2205,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 560,
+   "line": 584,
    "section": "von Neumann's numbers (2026-12-31)",
    "text": "2, 2, 4, 4,096. It has drift built in. **Not shown:** that this gives a size for anything. The 16 here and the 16 of a",
    "numbers": [
@@ -2141,6 +2213,83 @@
     "16"
    ],
    "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 587,
+   "section": "The whole and its inversion (2026-12-31)",
+   "text": "## The whole and its inversion (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 593,
+   "section": "The whole and its inversion (2026-12-31)",
+   "text": "mirror x\\* (checked at 1 to 32 parts). So",
+   "numbers": [
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 602,
+   "section": "The whole and its inversion (2026-12-31)",
+   "text": "| members after 1 to 5 rounds | 2, 4, 8, 16, 32 |",
+   "numbers": [
+    "16",
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 609,
+   "section": "The whole and its inversion (2026-12-31)",
+   "text": "| parts | 1, 2, 4, 8 | 16, 32 |",
+   "numbers": [
+    "16",
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 613,
+   "section": "The whole and its inversion (2026-12-31)",
+   "text": "If \"a whole and its inversion\" is taken to mean that one undoes the other, **the rule stops by itself after 8 is doubled**: 16 can",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 614,
+   "section": "The whole and its inversion (2026-12-31)",
+   "text": "be formed, but it is not a whole in that sense. (Known: 1, 2, 4, 8 are the only such systems; Hurwitz 1898,",
+   "numbers": [
+    "1898"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 618,
+   "section": "The whole and its inversion (2026-12-31)",
+   "text": "inside, is open again for this rule. And it stops at 16 parts, one doubling short of the 32 that hold a family.",
+   "numbers": [
+    "16",
+    "32"
+   ],
+   "status": [
+    "OPEN"
+   ]
   },
   {
    "file": "./04_scripts/c1s/README.md",
@@ -36265,6 +36414,15 @@
    "docstring": " drawing_check.py -- EXPLORATORY, not part of the model. The owner's drawing (2026-12-31): 0 above, 1 below, a line; a cross; keep doubling the lines to a circle; flip it sideways and repeat to a sphe"
   },
   {
+   "file": "./05_exploratory/inversion_check.py",
+   "lines": 39,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " inversion_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"It's not a new set, it's an inversion added because it's doubling a whole\".  Rule read: next = a whole and its inver"
+  },
+  {
    "file": "./05_exploratory/keep_folding_test.py",
    "lines": 83,
    "banner": false,
@@ -38283,7 +38441,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3006,
-  "scripts": 225
+  "doc_claims": 3019,
+  "scripts": 226
  }
 }
