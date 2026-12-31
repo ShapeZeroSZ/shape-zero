@@ -1899,6 +1899,40 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 399,
+   "section": "Joined in the middle: the triad (2026-12-31)",
+   "text": "## Joined in the middle: the triad (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 416,
+   "section": "Joined in the middle: the triad (2026-12-31)",
+   "text": "- Every state lies on a sphere through the middle, and on only one (500 of 500; the exception is M itself).",
+   "numbers": [
+    "500",
+    "500"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 430,
+   "section": "Joined in the middle: the triad (2026-12-31)",
+   "text": "- Repeating it adds one member each time (2, 3, 4, 5, with 3, 8, 15, 24 turns). That is a different count from the",
+   "numbers": [
+    "15",
+    "24"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -36048,6 +36082,15 @@
    "docstring": " second_ladder_check.py -- EXPLORATORY, not part of the model. The owner's count (2026-12-31): \"32 is two spheres made up of spheres, then 64 is 4 and 128 is 8 -- has that even made enough to turn sid"
   },
   {
+   "file": "./05_exploratory/shared_middle_check.py",
+   "lines": 70,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " shared_middle_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): the spheres \"don't separate, they would be connected in the middle and the doubling after that would eventually o"
+  },
+  {
    "file": "./05_exploratory/triad_chain_checks.py",
    "lines": 235,
    "banner": false,
@@ -37994,7 +38037,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 2985,
-  "scripts": 220
+  "doc_claims": 2988,
+  "scripts": 221
  }
 }
