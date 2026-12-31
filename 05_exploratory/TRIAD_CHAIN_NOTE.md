@@ -495,3 +495,37 @@ order? **Expected: it remembers. Result: it remembers.** Average share of each m
 **Not shown:** that anything in nature follows this texture. Turning the whole shape carries the texture with it, so
 where the middle sits is still a matter of where the drawing began.
 
+## Repeating: does scale appear inside? (2026-12-31)
+
+The owner: keep repeating, and "eventually the information inside would have to create scale within itself which is what
+matter and relativity needs." Script: `05_exploratory/scale_check.py`, output beside it. Expectations were written
+in it before the run.
+
+![scale](scale.png)
+
+| | expected | result |
+|---|---|---|
+| S1 a ladder of different sizes appears inside | yes | **yes**: each middle's share is half the next, 1/2, 1/4, 1/8, ... |
+| S2 one step stands out, a size of its own | no | **no**: every step is a factor 2, to round 12 |
+| S3 the drawn skins pile up like rings | no | **no**: they blur; the shape stops changing by round 4 or 5 |
+| S4 two built states keep a fixed chance of being found the same (worked out beforehand) | 1/3 | **1/3** |
+
+**Scale: yes as ratios, no as a size.** Everything inside is bigger or smaller than something else, and nothing says how big
+any of it is. That suits relativity, which has no outside ruler. Matter needs more: a particular size that stands out.
+Exact repetition cannot give one, because every step is like every other.
+
+**What would (known).** If the rule changes a little from round to round, the change can build up until one step is
+different from the rest, and that sets a size. Most of the proton's mass is understood this way (dimensional
+transmutation). Here something in the rule would have to drift. This repository closed that route for its own
+ladder because nothing in it flows (`03_current/HIERARCHIES.md`).
+
+**It acts like three.** The members keep growing, 2, 3, 4, 5, ..., but the chance that two independently built states are
+found the same settles at 1/3, as for exactly three equal members: 2, 2.67, 2.91, 2.98, 3.00, ... It is the first thing
+here that stops by itself. **Cautions:** it rests on laying the lines evenly each round, which gives the halving; another
+common count of members (entropy) settles at 4; and the members are ranked, not alike, so it is not colour.
+
+**Correction to "The texture inside".** "The layers record the rounds" is wrong for the drawn balls: the inner skin is
+there after round 2 and blurs from round 3 on. The drawn sphere also becomes **thin at its joining point** (0.19 of average
+from round 5), thick between about 0.2 and 0.6 of its radius, and thin again at the outer skin. The order is
+remembered in the members' shares, not in rings.
+
