@@ -1135,3 +1135,18 @@ The owner, asked what 0 does: "I've said it as simple as what is, what isn't, an
 **On the push.** "What isn't" can only be said against "what is"; neither can be stated alone, and stating both gives the difference. That is an argument about meaning, by which one never has only 0. It is not a cause in time, and it does
 not show that nothing must become something. The sign in the product (which way round) is not given by is / isn't and is extra.
 
+## Played either way: the sign (2026-12-31)
+
+The owner: "It does supply both because at any time you can play the piano in the opposite direction, any and all of the keys are available. That's what the root of everything has to be." Script:
+`05_exploratory/both_ways_check.py`, output beside it. Known algebra, counted.
+
+- **The sign is the direction of play.** Two different keys in the other order give the opposite, at 4 to 32 parts. So the difference read one way is plus and the other way minus. This answers "the sign ... is extra" above.
+- **Every key reversed is the whole piano played backwards**, and it is the same piano, at 4 to 32 parts. That reversal is the owner's inversion.
+- **Any key may be reversed, but the clocks may not be set freely.** At 8 parts the seven clocks can be set in 128 ways; 16 keep the clock in every combination. Those 16 are exactly what reversing keys gives from any one
+  of them.
+
+**So three statements of the owner's fix the numbers completely at 8 parts:** the third key is the difference; order gives the sign; the clock runs in every combination. Nothing is left but which way each key is called forward. This is the known
+uniqueness of these numbers (the octonions).
+
+**Not shown.** "The root of everything" is a claim about the world; this is about one set of numbers. Both ways being equally good is also why nothing here prefers left to right or matter to its opposite, which nature does.
+

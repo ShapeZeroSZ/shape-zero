@@ -993,7 +993,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 59,
+   "line": 60,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1005,7 +1005,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 64,
+   "line": 65,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1016,7 +1016,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 70,
+   "line": 71,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1029,7 +1029,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 78,
+   "line": 79,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -3678,6 +3678,50 @@
    "text": "- **Each doubling is one more is / isn't question.** Label every direction by its answers. **The product of two directions is the direction labelled by their difference**, up to a sign: every product, 2 to 32 parts.",
    "numbers": [
     "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1138,
+   "section": "Played either way: the sign (2026-12-31)",
+   "text": "## Played either way: the sign (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1143,
+   "section": "Played either way: the sign (2026-12-31)",
+   "text": "- **The sign is the direction of play.** Two different keys in the other order give the opposite, at 4 to 32 parts. So the difference read one way is plus and the other way minus. This answers \"the sign ... is extra\" abo",
+   "numbers": [
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1144,
+   "section": "Played either way: the sign (2026-12-31)",
+   "text": "- **Every key reversed is the whole piano played backwards**, and it is the same piano, at 4 to 32 parts. That reversal is the owner's inversion.",
+   "numbers": [
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1145,
+   "section": "Played either way: the sign (2026-12-31)",
+   "text": "- **Any key may be reversed, but the clocks may not be set freely.** At 8 parts the seven clocks can be set in 128 ways; 16 keep the clock in every combination. Those 16 are exactly what reversing keys gives from any one",
+   "numbers": [
+    "128",
+    "16",
+    "16"
    ],
    "status": []
   },
@@ -37847,6 +37891,15 @@
    "docstring": " always_missing_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"after having a new whole I'm missing the 2 and have to keep adding it but the act of adding it creates a new 1\""
   },
   {
+   "file": "./05_exploratory/both_ways_check.py",
+   "lines": 39,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " both_ways_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"It does supply both because at any time you can play the piano in the opposite direction, any and all of the keys ar"
+  },
+  {
    "file": "./05_exploratory/calculus_check.py",
    "lines": 53,
    "banner": false,
@@ -40108,7 +40161,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3144,
-  "scripts": 252
+  "doc_claims": 3148,
+  "scripts": 253
  }
 }
