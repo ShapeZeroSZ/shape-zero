@@ -33,8 +33,13 @@ Every level is the same four moves: **line, cross, double, full.** Between level
     |2⟩ = ( |0⟩ + e^(iφ) |1⟩ ) / √2                         the cross; φ is the flip
     next = cos θ · whole + sin θ · other ℓ,   ℓ x = x⁻¹ ℓ      the whole doubled by its inversion
 
-Read with the owner's "ghost": `cos θ · whole` is the old self, left where it was and fainter; `sin θ · other` is its inversion; ℓ is a turn into a direction that was not there
-before. At the equal split the old self is √2 fainter each time, and what the doubling adds makes up exactly what it lost: the whole stays 1.
+Read with the owner's "ghost": the first term is the old self, left where it was; the second is its inversion; ℓ is a turn into a direction that was not there before.
+
+**Corrected by the owner (2026-12-31): "The ghost can't be fainter otherwise there's no need to double. It ends."** So at the equal split the rule is, undivided,
+
+    next = whole + inversion ℓ
+
+The old self stays at full strength, 1, and the whole grows by √2 in size, twice in amount, at each doubling. Dividing by √2 each time, as written further up, keeps only the shares; it is the same state seen as parts of 1.
 
 ## What stands
 
@@ -47,7 +52,7 @@ before. At the equal split the old self is √2 fainter each time, and what the 
 | What a whole does **to something else**, its inversion undoes at 1, 2, 4, 8 parts and not at 16 | known, checked | `inversion_check.py` |
 | Past 8, the largest stretch is √2 for each doubling | **the owner's prediction, then measured to 128 parts** | `root_two_check.py` |
 | Doubling a whole into its own gaps, with balls √2 apart, fits exactly at 8 directions and leaves no room for a third | known, checked | `room_check.py` |
-| The old self stays in the whole, unturned and √2 fainter each doubling, while the whole stays 1 | follows from the equation, checked to 128 parts | `ghost_equation_check.py` |
+| The old self stays in the whole unturned and at full strength, and the whole grows √2 each doubling (as shares of 1: the old self is √2 less each time) | follows from the equation, checked to 128 parts | `full_ghost_check.py`, `ghost_equation_check.py` |
 | A three-step clock (x to y to z and back to x) runs in **every** combination at 4 and 8 parts, and only in some from 16 on | the owner's requirement; known, counted | `clock_check.py` |
 | Label each direction by is / isn't, one question for each doubling: two directions multiplied give the one where they differ, up to a sign | known, checked to 32 parts | `difference_check.py` |
 | At 8 parts, *is / isn't / difference*, played either way, with the clock kept in every combination, leaves **one** set of numbers: all settings that work differ only by reversed keys | the owner's three requirements; known, counted | `both_ways_check.py` |

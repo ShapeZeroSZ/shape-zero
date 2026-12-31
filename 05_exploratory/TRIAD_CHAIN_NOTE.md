@@ -1174,3 +1174,12 @@ and there's a difference between them 2." A view about time, recorded as the own
 - **It has a known relative (Page and Wootters, 1983):** a whole that does not change at all, in which one part changes *as compared with* another part. Seen from inside there is time; from outside there is none.
 - **It is a reading, not a result.** The construction does not yet show how the parts come to be compared, nor why the order looks one-way.
 
+## The ghost is not fainter (2026-12-31)
+
+The owner: "The ghost can't be fainter otherwise there's no need to double. It ends." Script: `05_exploratory/full_ghost_check.py`, output beside it. "Fainter" above came from dividing by √2 at each step, which this side had put in.
+
+- **Undivided, next = old + inversion ℓ:** the first self stays at 1 for ever, every part has size 1, and the whole grows: size 1, √2, 2, 2√2, ...; amount (size squared) 1, 2, 4, 8, ... to 128.
+- **The two are the same state up to size.** Quantum mechanics uses only shares, so it cannot tell them apart. The choice matters only if size itself means something.
+- **What it costs:** "the whole stays 1" no longer holds of the amount, only of each part. "It's doubling to stay what it is" is then true of the *old self*, which is kept exactly, and not of the total. Where the added amount comes from is
+  not explained; in physics an amount that doubles from nothing is not allowed for anything conserved, such as energy.
+

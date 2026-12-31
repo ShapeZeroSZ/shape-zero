@@ -1,0 +1,8 @@
+parts | shares: first self, whole | full: first self, whole, amount (size squared), size of every part | same state up to size
+    2 | 0.707  1.000 | 1.000    1.414 = sqrt2^1     2  all 1 | True
+    4 | 0.500  1.000 | 1.000    2.000 = sqrt2^2     4  all 1 | True
+    8 | 0.354  1.000 | 1.000    2.828 = sqrt2^3     8  all 1 | True
+   16 | 0.250  1.000 | 1.000    4.000 = sqrt2^4    16  all 1 | True
+   32 | 0.177  1.000 | 1.000    5.657 = sqrt2^5    32  all 1 | True
+   64 | 0.125  1.000 | 1.000    8.000 = sqrt2^6    64  all 1 | True
+  128 | 0.088  1.000 | 1.000   11.314 = sqrt2^7   128  all 1 | True
