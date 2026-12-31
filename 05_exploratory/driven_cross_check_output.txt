@@ -1,0 +1,12 @@
+eyes 0.387 to each side of the upright
+height   speed down on the upright   how far out it falls to half   a thing slightly off the upright is carried
+  0.614        0.564                          1.290        back toward it (0.42)   head
+  0.000        0.991                          0.835        back toward it (1.13)   bar
+ -0.600        2.402                          0.484        back toward it (4.48)   
+ -0.900        4.278                          0.406        back toward it (7.45)   
+ -1.162        5.164                          0.387        away from it (4.08)   between the eyes
+ -1.500        2.147                          0.276        away from it (7.81)   
+ -1.937        0.400                          0.279        away from it (1.64)   foot
+ -2.200        0.113                          0.237        away from it (0.69)   
+gathering turns to spreading at height [-1.104]
+the run meets its floor at -2.426, 0.490 below the foot: speed there 1.3e-16; just beside it things go sideways, outward: True

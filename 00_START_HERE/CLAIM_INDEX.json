@@ -3182,6 +3182,64 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1012,
+   "section": "Driven down (2026-12-31)",
+   "text": "## Driven down (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1017,
+   "section": "Driven down (2026-12-31)",
+   "text": "- **Straight: yes.** Exactly along the upright, with nothing sideways. From the head to just above the eyes (height \u22121.10) anything slightly off the upright is carried back to it.",
+   "numbers": [
+    "1.10"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1018,
+   "section": "Driven down (2026-12-31)",
+   "text": "- **Narrow: yes, and narrowing.** Half the speed is lost at 1.29 to the side at the head, 0.84 at the bar, 0.39 between the eyes, 0.28 at the foot.",
+   "numbers": [
+    "1.29",
+    "0.84",
+    "0.39",
+    "0.28"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1019,
+   "section": "Driven down (2026-12-31)",
+   "text": "- **A floor: yes.** The run stops at \u22122.43, 0.49 below the foot, and turns outward to both sides, as a jet does on the ground.",
+   "numbers": [
+    "2.43",
+    "0.49"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1020,
+   "section": "Driven down (2026-12-31)",
+   "text": "- **But it does not drive at the foot.** It is strongest between the eyes (5.16) and has fallen to 0.40 at the foot. Below \u22121.10 it spreads instead of gathering.",
+   "numbers": [
+    "5.16",
+    "0.40",
+    "1.10"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -37401,6 +37459,15 @@
    "docstring": " drawing_check.py -- EXPLORATORY, not part of the model. The owner's drawing (2026-12-31): 0 above, 1 below, a line; a cross; keep doubling the lines to a circle; flip it sideways and repeat to a sphe"
   },
   {
+   "file": "./05_exploratory/driven_cross_check.py",
+   "lines": 24,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " driven_cross_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"it looked like the cross is being driven into the ground by it. That would be a narrow straight downward force\". "
+  },
+  {
    "file": "./05_exploratory/fish_check.py",
    "lines": 54,
    "banner": false,
@@ -39536,7 +39603,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3100,
-  "scripts": 244
+  "doc_claims": 3105,
+  "scripts": 245
  }
 }

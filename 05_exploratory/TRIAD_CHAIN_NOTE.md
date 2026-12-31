@@ -1009,3 +1009,15 @@ run. The 1/distance is what an ordinary fluid does on a flat page, which was cho
 is exactly a −2 power, as gravity's (checked). So the figure neither gives gravity's fall-off nor rules it out: **the speed is the missing piece**, and putting in 1/√(distance) would be
 putting gravity in by hand.
 
+## Driven down (2026-12-31)
+
+The owner: "it looked like the cross is being driven into the ground by it. That would be a narrow straight downward force." Script:
+`05_exploratory/driven_cross_check.py`, output beside it. Same assumed flow: an ordinary fluid, two held inward whirls.
+
+- **Straight: yes.** Exactly along the upright, with nothing sideways. From the head to just above the eyes (height −1.10) anything slightly off the upright is carried back to it.
+- **Narrow: yes, and narrowing.** Half the speed is lost at 1.29 to the side at the head, 0.84 at the bar, 0.39 between the eyes, 0.28 at the foot.
+- **A floor: yes.** The run stops at −2.43, 0.49 below the foot, and turns outward to both sides, as a jet does on the ground.
+- **But it does not drive at the foot.** It is strongest between the eyes (5.16) and has fallen to 0.40 at the foot. Below −1.10 it spreads instead of gathering.
+
+It is a jet between two whirls (known). What flows, and why inward, is still not given by the figure.
+
