@@ -1004,5 +1004,8 @@ beside it. Same flow as "The physics of the two spirals": two inward whirls, hel
   one golden spiral, so the two calculations agree, and both say: not our gravity.
 
 **What would be needed (known).** Gravity can be drawn as a run of space inward, and then the speed must grow as 1/√(distance). Here it grows as 1/distance, too steeply.
-A spiral with a steady lean always gives 1/distance; a different run needs a lean that changes with distance.
+~~A spiral with a steady lean always gives 1/distance.~~ **Corrected:** the spiral gives only the *direction* of the
+run. The 1/distance is what an ordinary fluid does on a flat page, which was chosen on this side. The same spiral run at 1/√(distance) keeps its 17.03° lean everywhere and its push
+is exactly a −2 power, as gravity's (checked). So the figure neither gives gravity's fall-off nor rules it out: **the speed is the missing piece**, and putting in 1/√(distance) would be
+putting gravity in by hand.
 

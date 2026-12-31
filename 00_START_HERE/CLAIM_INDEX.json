@@ -3172,6 +3172,16 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1008,
+   "section": "The funnel at the top (2026-12-31)",
+   "text": "run. The 1/distance is what an ordinary fluid does on a flat page, which was chosen on this side. The same spiral run at 1/\u221a(distance) keeps its 17.03\u00b0 lean everywhere and its push",
+   "numbers": [
+    "17.03"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -39526,7 +39536,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3099,
+  "doc_claims": 3100,
   "scripts": 244
  }
 }
