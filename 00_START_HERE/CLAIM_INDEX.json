@@ -3284,6 +3284,60 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1039,
+   "section": "Four spirals, and three directions (2026-12-31)",
+   "text": "## Four spirals, and three directions (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1046,
+   "section": "Four spirals, and three directions (2026-12-31)",
+   "text": "| page, two or four spirals | 1/8 | 1/2 |",
+   "numbers": [
+    "1/8",
+    "1/2"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1047,
+   "section": "Four spirals, and three directions (2026-12-31)",
+   "text": "| space, two or four spirals | 1/32 | **1/4** |",
+   "numbers": [
+    "1/32",
+    "1/4"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1050,
+   "section": "Four spirals, and three directions (2026-12-31)",
+   "text": "- **The third direction does**, and gives 1/4 if the inward run *is* the force. That is a change of reading from the sections above, where the force was the push on something carried; under",
+   "numbers": [
+    "1/4"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1054,
+   "section": "Four spirals, and three directions (2026-12-31)",
+   "text": "The 1/4 is known (Gauss's law): anything drawn evenly into a point in three directions thins as 1/r\u00b2. It holds for any inward pull, so it is not evidence for the spirals. The owner's flip gives",
+   "numbers": [
+    "1/4"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -37530,6 +37584,15 @@
    "docstring": " fish_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"the cross is three things and yet 1 ... it breaks its own rule when drawn and I have to draw another cross and eventually"
   },
   {
+   "file": "./05_exploratory/four_spirals_check.py",
+   "lines": 34,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " four_spirals_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"sounds like we would need two more spirals to get 1/4. I guess if it were 3 dimensional maybe the other side has "
+  },
+  {
    "file": "./05_exploratory/inversion_check.py",
    "lines": 39,
    "banner": false,
@@ -39656,7 +39719,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3109,
-  "scripts": 246
+  "doc_claims": 3114,
+  "scripts": 247
  }
 }

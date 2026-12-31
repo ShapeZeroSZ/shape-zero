@@ -1036,3 +1036,21 @@ things, not a result of the construction. It gives no particular mass, since the
 
 **Likeness only:** two mirrored spirals and two opposite light-like motions both leave something neither has alone. Nothing here derives one from the other.
 
+## Four spirals, and three directions (2026-12-31)
+
+The owner: "sounds like we would need two more spirals to get 1/4. I guess if it were 3 dimensional maybe the other side has two more since no one is crucified in 2 dimensions."
+Script: `05_exploratory/four_spirals_check.py`, output beside it. Inward part only, taken to spread evenly over the directions there are.
+
+| at twice the distance | push on something carried by the run | the inward run read as the force itself |
+|---|---|---|
+| page, two or four spirals | 1/8 | 1/2 |
+| space, two or four spirals | 1/32 | **1/4** |
+
+- **The number of spirals does not matter to the fading.** Two more only make it stronger.
+- **The third direction does**, and gives 1/4 if the inward run *is* the force. That is a change of reading from the sections above, where the force was the push on something carried; under
+  that reading space makes it worse, 1/32. The two readings may not be mixed.
+- **What four do:** with the second pair a quarter turn round the upright, the pull is nearly the same from every side (uneven by 0.8% at distance 2, against 16.9% for two).
+
+The 1/4 is known (Gauss's law): anything drawn evenly into a point in three directions thins as 1/r². It holds for any inward pull, so it is not evidence for the spirals. The owner's flip gives
+the third direction; that the pull spreads evenly, and why it is inward, are assumed.
+
