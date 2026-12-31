@@ -3132,6 +3132,46 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 992,
+   "section": "The funnel at the top (2026-12-31)",
+   "text": "## The funnel at the top (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 999,
+   "section": "The funnel at the top (2026-12-31)",
+   "text": "- **There is one.** Above the head the arms open 121\u00b0 wide, to a rim at height 0.871, about 1.01 to each side (the top of the cross is at 0.866: near, not equal).",
+   "numbers": [
+    "121",
+    "0.871",
+    "1.01",
+    "0.866"
+   ],
+   "status": [
+    "OPEN"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1000,
+   "section": "The funnel at the top (2026-12-31)",
+   "text": "- **It has a measured push, inward and down.** At the head it is 0.24, at the top of the cross 0.145, at height 2 0.028, at height 4 0.005 (in units where one eye's swirl",
+   "numbers": [
+    "0.24",
+    "0.145",
+    "0.028",
+    "0.005"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -37504,6 +37544,15 @@
    "docstring": " texture_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"The middle is every two spheres touching in all of the doubling until it's a full 3d sphere. So space inside ends up b"
   },
   {
+   "file": "./05_exploratory/top_funnel_check.py",
+   "lines": 46,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " top_funnel_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"there is still a funnel from the spiral at the top. I was trying to see if that had a measured force\". The funnel: "
+  },
+  {
    "file": "./05_exploratory/triad_chain_checks.py",
    "lines": 235,
    "banner": false,
@@ -39477,7 +39526,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3096,
-  "scripts": 243
+  "doc_claims": 3099,
+  "scripts": 244
  }
 }

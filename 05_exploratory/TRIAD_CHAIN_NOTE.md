@@ -989,3 +989,20 @@ else would feel".
   is what is left.
 - **A likeness, not a derivation.** The inward flow falls off as 1/r, not as gravity does, and nothing here says why a spiral should both turn and draw in.
 
+## The funnel at the top (2026-12-31)
+
+The owner: "there is still a funnel from the spiral at the top. I was trying to see if that had a measured force." Script: `05_exploratory/top_funnel_check.py`, output
+beside it. Same flow as "The physics of the two spirals": two inward whirls, held fixed.
+
+![top funnel](top_funnel.png)
+
+- **There is one.** Above the head the arms open 121° wide, to a rim at height 0.871, about 1.01 to each side (the top of the cross is at 0.866: near, not equal).
+- **It has a measured push, inward and down.** At the head it is 0.24, at the top of the cross 0.145, at height 2 0.028, at height 4 0.005 (in units where one eye's swirl
+  is 1). It grows all the way down to just above the eyes.
+- **From far off the push comes to depend on distance alone**, to within 5% whichever side it is measured from.
+- **How it weakens:** near the figure as about the −3.7 power of the distance, far off tending to −3. Gravity is −2. The −3 is the same 1/r³ that keeps a falling body on
+  one golden spiral, so the two calculations agree, and both say: not our gravity.
+
+**What would be needed (known).** Gravity can be drawn as a run of space inward, and then the speed must grow as 1/√(distance). Here it grows as 1/distance, too steeply.
+A spiral with a steady lean always gives 1/distance; a different run needs a lean that changes with distance.
+
