@@ -1103,3 +1103,23 @@ leaves one flat circle, the plane of 1 and the whole's own direction, so nothing
 itself are all free, so it agrees with what is written. **The cost:** a rule that allows every level predicts none. What picks the level, and what turns a potential into something that happened, is now the open question.
 It is also open in quantum mechanics, where a state gives the chances and not the outcome (the measurement problem). "Potential" here is the philosopher's word, what could be, and not the physicist's potential energy.
 
+## The three-step clock (2026-12-31)
+
+The owner: "0 forces it to double, it's whole is what nothing does. So all we need is something like the DNA of the world that keeps a three step clock in every combination. And maybe it's like a piano ... not every set of
+keys makes a song." Script: `05_exploratory/clock_check.py`, output beside it. The reading of "clock" is this side's: x times y gives z, y times z gives x, z times x gives y.
+
+| parts | single keys | two keys struck together | any mixture |
+|---|---|---|---|
+| 4 | all | all (3 of 3) | all |
+| 8 | all | all (441 of 441) | all |
+| 16 | all | 45% (7,413 of 16,485) | none of 2,000 drawn |
+| 32 | all | 27% (102,189 of 378,045) | none of 2,000 drawn |
+
+- **"In every combination" is a real requirement and it picks a limit:** 8 parts. It allows 4 as well. Known: a product of this kind exists only in 3 and 7 directions.
+- **"Not every set of keys makes a song" is true from 16 on.** Single keys always keep the clock; most chords do not. At 16, 168 pairs of chords give nothing at all, two things whose product is 0, and
+  168 come out √2 too large.
+- **Not independent of what stood before:** it is the edge at 8 again, seen as a rule for what may be combined. The clock was read into the words after knowing the numbers well.
+- **DNA** has three-letter words from four letters, 64 in all. The numbers match sizes in this chain and are not evidence.
+
+"0 forces it to double" and "it's a potential" are both the owner's, said in turn. They fit if 0 gives the push and nothing fixes how far it goes; that reading is this side's.
+

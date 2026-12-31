@@ -1,0 +1,8 @@
+ 4 parts,  3 keys: single keys 3 of 3 pairs keep the clock; two-key chords 3 of 3 (100.0%); any mixture, drawn at random: 100.0%
+          size of the third, for two-key chords: {1.0: 3}
+ 8 parts,  7 keys: single keys 21 of 21 pairs keep the clock; two-key chords 441 of 441 (100.0%); any mixture, drawn at random: 100.0%
+          size of the third, for two-key chords: {1.0: 441}
+16 parts, 15 keys: single keys 105 of 105 pairs keep the clock; two-key chords 7413 of 16485 (45.0%); any mixture, drawn at random: 0.0%
+          size of the third, for two-key chords: {0.0: 168, 1.0: 16149, 1.414: 168}
+32 parts, 31 keys: single keys 465 of 465 pairs keep the clock; two-key chords 102189 of 378045 (27.0%); any mixture, drawn at random: 0.0%
+          size of the third, for two-key chords: {0.0: 2520, 1.0: 373005, 1.414: 2520}

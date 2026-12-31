@@ -46,6 +46,7 @@ before. At the equal split the old self is √2 fainter each time, and what the 
 | Past 8, the largest stretch is √2 for each doubling | **the owner's prediction, then measured to 128 parts** | `root_two_check.py` |
 | Doubling a whole into its own gaps, with balls √2 apart, fits exactly at 8 directions and leaves no room for a third | known, checked | `room_check.py` |
 | The old self stays in the whole, unturned and √2 fainter each doubling, while the whole stays 1 | follows from the equation, checked to 128 parts | `ghost_equation_check.py` |
+| A three-step clock (x to y to z and back to x) runs in **every** combination at 4 and 8 parts, and only in some from 16 on | the owner's requirement; known, counted | `clock_check.py` |
 
 All scripts are in this folder; `construction_picture.py` draws the picture.
 
@@ -71,4 +72,6 @@ which the drawing does not.
 - Why there is only one weak force; why three families.
 - Size and weight. The construction gives ratios only.
 - Time enters only as the order of the steps.
-- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why.
+- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* "all we need is something like the DNA of the world that keeps a
+  three step clock in every combination." If that is required, nothing past 8 parts qualifies; 4 and 8 both do. Why it should be required is open.
+- **What sets it going.** The owner: "0 forces it to double, it's whole is what nothing does." Stated, not yet put in a form that can be checked.
