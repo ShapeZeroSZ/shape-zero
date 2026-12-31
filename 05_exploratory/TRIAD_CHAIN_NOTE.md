@@ -1081,3 +1081,7 @@ The owner: "each turn of itself is like a quantum spin where it leave it's old s
 **What changes against the section above.** There, the thing moves on and the ghost is dropped behind; here the *old self is the ghost* and the new is the inversion. And each quarter turn goes into a **new** direction, so
 this is not a spiral winding in one plane: size falls as on the √2 spiral, but it never comes round. The equal split and what is meant by "leaving" are choices, not derived.
 
+**"It's doubling to stay what it is" (the owner, 2026-12-31).** Now on `THE_CONSTRUCTION.md`. True of its size: the old self keeps cos²θ, the inversion brings sin²θ, together 1. Not true of everything:
+each doubling also gives up a property (known): at 4 parts the order of multiplying begins to matter, at 8 the grouping, at 16 sizes no longer multiply and the inversion no longer undoes. So it keeps its *amount*, and up to 8 its
+undoing, while its behaviour changes.
+

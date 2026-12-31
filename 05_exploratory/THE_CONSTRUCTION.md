@@ -22,10 +22,15 @@ Every level is the same four moves: **line, cross, double, full.** Between level
 
 **Why it goes on:** "after having a new whole I'm missing the 2 and have to keep adding it but the act of adding it creates a new 1."
 
+**What it is for (the owner, 2026-12-31):** **"It's doubling to stay what it is."**
+
 ## As an equation
 
     |2⟩ = ( |0⟩ + e^(iφ) |1⟩ ) / √2                         the cross; φ is the flip
     next = cos θ · whole + sin θ · other ℓ,   ℓ x = x⁻¹ ℓ      the whole doubled by its inversion
+
+Read with the owner's "ghost": `cos θ · whole` is the old self, left where it was and fainter; `sin θ · other` is its inversion; ℓ is a turn into a direction that was not there
+before. At the equal split the old self is √2 fainter each time, and what the doubling adds makes up exactly what it lost: the whole stays 1.
 
 ## What stands
 
@@ -37,13 +42,16 @@ Every level is the same four moves: **line, cross, double, full.** Between level
 | The inversion undoes the whole at 1, 2, 4, 8 parts and fails at 16 | known, checked | `inversion_check.py` |
 | Past 8, the largest stretch is √2 for each doubling | **the owner's prediction, then measured to 128 parts** | `root_two_check.py` |
 | Doubling a whole into its own gaps, with balls √2 apart, fits exactly at 8 directions and leaves no room for a third | known, checked | `room_check.py` |
+| The old self stays in the whole, unturned and √2 fainter each doubling, while the whole stays 1 | follows from the equation, checked to 128 parts | `ghost_equation_check.py` |
 
 All scripts are in this folder; `construction_picture.py` draws the picture.
 
 ## What is assumed
 
 - That being full makes it split. The mathematics says there is no room without a second sphere, not that one must appear.
-- That a whole must go on adding its 2.
+- That a whole must go on adding its 2. In the equation a whole that is left alone also stays what it is (θ = 0), so "doubling to stay" needs a reason why it cannot be left alone. The
+  owner's is that it is full; that is the first assumption above.
+- That the split is equal.
 - That the grid of cross-steps, used to measure room, belongs to the construction.
 
 **The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,

@@ -897,7 +897,19 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 37,
+   "line": 25,
+   "section": "In order",
+   "text": "**What it is for (the owner, 2026-12-31):** **\"It's doubling to stay what it is.\"**",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 42,
    "section": "What stands",
    "text": "| The inversion undoes the whole at 1, 2, 4, 8 parts and fails at 16 | known, checked | `inversion_check.py` |",
    "numbers": [
@@ -909,7 +921,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 38,
+   "line": 43,
    "section": "What stands",
    "text": "| Past 8, the largest stretch is \u221a2 for each doubling | **the owner's prediction, then measured to 128 parts** | `root_two_check.py` |",
    "numbers": [
@@ -919,7 +931,17 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 49,
+   "line": 45,
+   "section": "What stands",
+   "text": "| The old self stays in the whole, unturned and \u221a2 fainter each doubling, while the whole stays 1 | follows from the equation, checked to 128 parts | `ghost_equation_check.py` |",
+   "numbers": [
+    "128"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 57,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -930,7 +952,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 55,
+   "line": 63,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -3401,6 +3423,28 @@
     "0.354",
     "0.125",
     "128"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1084,
+   "section": "The ghost: a reason for the lean (2026-12-31)",
+   "text": "**\"It's doubling to stay what it is\" (the owner, 2026-12-31).** Now on `THE_CONSTRUCTION.md`. True of its size: the old self keeps cos\u00b2\u03b8, the inversion brings sin\u00b2\u03b8, together 1. Not true of everything:",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1085,
+   "section": "The ghost: a reason for the lean (2026-12-31)",
+   "text": "each doubling also gives up a property (known): at 4 parts the order of multiplying begins to matter, at 8 the grouping, at 16 sizes no longer multiply and the inversion no longer undoes. So it keeps its *amount*, and up",
+   "numbers": [
+    "16"
    ],
    "status": []
   },
@@ -39804,7 +39848,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3120,
+  "doc_claims": 3124,
   "scripts": 249
  }
 }
