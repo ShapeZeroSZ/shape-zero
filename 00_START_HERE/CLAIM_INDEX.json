@@ -2061,6 +2061,88 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 532,
+   "section": "von Neumann's numbers (2026-12-31)",
+   "text": "## von Neumann's numbers (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 543,
+   "section": "von Neumann's numbers (2026-12-31)",
+   "text": "| occurs inside 5 | 16 | 8 | 4 | 2 | 1 |",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 544,
+   "section": "von Neumann's numbers (2026-12-31)",
+   "text": "| share in the drawing | 1/16 | 1/16 | 1/8 | 1/4 | 1/2 |",
+   "numbers": [
+    "1/16",
+    "1/16",
+    "1/8",
+    "1/4",
+    "1/2"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 545,
+   "section": "von Neumann's numbers (2026-12-31)",
+   "text": "| the two multiplied | 1 | 1/2 | 1/2 | 1/2 | 1/2 |",
+   "numbers": [
+    "1/2",
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 554,
+   "section": "von Neumann's numbers (2026-12-31)",
+   "text": "**The four operations.** Adding and multiplying stay inside the whole numbers. Subtracting and dividing do not: 2 - 5 and 2/5",
+   "numbers": [
+    "2/5"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 559,
+   "section": "von Neumann's numbers (2026-12-31)",
+   "text": "Collecting in *every way* what is there, which is premise P0 of this repository, grows 0, 1, 2, 4, 16, 65,536: steps of",
+   "numbers": [
+    "16",
+    "65",
+    "536"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 560,
+   "section": "von Neumann's numbers (2026-12-31)",
+   "text": "2, 2, 4, 4,096. It has drift built in. **Not shown:** that this gives a size for anything. The 16 here and the 16 of a",
+   "numbers": [
+    "16",
+    "16"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -36255,6 +36337,15 @@
    "docstring": " triad_chain_checks.py -- checks for TRIAD_CHAIN_NOTE.md. EXPLORATORY: not part of the model.  Doubling rule (Cayley-Dickson): (a + b l)(c + d l) = (ac - d* b) + (da + b c*) l.    1  the size rule |xy"
   },
   {
+   "file": "./05_exploratory/von_neumann_check.py",
+   "lines": 50,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " von_neumann_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"it's like von Neumann in a way numbers and sets are building, it's repeating a 0,1,2 but the construction is also "
+  },
+  {
    "file": "./04_scripts/platform/phi_gauge_chiral.py",
    "lines": 207,
    "banner": false,
@@ -38192,7 +38283,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 2999,
-  "scripts": 224
+  "doc_claims": 3006,
+  "scripts": 225
  }
 }
