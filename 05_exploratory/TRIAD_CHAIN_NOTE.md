@@ -651,3 +651,30 @@ So the equal blend, |2⟩, is where a state both stretches others the most and w
 until 8, then a factor √2 with every doubling. **Limits:** it is still a ratio, not a length or a mass; past 8 the steps are all
 alike; it is the largest effect, not the typical one; and it needs doublings past 8, where the inversion no longer undoes.
 
+## What makes it go on: always missing the 2 (2026-12-31)
+
+The owner: "0 to 1 was a doubling and we could continue without the original rules ever being broken, in fact, it compels one to
+do it. Because after having a new whole I'm missing the 2 and have to keep adding it but the act of adding it creates a new 1."
+
+**This is the owner's rule of change**, the first in this note: a whole always lacks its 2; adding it makes a new whole, a new 1,
+which lacks its own. It is a premise, not a result.
+
+**It has an exact known counterpart**, the side and diagonal numbers by which the Greeks approached √2 (Theon of Smyrna). Script:
+`05_exploratory/always_missing_check.py`, output beside it.
+
+| side | 1 | 2 | 5 | 12 | 29 |
+|---|---|---|---|---|---|
+| diagonal | 1 | 3 | 7 | 17 | 41 |
+| diagonal² − 2 side² | −1 | +1 | −1 | +1 | −1 |
+
+- **Each completion is off by exactly 1**, never more and never 0 (exact for 200 steps). It cannot be 0, because √2 is not a ratio
+  of whole numbers (known).
+- **The 1 changes sign every time.** The step itself is a mirror (sign −1).
+
+So a construction aiming at √2 in whole steps never closes, and what is left over is always one unit, inverted. **Limits:** the
+counterpart shows that such a rule is consistent and endless. It does not show that nature follows it, it does not derive the
+chain's doublings from these numbers, and an endless rule gives no reason to stop at a family of matter.
+
+**"Without the original rules ever being broken": in part.** The doubling rule and the √2 hold at every size checked. The undoing does
+not: it fails from 16 parts on ("The whole and its inversion").
+
