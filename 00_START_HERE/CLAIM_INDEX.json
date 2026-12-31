@@ -2660,7 +2660,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 767,
+   "line": 770,
    "section": "The solid cube (2026-12-31)",
    "text": "The cube drawn above is a frame: 8 corners and 12 lines. Each edge is a 0-1 line, and a filled 0-1 line is a sphere. Take the three members",
    "numbers": [
@@ -2670,7 +2670,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 770,
+   "line": 773,
    "section": "The solid cube (2026-12-31)",
    "text": "- **They fill the cube right through, and evenly.** Over a thousand small blocks the filling varies only by chance (0.95 to 1.06 of the",
    "numbers": [
@@ -2681,7 +2681,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 774,
+   "line": 777,
    "section": "The solid cube (2026-12-31)",
    "text": "- **The charge is only sharp at the corners.** Inside it has an average (0.4667 at the point tried), but every look finds 0, 1/3, 2/3 or 1.",
    "numbers": [
@@ -2690,6 +2690,53 @@
     "2/3"
    ],
    "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 784,
+   "section": "Circle the square (2026-12-31)",
+   "text": "## Circle the square (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 794,
+   "section": "Circle the square (2026-12-31)",
+   "text": "keeps its area exactly (factor 1.000000 at 2,000 places; 4\u03c0 in all).",
+   "numbers": [
+    "1.000000",
+    "000"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 796,
+   "section": "Circle the square (2026-12-31)",
+   "text": "ball's: 8.000 to 12.566, and 1.540 to 4.189. In the flat this is the cross's four ends doubled to a circle (\"As calculus\").",
+   "numbers": [
+    "8.000",
+    "12.566",
+    "1.540"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 805,
+   "section": "Circle the square (2026-12-31)",
+   "text": "squaring the circle with ruler and compass, which cannot be done (Lindemann 1882).",
+   "numbers": [
+    "1882"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
   },
   {
    "file": "./04_scripts/c1s/README.md",
@@ -36814,6 +36861,15 @@
    "docstring": " calculus_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"Maybe as calculus\". His earlier words, taken literally: the square root of 2 applied over and over; always missing th"
   },
   {
+   "file": "./05_exploratory/circle_the_square.py",
+   "lines": 68,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " circle_the_square.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"You have to circle the square so I'm guessing you have the order backwards\". solid_cube_check.py went from spheres"
+  },
+  {
    "file": "./05_exploratory/crossover_test.py",
    "lines": 90,
    "banner": false,
@@ -38895,7 +38951,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3053,
-  "scripts": 232
+  "doc_claims": 3057,
+  "scripts": 233
  }
 }
