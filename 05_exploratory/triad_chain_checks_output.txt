@@ -1,0 +1,25 @@
+1. worst | |xy| - |x||y| | over 200 tries
+   second copy mirrored  {2: '3e-16', 4: '3e-16', 8: '3e-16', 16: '3e-01'}
+   second copy identical {2: '3e-16', 4: '6e-01', 8: '6e-01', 16: '4e-01'}
+2. five choices (3 colour + 2 weak), even fillings
+   states 16; sum Y = 0, sum Y^3 = 0; mixing number sum T^2 / sum Q^2 = 3/8
+   5 choices: families {1}, mirror families in the same half {0}
+   6 choices: families {1}, mirror families in the same half {1}
+   7 choices: families {2}, mirror families in the same half {2}
+   8 choices: families {4}, mirror families in the same half {4}
+3. hand counted in, even total
+   a filling and its opposite are of different kind: {3: True, 4: False, 5: True, 6: False, 7: True}
+   states per hand: {0: 16, 1: 16}  second hand = opposites of the first: True
+4. two third-turns at 16 parts
+   new at 16        keeps products to 3e-16, cubed = 1: True, parts left fixed 2, mixes the two 8s: True
+   the triad's own  keeps products to 7e-16, cubed = 1: True, parts left fixed 4, mixes the two 8s: False
+   they commute: True  new one commutes with all of colour: True
+5. dimension of the turns that keep the multiplication: {4: 3, 8: 14, 16: 14, 32: 14}
+6. turns of 16 = 8 + 8 that commute with colour (dim su(3) = 8)
+   in all 10; on the 12 coloured parts 4, on the 4 uncoloured 6
+   pair turning W = (sx J, sy, sz J)/2 between the two 8s: closes as su(2): True; commutes with colour: True; W^2 = -3/4 on all 16 (all doublets): True
+   W keeps sizes (antisymmetric): True; W keeps the multiplication: [False, False, False]
+   without a held turn (commuting with all 14 of g2): dim 2
+   new third-turn on the coloured parts = a third of a turn of the pair itself: True
+   new third-turn commutes with W: [False, True, False]
+   the algebra's own e1 on the coloured parts = +-(third pair turning): True; on the uncoloured parts: False
