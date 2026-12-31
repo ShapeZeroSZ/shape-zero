@@ -3120,6 +3120,18 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 983,
+   "section": "The physics of the two spirals (2026-12-31)",
+   "text": "**The owner's reading of the figure (2026-12-31; \"just a guess\").** Light comes from the crossing; the top, the 0, is where neutrinos are; above is \"probably what everyone",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -39465,7 +39477,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3095,
+  "doc_claims": 3096,
   "scripts": 243
  }
 }

@@ -980,3 +980,12 @@ also carry each other along; here they are held fixed, as the owner says.
 upright. Share of the two whirls' combined strength undone, by height: far above 70%, top 53%, **head crossing 51%**, bar 42%, between the eyes 4%, foot crossing 83%.
 The undoing changes smoothly; the head crossing is about where half is lost, not a special point of the flow.
 
+**The owner's reading of the figure (2026-12-31; "just a guess").** Light comes from the crossing; the top, the 0, is where neutrinos are; above is "probably what everyone
+else would feel".
+- *Top, 0, neutrinos:* agrees with the charge table, where 0 is the neutrino, and a thing of charge 0 does not feel light (known). In the star the 0 was the middle, so the
+  two placings differ.
+- *Above, what everyone feels:* in the flow of the two whirls, the round parts turn opposite ways and cancel with distance, while the inward parts are alike and add. Far off
+  only the inward pull is left. **This is the pattern by which light's force and gravity differ** (known): opposite charges cancel, mass only adds, so far from ordinary matter gravity
+  is what is left.
+- **A likeness, not a derivation.** The inward flow falls off as 1/r, not as gravity does, and nothing here says why a spiral should both turn and draw in.
+
