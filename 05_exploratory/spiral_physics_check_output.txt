@@ -6,3 +6,10 @@
 2. on the upright itself, sideways motion: 0.0 ; motion along it at heights [0.866, 0.0, -1.162, -1.5, -1.936] : [-0.473, -0.991, -5.164, -2.147, -0.401] (minus = down)
    the run down the upright stops and turns back at height -2.426, beyond the foot at -1.936
    at the other eye, one whirl pushes: sideways -0.395, along -1.291
+3. how much do the two undo each other on the upright?  height: each whirl alone, both together, share undone
+   far above                50.000: 0.020  0.012   70%
+   top                       0.866: 0.507  0.473   53%
+   spirals cross (head)      0.614: 0.576  0.564   51%
+   bar                       0.000: 0.854  0.991   42%
+   between the eyes         -1.162: 2.700  5.164    4%
+   spirals cross (foot)     -1.925: 1.222  0.419   83%

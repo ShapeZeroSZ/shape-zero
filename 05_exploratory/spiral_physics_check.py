@@ -42,6 +42,10 @@ def main():
     print("2. on the upright itself, sideways motion:", np.abs(U).max(), "; motion along it at heights", y.round(3).tolist(), ":", V.round(3).tolist(), "(minus = down)")
     U1, V1 = flow(np.array([-EYE[0]]), np.array([EYE[1]]), both=False); print("   the run down the upright stops and turns back at height %.3f, beyond the foot at -1.936" % (EYE[1] + EYE[0] / G)); print("   at the other eye, one whirl pushes: sideways %.3f, along %.3f" % (U1[0], V1[0]))
 
+    print("3. how much do the two undo each other on the upright?  height: each whirl alone, both together, share undone")
+    for nm, h in (("far above", 50.), ("top", .866025), ("spirals cross (head)", .61358), ("bar", 0.), ("between the eyes", EYE[1]), ("spirals cross (foot)", -1.925269)):
+        a = np.hypot(*(q[0] for q in flow(np.zeros(1), np.array([h]), both=False))); b = np.hypot(*(q[0] for q in flow(np.zeros(1), np.array([h])))); print("   %-22s %8.3f: %.3f  %.3f  %3.0f%%" % (nm, h, a, b, 100 * (1 - b / (2 * a))))
+
 
 def picture(fn):
     import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt

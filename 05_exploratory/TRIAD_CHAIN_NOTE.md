@@ -976,3 +976,7 @@ This is a whirl pair, as in the cut through a smoke ring (known). The down is no
 **Limits.** This is flow, not gravity: it needs something that flows, its strength falls off as 1/r from each eye, and it depends on which way the spirals turn. Free whirls would
 also carry each other along; here they are held fixed, as the owner says.
 
+**Where they cross (added; the owner asked whether crossing over the head "eliminates some of the force above").** Yes. The sideways parts cancel completely everywhere on the
+upright. Share of the two whirls' combined strength undone, by height: far above 70%, top 53%, **head crossing 51%**, bar 42%, between the eyes 4%, foot crossing 83%.
+The undoing changes smoothly; the head crossing is about where half is lost, not a special point of the flow.
+

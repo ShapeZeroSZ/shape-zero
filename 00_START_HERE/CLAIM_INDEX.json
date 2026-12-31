@@ -3106,6 +3106,20 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 980,
+   "section": "The physics of the two spirals (2026-12-31)",
+   "text": "upright. Share of the two whirls' combined strength undone, by height: far above 70%, top 53%, **head crossing 51%**, bar 42%, between the eyes 4%, foot crossing 83%.",
+   "numbers": [
+    "70",
+    "53",
+    "51",
+    "42",
+    "83"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -37443,7 +37457,7 @@
   },
   {
    "file": "./05_exploratory/spiral_physics_check.py",
-   "lines": 60,
+   "lines": 64,
    "banner": false,
    "blocked": false,
    "fixes": [],
@@ -39451,7 +39465,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3094,
+  "doc_claims": 3095,
   "scripts": 243
  }
 }
