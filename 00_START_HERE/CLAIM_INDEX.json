@@ -1933,6 +1933,39 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 433,
+   "section": "One round, complete (2026-12-31; corrects the last panel of \"Joined in the middle\")",
+   "text": "## One round, complete (2026-12-31; corrects the last panel of \"Joined in the middle\")",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 454,
+   "section": "One round, complete (2026-12-31; corrects the last panel of \"Joined in the middle\")",
+   "text": "owner's first equation. Drawn as balls, the joined balls fill one solid ball twice as wide (98% with 242 balls).",
+   "numbers": [
+    "98",
+    "242"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 462,
+   "section": "One round, complete (2026-12-31; corrects the last panel of \"Joined in the middle\")",
+   "text": "all, and a family's 32 states are the ways of filling five members (known). Against it:",
+   "numbers": [
+    "32"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -36091,6 +36124,15 @@
    "docstring": " shared_middle_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): the spheres \"don't separate, they would be connected in the middle and the doubling after that would eventually o"
   },
   {
+   "file": "./05_exploratory/solid_round_check.py",
+   "lines": 66,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " solid_round_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31), on the picture of spheres joined in the middle: \"Yes, that's one dimension, then flip and do it again until you dou"
+  },
+  {
    "file": "./05_exploratory/triad_chain_checks.py",
    "lines": 235,
    "banner": false,
@@ -38037,7 +38079,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 2988,
-  "scripts": 221
+  "doc_claims": 2991,
+  "scripts": 222
  }
 }
