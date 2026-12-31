@@ -209,3 +209,31 @@ losing the second.
 
 **FAILED (triad log; not re-run here).** The four-strand rule read off the 32 parts leaves colour alone
 but keeps **neither** weak turning. **The chain does not choose a weak force.** Still open.
+
+## Crossover: do distinctions emerge by themselves? (2026-12-31)
+
+The owner's idea: "introduce enough crossover and distinction needs to take place in different ways. Like
+compressing until something has to emerge." Script: `05_exploratory/crossover_test.py`, output beside it.
+Marks and expected answers are written in the script and were set before the run; they were not
+committed separately first.
+
+**Added by hand:** a state settles where combining it with every other state keeps sizes. Starts are random,
+with no direction preferred. All 40 starts settled exactly, at each level.
+
+| mark | expected | result |
+|---|---|---|
+| M1 distinctions emerge at 16 and not at 8 | yes | **yes** |
+| M2 colour emerges, and no more than colour | no | **no**: all 21 turns of the 7 are kept, not only colour's 8 |
+| M3 a weak pair emerges between the copies | no | **no**: 1 turn of the copies at 16, 2 at 32; a weak pair needs 3 |
+| M4 it chooses one common direction | no | **no**: each start picks its own |
+
+**What emerges.** At 8 nothing needs to settle. At 16 and 32 every settled state splits into two independent
+labels: *which direction of the 7* and *which copy*. Before settling the two are tangled together. The
+turns that keep the settled set act on the 7 **or** on the copies and **never mix them** (checked to 1e-11).
+
+**Why it matters (seen after the run, so not a predicted result).** Keeping the colour side and the copy side
+apart was put in by hand above ("commuting with colour"). Here it follows from the size rule. It replaces
+one assumption with another, more general one.
+
+**What it does not give:** colour itself, a weak force, a held turn, or matter. Settling is not a rule of
+change either: it says where states rest, not how or when they get there.

@@ -1,0 +1,15 @@
+8 parts: cost before 0.000, settled to 0: 40 of 40
+16 parts: cost before 0.284, settled to 0: 40 of 40
+   which-8 x which-of-7 table, sizes (largest, second, ...) at worst: 0.475 [0.]
+   the same for unsettled states, typical: [0.804 0.486]
+   directions still free at a settled state: [10] of 16
+   turns that keep the settled set: dim 23
+   on the 7s x copies each is (turn of the 7) + (turn of the copies), miss 2e-12: dims 21 and 1
+   do different starts share one direction of the 7? strongest share 0.23 (1 = yes, 0.14 = none)
+32 parts: cost before 0.598, settled to 0: 40 of 40
+   which-8 x which-of-7 table, sizes (largest, second, ...) at worst: 0.113 [0. 0. 0.]
+   the same for unsettled states, typical: [0.689 0.517 0.345 0.188]
+   directions still free at a settled state: [12] of 32
+   turns that keep the settled set: dim 24
+   on the 7s x copies each is (turn of the 7) + (turn of the copies), miss 9e-12: dims 21 and 2
+   do different starts share one direction of the 7? strongest share 0.24 (1 = yes, 0.14 = none)
