@@ -3240,6 +3240,50 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1024,
+   "section": "A central pull; light and mass (2026-12-31)",
+   "text": "## A central pull; light and mass (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1029,
+   "section": "A central pull; light and mass (2026-12-31)",
+   "text": "**1. A pull added by hand at the centre** (same assumed fluid, the added pull falling off as the whirls' own does). It makes the push stronger: at the head 0.24 becomes 3.2 with a pull",
+   "numbers": [
+    "0.24"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1030,
+   "section": "A central pull; light and mass (2026-12-31)",
+   "text": "as strong as both whirls' together placed at the crossing, or 0.56 placed midway between the eyes. **It does not change how the push fades:** still the \u22123 power far off, wherever it is",
+   "numbers": [
+    "0.56"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1034,
+   "section": "A central pull; light and mass (2026-12-31)",
+   "text": "way: at 90\u00b0 apart 1.414 (\u221a2) for an amount of 2, moving on at 0.707 of light's speed; exactly opposite, mass 2 and no motion. This is ordinary relativity for two light-like",
+   "numbers": [
+    "90",
+    "1.414",
+    "0.707"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -37414,6 +37458,15 @@
    "docstring": " calculus_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"Maybe as calculus\". His earlier words, taken literally: the square root of 2 applied over and over; always missing th"
   },
   {
+   "file": "./05_exploratory/central_pull_check.py",
+   "lines": 35,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " central_pull_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"Looks like its supposed to be a model for light or mass so it's why I wondered about the central pull because tha"
+  },
+  {
    "file": "./05_exploratory/circle_the_square.py",
    "lines": 68,
    "banner": false,
@@ -39603,7 +39656,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3105,
-  "scripts": 245
+  "doc_claims": 3109,
+  "scripts": 246
  }
 }

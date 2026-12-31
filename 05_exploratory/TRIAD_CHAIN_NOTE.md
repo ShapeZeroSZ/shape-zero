@@ -1021,3 +1021,18 @@ The owner: "it looked like the cross is being driven into the ground by it. That
 
 It is a jet between two whirls (known). What flows, and why inward, is still not given by the figure.
 
+## A central pull; light and mass (2026-12-31)
+
+The owner: "Looks like its supposed to be a model for light or mass so it's why I wondered about the central pull because that might make a difference in the force."
+Script: `05_exploratory/central_pull_check.py`, output beside it.
+
+**1. A pull added by hand at the centre** (same assumed fluid, the added pull falling off as the whirls' own does). It makes the push stronger: at the head 0.24 becomes 3.2 with a pull
+as strong as both whirls' together placed at the crossing, or 0.56 placed midway between the eyes. **It does not change how the push fades:** still the −3 power far off, wherever it is
+placed and however strong. That follows from the assumed speed law, so it is no evidence against another law.
+
+**2. Light and mass (known physics, checked).** Read a 0–1 blend as an amount and a direction. One alone has mass 0 and moves at light's speed. Two together have mass unless they head the same
+way: at 90° apart 1.414 (√2) for an amount of 2, moving on at 0.707 of light's speed; exactly opposite, mass 2 and no motion. This is ordinary relativity for two light-like
+things, not a result of the construction. It gives no particular mass, since the amount is free.
+
+**Likeness only:** two mirrored spirals and two opposite light-like motions both leave something neither has alone. Nothing here derives one from the other.
+

@@ -1,0 +1,13 @@
+1. push down the upright above the head, without and with a central pull (each whirl draws in with 0.306)
+   at the crossing          q =  0.00: at [0.6136, 2.0, 8.0, 80.0] -> 2.37e-01 2.84e-02 7.04e-04 7.35e-07   far off, power of distance -3.00
+   at the crossing          q =  0.61: at [0.6136, 2.0, 8.0, 80.0] -> 3.20e+00 1.49e-01 2.87e-03 2.94e-06   far off, power of distance -3.00
+   at the crossing          q =  3.06: at [0.6136, 2.0, 8.0, 80.0] -> 4.76e+01 1.57e+00 2.62e-02 2.64e-05   far off, power of distance -3.00
+   midway between the eyes  q =  0.00: at [0.6136, 2.0, 8.0, 80.0] -> 2.37e-01 2.84e-02 7.04e-04 7.35e-07   far off, power of distance -3.00
+   midway between the eyes  q =  0.61: at [0.6136, 2.0, 8.0, 80.0] -> 5.59e-01 7.72e-02 2.37e-03 2.87e-06   far off, power of distance -3.00
+   midway between the eyes  q =  3.06: at [0.6136, 2.0, 8.0, 80.0] -> 3.19e+00 5.10e-01 1.88e-02 2.55e-05   far off, power of distance -3.00
+2. one alone: mass 0e+00
+   two together, heading   0 degrees apart: amount 2.00, mass 0.000, still moving on at 1.000 of light's speed
+   two together, heading  30 degrees apart: amount 2.00, mass 0.518, still moving on at 0.966 of light's speed
+   two together, heading  90 degrees apart: amount 2.00, mass 1.414, still moving on at 0.707 of light's speed
+   two together, heading 150 degrees apart: amount 2.00, mass 1.932, still moving on at 0.259 of light's speed
+   two together, heading 180 degrees apart: amount 2.00, mass 2.000, still moving on at 0.000 of light's speed
