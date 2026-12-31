@@ -1,0 +1,6 @@
+1. the two circles meet at two points (miss 1e-16): the tips of the fish. Tip to tip 1.732050808 = sqrt(3); across 1
+   the fish's own two axes are a cross with the upright longer: 1.732051 to 1, crossing at right angles: True
+2. distances among 0, 1 and a tip: [1.0, 1.0, 1.0]  all alike, so the tip is a third equal to the other two
+   on the even cross instead, 0-1 is 1 and 2 is 0.707106781 = 1/sqrt(2) from each: a middle between them, not an equal
+3. lines through the crossing, by doubling the right angle: [0, 45, 90, 135, 180] ... ; by the fish's corner (60 degrees): [0, 60, 120, 180], and it stops
+   a third of a turn about the middle of the three carries 0 to 1, 1 to 2, 2 to 0: True

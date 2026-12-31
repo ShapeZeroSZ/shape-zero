@@ -836,3 +836,31 @@ undoing belong to the multiplying; the room is geometry, and it finds the 8 with
 the cross-step into a grid, and the half-step move, are choices made here. In 2 and 3 directions there are deeper gaps than the one used. This is
 the 240 pattern set aside earlier: it returns as geometry, and still has no observation behind it.
 
+## The cross with a longer upright (2026-12-31)
+
+The owner: "the cross is three things and yet 1. All I did was see that it breaks its own rule when drawn and I have to draw another cross and
+eventually it looks like a sun on the cross if I have my vertical line longer ... And my net has caught the fish." Script:
+`05_exploratory/fish_check.py`, output beside it. School geometry (Euclid I.1).
+
+![fish](fish.png)
+
+Place 0 and 1 one apart, each with a circle through the other. The shape between the circles has two axes, and they are **a cross whose upright is
+longer, √3 to 1**. Filling the crossing with further crosses, as in "The drawing", gives a disc on that cross, with the upright standing out
+beyond it.
+
+**The length of the upright decides what the 2 is.** This answers the question left open in "As geometry":
+
+| the cross | where the 2 is | the 2 is |
+|---|---|---|
+| even arms (√2) | 1/√2 from 0 and from 1, which are 1 apart | **the middle of the two**, their blend |
+| longer upright (√3) | 1 from 0, 1 from 1, and those are 1 apart | **a third, equal to both** |
+
+- With the longer upright, 0, 1 and 2 are exactly alike: a third of a turn carries each to the next.
+- **Even crosses never finish; the triad does.** Repeating the right angle by halves gives ever more lines. Repeating the triad's corner, 60°, gives
+  three lines and stops.
+- The upright has two ends, so there are two such triads, mirror images.
+
+**What it offers.** Colour needs three that are fully alike, which the blend could not give. The same two circles give both readings.
+**Limits:** that each circle passes through the *other's middle* is a choice; earlier the spheres only touched. It makes three alike in the plane; it does
+not make them colour, and it says nothing about charge. The matching number in an old story is not evidence and is not used.
+
