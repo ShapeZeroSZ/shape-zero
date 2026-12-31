@@ -1165,3 +1165,12 @@ output beside it. An arrangement a, b, c is read "from a and b, expect c" (this 
 
 So the two figures say different things: the cross makes the 2 special, the clock treats all three the same. The construction uses both, and which holds where has not been settled.
 
+## The sequence as an illusion (2026-12-31)
+
+The owner: "a 0,1,2 sequence is a sequence and only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it. But fundamentally neither exist 0 and they do exist 1
+and there's a difference between them 2." A view about time, recorded as the owner's. No new script; it rests on `05_exploratory/six_orders_check.py` and `05_exploratory/clock_check.py`.
+
+- **It agrees with the algebra:** xy = z, yz = x and zx = y are one fact read from three places. Nothing in it happens first.
+- **It has a known relative (Page and Wootters, 1983):** a whole that does not change at all, in which one part changes *as compared with* another part. Seen from inside there is time; from outside there is none.
+- **It is a reading, not a result.** The construction does not yet show how the parts come to be compared, nor why the order looks one-way.
+

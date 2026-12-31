@@ -1029,7 +1029,19 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 79,
+   "line": 78,
+   "section": "What is open",
+   "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 80,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -3745,6 +3757,28 @@
    "numbers": [
     "90",
     "90"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1168,
+   "section": "The sequence as an illusion (2026-12-31)",
+   "text": "## The sequence as an illusion (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1174,
+   "section": "The sequence as an illusion (2026-12-31)",
+   "text": "- **It has a known relative (Page and Wootters, 1983):** a whole that does not change at all, in which one part changes *as compared with* another part. Seen from inside there is time; from outside there is none.",
+   "numbers": [
+    "1983"
    ],
    "status": []
   },
@@ -40193,7 +40227,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3150,
+  "doc_claims": 3153,
   "scripts": 254
  }
 }

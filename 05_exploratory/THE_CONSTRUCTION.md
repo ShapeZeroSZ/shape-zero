@@ -75,7 +75,8 @@ which the drawing does not.
 - One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it.
 - Why there is only one weak force; why three families.
 - Size and weight. The construction gives ratios only.
-- Time enters only as the order of the steps.
+- **Time.** The owner (2026-12-31): 0,1,2 "only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it." So "In order" above is the order in which one
+  part needs another, not one thing happening after another. How the illusion arises, and why it runs one way, is open.
 - **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* "all we need is something like the DNA of the world that keeps a
   three step clock in every combination." If that is required, nothing past 8 parts qualifies; 4 and 8 both do. Why it should be required is open.
 - **What sets it going.** The owner: "0 forces it to double, it's whole is what nothing does." Stated, not yet put in a form that can be checked.
