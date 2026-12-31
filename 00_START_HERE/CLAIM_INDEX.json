@@ -2950,6 +2950,49 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 903,
+   "section": "Where the spiral starts, and what interacts (2026-12-31)",
+   "text": "## Where the spiral starts, and what interacts (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 913,
+   "section": "Where the spiral starts, and what interacts (2026-12-31)",
+   "text": "- **The spiral has an eye, not a start.** The eye is at \u221a15/10 \u00d7 (\u22121, \u22123): below the almond, above the foot, beside the upright. Each full turn inward is",
+   "numbers": [
+    "15/10"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 914,
+   "section": "Where the spiral starts, and what interacts (2026-12-31)",
+   "text": "1/6.85 the size of the last; it nears the eye for ever and never arrives.",
+   "numbers": [
+    "6.85"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 920,
+   "section": "Where the spiral starts, and what interacts (2026-12-31)",
+   "text": "The golden spiral travels at 72.97\u00b0 to the line to its eye: it **leans 17.03\u00b0 off the right angle**. That lean, and only that, makes size change with every",
+   "numbers": [
+    "72.97",
+    "17.03"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -37234,6 +37277,15 @@
    "docstring": " solid_round_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31), on the picture of spheres joined in the middle: \"Yes, that's one dimension, then flip and do it again until you dou"
   },
   {
+   "file": "./05_exploratory/spiral_check.py",
+   "lines": 62,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " spiral_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"where does the golden ratio spiral start that way. I'm thinking what if these all interact\". The standing cross: top at"
+  },
+  {
    "file": "./05_exploratory/standing_cross_check.py",
    "lines": 42,
    "banner": false,
@@ -39207,7 +39259,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3076,
-  "scripts": 238
+  "doc_claims": 3080,
+  "scripts": 239
  }
 }
