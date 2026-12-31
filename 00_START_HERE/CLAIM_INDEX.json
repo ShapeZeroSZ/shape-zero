@@ -956,6 +956,38 @@
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
    "line": 24,
+   "section": "The mirror, as the owner defines it (added 2026-12-31)",
+   "text": "## The mirror, as the owner defines it (added 2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 30,
+   "section": "The mirror, as the owner defines it (added 2026-12-31)",
+   "text": "16 parts:",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 42,
+   "section": "The mirror, as the owner defines it (added 2026-12-31)",
+   "text": "is the one the rule supplies. It works at 16 as at the earlier steps, so **it does not explain the stop",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 48,
    "section": "Three things called \"mirror\" \u2014 keep them apart (added 2026-12-31)",
    "text": "## Three things called \"mirror\" \u2014 keep them apart (added 2026-12-31)",
    "numbers": [
@@ -967,7 +999,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 32,
+   "line": 56,
    "section": "Three things called \"mirror\" \u2014 keep them apart (added 2026-12-31)",
    "text": "- \"The last mirror, 16 \u2192 32\" below is about **mirror 1** only.",
    "numbers": [
@@ -978,7 +1010,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 35,
+   "line": 59,
    "section": "Three things called \"mirror\" \u2014 keep them apart (added 2026-12-31)",
    "text": "- **Correction to this note.** \"32 = 16 + 16\" was used for two different splits of the same 32: by",
    "numbers": [
@@ -991,7 +1023,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 47,
+   "line": 71,
    "section": "The rule",
    "text": "The owner's equation is step 2 at \u03b8 = 45\u00b0, up to an overall turn: |2\u27e9 = (|0\u27e9 + e^(i\u03c6)|1\u27e9)/\u221a2.",
    "numbers": [
@@ -1001,7 +1033,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 54,
+   "line": 78,
    "section": "What five yes/no choices hold",
    "text": "fillings: 16 states with the charges of one family and a neutrino partner; odd fillings are their",
    "numbers": [
@@ -1011,7 +1043,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 59,
+   "line": 83,
    "section": "Answers (triad log), re-checked",
    "text": "**Q1. The hand.** Count the hand as a sixth yes/no and keep only an even total: 16 states of one hand",
    "numbers": [
@@ -1021,7 +1053,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 60,
+   "line": 84,
    "section": "Answers (triad log), re-checked",
    "text": "and their 16 opposites of the other. **Counting the hand in is by hand.** A filling and its opposite",
    "numbers": [
@@ -1031,7 +1063,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 65,
+   "line": 89,
    "section": "Answers (triad log), re-checked",
    "text": "| | parts left fixed (of 16) | mixes the two 8s |",
    "numbers": [
@@ -1041,7 +1073,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 67,
+   "line": 91,
    "section": "Answers (triad log), re-checked",
    "text": "| the one that first exists at 16 | 2 | yes |",
    "numbers": [
@@ -1051,7 +1083,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 72,
+   "line": 96,
    "section": "Answers (triad log), re-checked",
    "text": "**Q3. In print.** Five-bit code: Baez, Huerta 2010. The third-turn at 16 used for three families:",
    "numbers": [
@@ -1061,7 +1093,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 73,
+   "line": 97,
    "section": "Answers (triad log), re-checked",
    "text": "Gillard, Gresnigt 2019; Gresnigt, Gourlay, Varma 2023. The orbifold step: Dixon, Harvey, Vafa,",
    "numbers": [
@@ -1071,7 +1103,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 76,
+   "line": 100,
    "section": "Answers (triad log), re-checked",
    "text": "**The turns that keep the multiplication** have dimension 3, 14, 14, 14 at 4, 8, 16, 32 parts. They",
    "numbers": [
@@ -1085,7 +1117,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 77,
+   "line": 101,
    "section": "Answers (triad log), re-checked",
    "text": "hold colour (hold one unit still: 14 \u2192 8). They do not hold the weak pair's turning.",
    "numbers": [
@@ -1095,7 +1127,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 84,
+   "line": 108,
    "section": "Where the weak pair's turning can come from",
    "text": "- On the 12 coloured parts these are u(2), dimension 4: **one** weak-type su(2) and one phase, and no",
    "numbers": [
@@ -1105,7 +1137,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 87,
+   "line": 111,
    "section": "Where the weak pair's turning can come from",
    "text": "colour, and all 16 parts sit in pairs under it: three colours and one uncoloured, the pattern of a",
    "numbers": [
@@ -1115,7 +1147,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 98,
+   "line": 122,
    "section": "Where the weak pair's turning can come from",
    "text": "**Not explained:** why only one hand feels it. The 16 parts hold only paired states; the partners that",
    "numbers": [
@@ -1125,7 +1157,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 101,
+   "line": 125,
    "section": "Where the weak pair's turning can come from",
    "text": "**A conflict found here.** On the coloured parts the third-turn that is new at 16 **is** a third of a",
    "numbers": [
@@ -1135,7 +1167,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 105,
+   "line": 129,
    "section": "Where the weak pair's turning can come from",
    "text": "[Added 2026-12-31: Gresnigt, arXiv 2601.07857, avoids it by *defining* the forces as what commutes with",
    "numbers": [
@@ -1148,7 +1180,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 106,
+   "line": 130,
    "section": "Where the weak pair's turning can come from",
    "text": "the S\u2083, in \u2102\u2113(10). Title and abstract checked; the paper itself was not read here.]",
    "numbers": [
@@ -1158,7 +1190,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 108,
+   "line": 132,
    "section": "Where the weak pair's turning can come from",
    "text": "**A lead.** The 16-part algebra's own multiplication by the held unit acts on the coloured parts as the",
    "numbers": [
@@ -1168,7 +1200,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 116,
+   "line": 140,
    "section": "Status",
    "text": "| known mathematics | the rule; the mirror; 16 + 16; the dimensions; both third-turns |",
    "numbers": [
@@ -1179,7 +1211,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 120,
+   "line": 144,
    "section": "Status",
    "text": "| retracted | the third-turn at 16 as the source of families, inside this construction |",
    "numbers": [
@@ -1191,7 +1223,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 122,
+   "line": 146,
    "section": "The last mirror, 16 \u2192 32 (triad log's test; re-checked here with separate code)",
    "text": "## The last mirror, 16 \u2192 32 (triad log's test; re-checked here with separate code)",
    "numbers": [
@@ -1202,7 +1234,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 127,
+   "line": 151,
    "section": "The last mirror, 16 \u2192 32 (triad log's test; re-checked here with separate code)",
    "text": "1. **Passes.** The pair's turning can act on one 16 only. It still closes, and it commutes with colour.",
    "numbers": [
@@ -1214,7 +1246,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 128,
+   "line": 152,
    "section": "The last mirror, 16 \u2192 32 (triad log's test; re-checked here with separate code)",
    "text": "2. **The missing partners are there.** The other 16 holds exactly the eight that ignore this turning,",
    "numbers": [
@@ -1224,7 +1256,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 129,
+   "line": 153,
    "section": "The last mirror, 16 \u2192 32 (triad log's test; re-checked here with separate code)",
    "text": "6 coloured and 2 uncoloured. With one phase added **by hand** the charges are 2/3 (\u00d73), \u22121/3 (\u00d73),",
    "numbers": [
@@ -1235,7 +1267,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 131,
+   "line": 155,
    "section": "The last mirror, 16 \u2192 32 (triad log's test; re-checked here with separate code)",
    "text": "3. **Nothing picks a side.** The other 16 has an equally good weak turning of its own, and swapping the",
    "numbers": [
@@ -1245,7 +1277,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 137,
+   "line": 161,
    "section": "The last mirror, 16 \u2192 32 (triad log's test; re-checked here with separate code)",
    "text": "is not exact\". **The reverse does not hold:** a phase that acts on one 16 only makes the mirror uneven",
    "numbers": [
@@ -1255,7 +1287,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 147,
+   "line": 171,
    "section": "Mirror 2: a candidate for removing it (triad log; **not audited**)",
    "text": "- **On one spot: 8 strands. Checked here with separate code.** The 14 four-strand terms from that",
    "numbers": [
@@ -1265,7 +1297,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 151,
+   "line": 175,
    "section": "Mirror 2: a candidate for removing it (triad log; **not audited**)",
    "text": "- **In three directions: 16 of one hand.** From the literature (Wen 2013; You, BenTov, Xu 2014), not",
    "numbers": [
@@ -1277,7 +1309,7 @@
   },
   {
    "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
-   "line": 153,
+   "line": 177,
    "section": "Mirror 2: a candidate for removing it (triad log; **not audited**)",
    "text": "- **The chain first has 16 of one hand at five copyings** (with the hand counted in, which is by hand).",
    "numbers": [
@@ -35391,7 +35423,7 @@
  "scripts": [
   {
    "file": "./05_exploratory/triad_chain_checks.py",
-   "lines": 216,
+   "lines": 235,
    "banner": false,
    "blocked": false,
    "fixes": [],
@@ -37336,7 +37368,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 2931,
+  "doc_claims": 2934,
   "scripts": 215
  }
 }
