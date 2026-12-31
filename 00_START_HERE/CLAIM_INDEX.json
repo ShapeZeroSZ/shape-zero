@@ -1512,6 +1512,138 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 241,
+   "section": "Keep folding (2026-12-31)",
+   "text": "## Keep folding (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 243,
+   "section": "Keep folding (2026-12-31)",
+   "text": "The owner: \"keep going, keep folding.\" The same settling (by hand), carried on to 128 parts. Script:",
+   "numbers": [
+    "128"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 250,
+   "section": "Keep folding (2026-12-31)",
+   "text": "| K2 a weak pair appears | no | **no**: 1, 2, 3, 4 turns of the copies at 16, 32, 64, 128, and they all commute |",
+   "numbers": [
+    "16",
+    "32",
+    "64",
+    "128"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 251,
+   "section": "Keep folding (2026-12-31)",
+   "text": "| K3 the 7 narrows by itself | no | **no**: all 21 turns kept at every size |",
+   "numbers": [
+    "21"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 258,
+   "section": "Keep folding (2026-12-31)",
+   "text": "| 16 | 0.73 | 0.27 | 0.12 |",
+   "numbers": [
+    "16",
+    "0.73",
+    "0.27",
+    "0.12"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 259,
+   "section": "Keep folding (2026-12-31)",
+   "text": "| 32 | 0.58 | 0.36 | 0.06 |",
+   "numbers": [
+    "32",
+    "0.58",
+    "0.36",
+    "0.06"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 260,
+   "section": "Keep folding (2026-12-31)",
+   "text": "| 64 | 0.13 | 0.85 | 0.03 |",
+   "numbers": [
+    "64",
+    "0.13",
+    "0.85",
+    "0.03"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 261,
+   "section": "Keep folding (2026-12-31)",
+   "text": "| 128 | 0.00 | 1.00 | 0.02 |",
+   "numbers": [
+    "128",
+    "0.00",
+    "1.00",
+    "0.02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 264,
+   "section": "Keep folding (2026-12-31)",
+   "text": "the first turn.** Medians over random starts; at 128 parts 43 of 150 still kept more than 0.02 in the 7s.",
+   "numbers": [
+    "128",
+    "43",
+    "150",
+    "0.02"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 267,
+   "section": "Keep folding (2026-12-31)",
+   "text": "one has to lie inside a 7, and this \u2113 leaves all 21 turns of the 7 free.",
+   "numbers": [
+    "21"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 268,
+   "section": "Keep folding (2026-12-31)",
+   "text": "- **What it says about the idea:** in this test distinctions are richest at 16 and fade with further folds. Matter",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -35625,6 +35757,15 @@
    "docstring": " crossover_test.py -- EXPLORATORY, not part of the model. The owner's idea (2026-12-31): put in enough crossover and distinctions have to take place, \"like compressing until something has to emerge\". "
   },
   {
+   "file": "./05_exploratory/keep_folding_test.py",
+   "lines": 83,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 5,
+   "docstring": " keep_folding_test.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"keep going, keep folding\". crossover_test.py carried on to 64 and 128 parts, same settling (added by hand), even r"
+  },
+  {
    "file": "./05_exploratory/triad_chain_checks.py",
    "lines": 235,
    "banner": false,
@@ -37571,7 +37712,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 2952,
-  "scripts": 216
+  "doc_claims": 2963,
+  "scripts": 217
  }
 }
