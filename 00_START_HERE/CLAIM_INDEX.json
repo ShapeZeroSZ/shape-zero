@@ -1838,6 +1838,55 @@
    ]
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 333,
+   "section": "Are steps missing from the drawing? (2026-12-31)",
+   "text": "## Are steps missing from the drawing? (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 345,
+   "section": "Are steps missing from the drawing? (2026-12-31)",
+   "text": "| 3 | 6 | 10 | **14** | 14 |",
+   "numbers": [
+    "10",
+    "14",
+    "14"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 346,
+   "section": "Are steps missing from the drawing? (2026-12-31)",
+   "text": "| 4 | 8 | 14 | **30** | 30 |",
+   "numbers": [
+    "14",
+    "30",
+    "30"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 347,
+   "section": "Are steps missing from the drawing? (2026-12-31)",
+   "text": "| 5 | 10 | 18 | **62** | 62 |",
+   "numbers": [
+    "10",
+    "18",
+    "62",
+    "62"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -35969,6 +36018,15 @@
    "docstring": " keep_folding_test.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"keep going, keep folding\". crossover_test.py carried on to 64 and 128 parts, same settling (added by hand), even r"
   },
   {
+   "file": "./05_exploratory/missing_steps_check.py",
+   "lines": 60,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " missing_steps_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"I might be skipping doubling ... or maybe not doing enough.\"   A  how many independent ways to move does each ve"
+  },
+  {
    "file": "./05_exploratory/second_ladder_check.py",
    "lines": 53,
    "banner": false,
@@ -37924,7 +37982,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 2980,
-  "scripts": 219
+  "doc_claims": 2984,
+  "scripts": 220
  }
 }
