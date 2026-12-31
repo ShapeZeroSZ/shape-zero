@@ -1,0 +1,17 @@
+parts   largest stretch reached   sqrt(2)^k     miss      starts reaching it   where starts end up
+    8               1.000000000    1.000000   +2e-16      40 of 40      {1.0: 40}
+   16               1.414213562    1.414214   -7e-16     200 of 200     {1.414: 200}
+   32               2.000000000    2.000000   -7e-16     200 of 200     {2.0: 200}
+   64               2.828427125    2.828427   -4e-16     120 of 120     {2.828: 120}
+  128               4.000000000    4.000000   -4e-16      40 of 40      {4.0: 40}
+After the run (no mark): where the full stretch is reached, how is x split between a whole and its doubled half?
+   16 parts: share of x and y in the first half: 0.5000 to 0.5000 (0.5 = the equal blend, 1/sqrt(2) each)
+   32 parts: share of x and y in the first half: 0.5000 to 0.5000 (0.5 = the equal blend, 1/sqrt(2) each)
+   64 parts: share of x and y in the first half: 0.5000 to 0.5000 (0.5 = the equal blend, 1/sqrt(2) each)
+   16 parts, x fixed as a blend cos(t) a + sin(t) b l of plain directions a, b at right angles: largest stretch
+     t =  0: largest 1.0000, smallest 1.0000, sqrt(1 + sin 2t) = 1.0000
+     t = 15: largest 1.2247, smallest 0.7071, sqrt(1 + sin 2t) = 1.2247
+     t = 30: largest 1.3660, smallest 0.3660, sqrt(1 + sin 2t) = 1.3660
+     t = 45: largest 1.4142, smallest 0.0000, sqrt(1 + sin 2t) = 1.4142
+     t = 60: largest 1.3660, smallest 0.3660, sqrt(1 + sin 2t) = 1.3660
+     t = 90: largest 1.0000, smallest 1.0000, sqrt(1 + sin 2t) = 1.0000

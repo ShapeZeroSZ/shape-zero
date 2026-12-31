@@ -617,3 +617,37 @@ Zorn 1930.) Taking the word that strictly is a reading.
 **What this costs.** Shares alike means no ladder of scale from repeating, so the owner's question, how scale appears
 inside, is open again for this rule. And it stops at 16 parts, one doubling short of the 32 that hold a family.
 
+## The square root of 2, over and over (2026-12-31)
+
+Asked whether the leftover past 8 parts has a size of its own, the owner said, before it was measured: "It's the square root
+of 2 applied over and over." Script: `05_exploratory/root_two_check.py`, output beside it.
+
+**Mark, written from those words before the run:** the largest stretch |x y| of two states of size 1 is 1 up to 8 parts, then
+√2 to the number of doublings past 8.
+
+| parts | predicted | largest reached | starts that reach it |
+|---|---|---|---|
+| 8 | 1 | 1.000000000 | 40 of 40 |
+| 16 | √2 = 1.414214 | 1.414213562 | 200 of 200 |
+| 32 | 2 | 2.000000000 | 200 of 200 |
+| 64 | 2√2 = 2.828427 | 2.828427125 | 120 of 120 |
+| 128 | 4 | 4.000000000 | 40 of 40 |
+
+**HIT, at every size.** 16 was not blind (random tries had already shown 1.407); 64 and 128 were. The search gives values
+reached, so "nothing larger" is seen, not proven. Probably known; not looked up.
+
+**It is the √2 of the owner's first equation** (seen after the run). The full stretch is reached only when a state is split
+evenly between a whole and its doubled half, 1/√2 each, which is θ = 45°. For one plain pair of directions at 16 parts, as the
+blend goes from one side to the other:
+
+| θ | 0° | 15° | 30° | **45°** | 60° | 90° |
+|---|---|---|---|---|---|---|
+| largest stretch, √(1 + sin 2θ) | 1 | 1.225 | 1.366 | **√2** | 1.366 | 1 |
+| smallest stretch, √(1 − sin 2θ) | 1 | 0.707 | 0.366 | **0** | 0.366 | 1 |
+
+So the equal blend, |2⟩, is where a state both stretches others the most and wipes some out completely.
+
+**Scale.** This is a ladder of size that the owner's own rule makes, unlike the ranked shares above. It has a beginning: nothing
+until 8, then a factor √2 with every doubling. **Limits:** it is still a ratio, not a length or a mass; past 8 the steps are all
+alike; it is the largest effect, not the typical one; and it needs doublings past 8, where the inversion no longer undoes.
+
