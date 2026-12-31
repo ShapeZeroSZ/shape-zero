@@ -3726,6 +3726,29 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1153,
+   "section": "The six arrangements of 0, 1, 2 (2026-12-31)",
+   "text": "## The six arrangements of 0, 1, 2 (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1163,
+   "section": "The six arrangements of 0, 1, 2 (2026-12-31)",
+   "text": "- **Right on both counts:** six, each expecting one of three things in one of two directions; and 1,0,2 is 0,1,2 run backwards. It expects the same 2, with the turn \u03c6 reversed (90\u00b0 becomes \u221290\u00b0).",
+   "numbers": [
+    "90",
+    "90"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -38107,6 +38130,15 @@
    "docstring": " shared_middle_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): the spheres \"don't separate, they would be connected in the middle and the doubling after that would eventually o"
   },
   {
+   "file": "./05_exploratory/six_orders_check.py",
+   "lines": 25,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " six_orders_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"I'm pretty sure there's 6 arrangements of 0,1,2 which would look for and expect different things. Backwards would b"
+  },
+  {
    "file": "./05_exploratory/solid_cube_check.py",
    "lines": 63,
    "banner": false,
@@ -40161,7 +40193,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3148,
-  "scripts": 253
+  "doc_claims": 3150,
+  "scripts": 254
  }
 }

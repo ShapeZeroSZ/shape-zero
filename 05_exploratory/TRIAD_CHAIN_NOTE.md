@@ -1150,3 +1150,18 @@ uniqueness of these numbers (the octonions).
 
 **Not shown.** "The root of everything" is a claim about the world; this is about one set of numbers. Both ways being equally good is also why nothing here prefers left to right or matter to its opposite, which nature does.
 
+## The six arrangements of 0, 1, 2 (2026-12-31)
+
+The owner: "I'm pretty sure there's 6 arrangements of 0,1,2 which would look for and expect different things. Backwards would be 1,0,2 if we're doubling the other direction." Script: `05_exploratory/six_orders_check.py`,
+output beside it. An arrangement a, b, c is read "from a and b, expect c" (this side's reading).
+
+| | expects 2 | expects 0 | expects 1 |
+|---|---|---|---|
+| forward | 0,1,2 | 1,2,0 | 2,0,1 |
+| **backward** | **1,0,2** | 2,1,0 | 0,2,1 |
+
+- **Right on both counts:** six, each expecting one of three things in one of two directions; and 1,0,2 is 0,1,2 run backwards. It expects the same 2, with the turn φ reversed (90° becomes −90°).
+- **On the cross only two of the six are alike:** 0,1,2 and 1,0,2. There 0 and 1 are opposite ends and the 2 lies between, so the 2 cannot trade places with them. **On the figure with three equals** (the almond, √3) **all six are alike.**
+
+So the two figures say different things: the cross makes the 2 special, the clock treats all three the same. The construction uses both, and which holds where has not been settled.
+
