@@ -953,3 +953,26 @@ charge table once more in another view, so **it is no new evidence**.
 at the ends of the bar. In the owner's drawing the line from 0 to 1 is the *upright*, 0 at the top, and the bar is the second line, whose ends are the 2 ("The
 drawing"). The lengths and positions found stand; the labels on the bar should read 2, not 0 and 1. So the star's inner corners fall on the 2s.
 
+## The physics of the two spirals (2026-12-31)
+
+The owner: "Doesn't the spiral have physics that would say? ... I'm interested because there's two of them." Earlier: "They can't move, they're geometrically fixed ... and it
+obviously pulls the illustration down like a double funnel." Script: `05_exploratory/spiral_physics_check.py`, output beside it. Known physics, checked.
+
+![spiral physics](spiral_physics.png)
+
+**On "Two figures in the grid":** that test let two loose things move. The owner's figures are fixed, so its miss answers the question asked there and not this picture. It is
+not turned into a hit by that.
+
+**1. One spiral: a dead end for gravity.** A body falling freely stays on the golden spiral only if the pull grows as 1/r³ (Newton, *Principia*, Book I, Prop. 9). With real
+gravity, 1/r², the same launch leaves the spiral and comes round again. 1/r³ is what gravity would be in **four** directions of space, where nothing can keep a steady
+orbit (Ehrenfest 1917). This corrects "on this spiral they go slower" in the conversation, which assumed steady turning: falling freely, the body speeds up.
+
+**2. Two spirals: a double funnel.** Read each as a whirl, going round and inward the way the drawn spirals do. They turn opposite ways, and
+- on the upright there is no sideways motion at all, and everything runs **down** it, fastest between the two eyes (5.2 there, 1.0 at the bar, 0.5 at the top);
+- the run stops and turns back beyond the foot, at −2.43 (foot −1.94).
+
+This is a whirl pair, as in the cut through a smoke ring (known). The down is not chosen: it follows from both spirals winding inward. Winding outward would send it up.
+
+**Limits.** This is flow, not gravity: it needs something that flows, its strength falls off as 1/r from each eye, and it depends on which way the spirals turn. Free whirls would
+also carry each other along; here they are held fixed, as the owner says.
+

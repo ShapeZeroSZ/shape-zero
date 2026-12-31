@@ -3073,6 +3073,39 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 956,
+   "section": "The physics of the two spirals (2026-12-31)",
+   "text": "## The physics of the two spirals (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 968,
+   "section": "The physics of the two spirals (2026-12-31)",
+   "text": "orbit (Ehrenfest 1917). This corrects \"on this spiral they go slower\" in the conversation, which assumed steady turning: falling freely, the body speeds up.",
+   "numbers": [
+    "1917"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 972,
+   "section": "The physics of the two spirals (2026-12-31)",
+   "text": "- the run stops and turns back beyond the foot, at \u22122.43 (foot \u22121.94).",
+   "numbers": [
+    "2.43",
+    "1.94"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -37409,6 +37442,15 @@
    "docstring": " spiral_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"where does the golden ratio spiral start that way. I'm thinking what if these all interact\". The standing cross: top at"
   },
   {
+   "file": "./05_exploratory/spiral_physics_check.py",
+   "lines": 60,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " spiral_physics_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"Doesn't the spiral have physics that would say? ... I'm interested because there's two of them.\" Both answers a"
+  },
+  {
    "file": "./05_exploratory/standing_cross_check.py",
    "lines": 42,
    "banner": false,
@@ -39409,7 +39451,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3091,
-  "scripts": 242
+  "doc_claims": 3094,
+  "scripts": 243
  }
 }

@@ -1,0 +1,8 @@
+1. launched along the golden spiral with the pull that just keeps it there at the start
+   1/r   (gravity in a flat world of 2 directions)    leaves it: nearest it gets is 0.78 of the start, then out again
+   1/r^2 (gravity in 3 directions: ours)              leaves it: nearest it gets is 0.71 of the start, then out again
+   1/r^3 (gravity in 4 directions)                    stays on the spiral all the way in, to 2e-05
+   (its speed grows as it nears: distance x speed is the same all the way, so 10 times nearer is 10 times faster)
+2. on the upright itself, sideways motion: 0.0 ; motion along it at heights [0.866, 0.0, -1.162, -1.5, -1.936] : [-0.473, -0.991, -5.164, -2.147, -0.401] (minus = down)
+   the run down the upright stops and turns back at height -2.426, beyond the foot at -1.936
+   at the other eye, one whirl pushes: sideways -0.395, along -1.291
