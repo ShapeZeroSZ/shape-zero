@@ -1,0 +1,55 @@
+# The construction
+
+> **NOT PART OF THE MODEL.** Exploratory. The construction is the owner's; the mathematics in it is known. Working, checks and
+> failures are in `TRIAD_CHAIN_NOTE.md`.
+
+![the construction](construction.png)
+
+## In order
+
+1. **A line**, 0 at one end and 1 at the other.
+2. **A cross.** The second line is as far from 0 as from 1. Its end is **the 2**, the equal blend of both. *It has to start this way:* on
+   the line alone there is only the jump from 0 to 1, and nothing between.
+3. **Keep doubling** the lines until the circle is **full**.
+4. **Flip it sideways.** Edge on, the circle is a line again. Cross it, double it, fill it: a solid sphere.
+5. **Full, with no room left inside, it splits** into itself and its inversion, still joined at the middle. Two joined spheres are a new
+   0 and 1: **a new line**.
+6. **Cross it, double it, flip it, fill it**, and so on.
+
+Every level is the same four moves: **line, cross, double, full.** Between levels it flips or splits.
+
+**Why it goes on:** "after having a new whole I'm missing the 2 and have to keep adding it but the act of adding it creates a new 1."
+
+## As an equation
+
+    |2⟩ = ( |0⟩ + e^(iφ) |1⟩ ) / √2                         the cross; φ is the flip
+    next = cos θ · whole + sin θ · other ℓ,   ℓ x = x⁻¹ ℓ      the whole doubled by its inversion
+
+## What stands
+
+| | status |
+|---|---|
+| The cross is where turning begins: twice a quarter turn is the opposite | known |
+| Doubling the lines never quite finishes; what is missing at each step is what builds the circle (√2 over and over gives π) | known, checked |
+| Only 3 independent lines fit in one sphere; a fourth needs a second sphere | known, checked |
+| The inversion undoes the whole at 1, 2, 4, 8 parts and fails at 16 | known, checked |
+| Past 8, the largest stretch is √2 for each doubling | **the owner's prediction, then measured to 128 parts** |
+
+## What is assumed
+
+- That being full makes it split. The mathematics says there is no room without a second sphere, not that one must appear.
+- That a whole must go on adding its 2.
+- That doubling a sphere by its inversion, in the equation, is the same as splitting and refilling, in the drawing. They agree on the first
+  sphere. **Beyond it this has not been shown.**
+
+## What failed or was withdrawn
+
+- Folding further does not by itself bring out matter, colour or a weak force.
+- The numbers 72 and 240, ranked shares, "acts like three", and the match with von Neumann's numbers do not belong to this construction.
+
+## What is open
+
+- One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it.
+- Why there is only one weak force; why three families.
+- Size and weight. The construction gives ratios only.
+- Time enters only as the order of the steps.

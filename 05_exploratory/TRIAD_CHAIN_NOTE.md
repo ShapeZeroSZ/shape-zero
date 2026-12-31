@@ -799,8 +799,8 @@ output beside it. Known (Archimedes).
 and the three spheres' 6 numbers become 3. **The cube is what a sphere leaves behind, so it cannot be where a sphere is rebuilt from
 unless the turn is added.** Circling the square is adding the turn.
 
-So the order is: a line, 0 to 1; three lines, the solid cube; each circled, three spheres.
+~~So the order is: a line, 0 to 1; three lines, the solid cube; each circled, three spheres.~~ **Corrected by the owner:** "You have to do
+a line, then make a cross. It has to start that way." The order is in `THE_CONSTRUCTION.md`; the square is the cross with its ends joined.
 
 **Limits.** The sheet's long side is one full turn, 2π, so the circle is already in it; doubling never finishes. This is not the old problem of
 squaring the circle with ruler and compass, which cannot be done (Lindemann 1882).
-
