@@ -1,0 +1,14 @@
+1. independent ways to move
+   round   distinct things   page only   with the flip   all there are
+       1              2             1              2               2
+       2              3             3              4               4
+       3              4             5              6               6
+       4              5             7              8               8
+2. balls of size 1 joined at the middle, inside a ball of size 2
+   split                     2 balls: 25% filled
+   page, doubled 4 times    32 balls: 58% filled
+   flip once                62 balls: 83% filled
+   flip, doubled           122 balls: 95% filled
+   flip, doubled again     242 balls: 98% filled
+   and again              1986 balls: 100% filled
+   a ball's joining point is on its own skin, not at its centre: so when the big ball splits, the new joining point is not the old middle

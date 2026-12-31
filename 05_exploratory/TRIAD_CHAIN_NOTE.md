@@ -430,3 +430,37 @@ its 3; and a member singled out by its place in the construction: every sphere p
 - Repeating it adds one member each time (2, 3, 4, 5, with 3, 8, 15, 24 turns). That is a different count from the
   yes/no rounds of "The drawing", and it does not stop at three by itself.
 
+## One round, complete (2026-12-31; corrects the last panel of "Joined in the middle")
+
+The owner, on that picture: "Yes, that's one dimension, then flip and do it again until you double enough to create
+another solid sphere." Picture: `05_exploratory/solid_round.png`. Script: `05_exploratory/solid_round_check.py`.
+
+![one round](solid_round.png)
+
+**Correction.** The last panel above was captioned as all the space filled. It is the page only. The flip is needed:
+
+| round | distinct things | ways to move, page only | with the flip | all there are |
+|---|---|---|---|---|
+| 1 | 2 | 1 | 2 | 2 |
+| 2 | 3 | 3 | 4 | 4 |
+| 3 | 4 | 5 | 6 | 6 |
+| 4 | 5 | 7 | 8 | 8 |
+
+**So every round is the same four moves: split (joined at a middle), double on the page, flip sideways, fill.** As an equation,
+
+    Ψₖ₊₁ = e^(iφ) sin θ · Ψₖ + cos θ · |Mₖ⟩
+
+with θ the page, φ the flip and Mₖ the new middle, wholly distinct from everything before it. At k = 0 this is the
+owner's first equation. Drawn as balls, the joined balls fill one solid ball twice as wide (98% with 242 balls).
+
+**Each round has a new middle.** In the drawing two balls join at a point on their skins, not at a ball's centre. So when
+the big ball splits, the joining point is not the old middle. *(Read off the owner's geometry; not confirmed by
+the owner.)*
+
+**A lead, seen after the fact. Not a result.** Then the members do not all arrive alike: the first two come together as
+0 and 1, and every later one comes alone as a middle. After four rounds that is **a pair and three middles**, five in
+all, and a family's 32 states are the ways of filling five members (known). Against it:
+- it does not say why it stops at five;
+- the three middles arrive one after another, while colour needs three that are fully alike;
+- it conflicts with "Joined in the middle", where the 8 turns came from 0, 1 and the *first* middle. Both cannot be colour.
+
