@@ -882,3 +882,21 @@ So one figure, two circles and their doubling, holds √3 and the golden ratio, 
 **Keep apart from the model.** The golden ratio also stands in this repository's force law (PREMISE_LEDGER P9). There it was found to be a choice of
 units, with no physical consequence. This figure does not change that, and nothing above gives the golden ratio a part in physics.
 
+## The standing cross (2026-12-31)
+
+The owner: "The cross is longer on the bottom, I'd say put it below. That may be significant." Script:
+`05_exploratory/standing_cross_check.py`, output beside it.
+
+![standing cross](standing_cross.png)
+
+With the part added by doubling put below, the figure is a cross with a short top, a bar and a long foot. The bar is the line from 0 to 1.
+
+- **Below the bar is √5 times above it**, exactly (√15 over √3).
+- The whole upright is still cut in the golden ratio, which is (1 + √5)/2: the top, taken as 1, and the foot, √5, halved.
+
+**What is and is not significant.** The lengths are the same with the long part above, so they do not choose a way up. The doubled circles meet at
+both ends alike. **Using one end only is what makes the figure uneven**, and that is put in by the one who draws. It is the same open question as "what
+tips the mirror": two equal ends, and nothing yet that takes one of them. The figure shows what taking one gives.
+
+The √5 here and the √5 in the model's force law (PREMISE_LEDGER P9, K9) are not connected by anything shown; there it is a choice of units.
+

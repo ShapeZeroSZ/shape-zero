@@ -1,0 +1,5 @@
+crossbar 1;  above it 0.866025404;  below it 1.936491673
+below : above = 2.236067977500;  sqrt(5) = 2.236067977500
+whole upright : almond = 1.618033988750;  golden ratio = (1 + sqrt(5)) / 2 = 1.618033988750
+the same with the long part above:  above : below = 2.236067977500, so the lengths alone do not say which way up
+a sun touching the ends of the crossbar reaches 0.500000; the upright stands out 0.366025 above it and 1.436492 below
