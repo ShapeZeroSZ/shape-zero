@@ -1,0 +1,14 @@
+1. add a 1 at right angles to everything so far; the length across is
+   1 dimension   1.000000  = sqrt(1)   a whole again
+   2 dimensions  1.414214  = sqrt(2)
+   3 dimensions  1.732051  = sqrt(3)
+   4 dimensions  2.000000  = sqrt(4)   a whole again
+   5 dimensions  2.236068  = sqrt(5)
+   6 dimensions  2.449490  = sqrt(6)
+   7 dimensions  2.645751  = sqrt(7)
+   8 dimensions  2.828427  = sqrt(8)
+2. looking straight down the diagonal of the cube: the three edges are [120. 120. 120.] degrees apart, all of length [0.816497 0.816497 0.816497] ; they add to [0. 0. 0.]
+   a third of a turn about it swaps the three in a circle and leaves the diagonal alone: True True share of each edge in it: [0.333333 0.333333 0.333333]
+3. in one ball of radius 1: the 6 points of the cross are sqrt(2) = 1.414214 apart; the 8 corners of the cube 2/sqrt(3) = 1.154701
+   the point farthest from all 6 cross points has a largest share of 0.579076; a cube corner has 1/sqrt(3) = 0.577350
+4. two circles of radius 1, each through the other's centre: the fish is 1.732051 tall and 1 wide: sqrt(3)

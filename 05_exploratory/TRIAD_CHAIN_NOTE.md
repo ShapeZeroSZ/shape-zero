@@ -678,3 +678,44 @@ chain's doublings from these numbers, and an endless rule gives no reason to sto
 **"Without the original rules ever being broken": in part.** The doubling rule and the √2 hold at every size checked. The undoing does
 not: it fails from 16 parts on ("The whole and its inversion").
 
+## As geometry: √2 and √3 (2026-12-31)
+
+The owner: "They're 3 things and yet they're 1, so maybe I'm really looking for the square root of 3 but either way I wanted to
+visually complete it as geometry, not just math because it would give dimensions that way." Script:
+`05_exploratory/roots_geometry.py`. School geometry, checked.
+
+![roots](roots.png)
+
+- **√n is the length across n lines of 1, all at right angles.** √2 is two joined as one (the square); √3 is three (the cube).
+  Each "flip sideways" is one more dimension and one more under the root. At four dimensions it is 2, a whole number again.
+- **Three and yet one:** seen straight down the √3 diagonal, the cube's three edges are exactly alike, a third of a turn apart, add
+  to 0 as seen, and meet in one point. The diagonal holds an equal share of each.
+- In one ball, the cross gives 6 points √2 apart, and the cube's corners are the directions farthest from all of them.
+- Two circles, each through the other's centre, overlap in a shape √3 tall and 1 wide.
+
+**What it settles and does not.** The equal blend of three alike things is (|0⟩ + |1⟩ + |2⟩)/√3, as |2⟩ is the equal blend of two.
+In that reading the 2 is a third thing; in the owner's equation it is the blend of 0 and 1. **These are different.** √3 does not
+appear in the doubling chain's stretches, which are powers of √2.
+
+## As calculus (2026-12-31)
+
+The owner: "Maybe as calculus." Script: `05_exploratory/calculus_check.py`. All known (Archimedes; Viete 1593).
+
+![calculus](calculus.png)
+
+Take the owner's words literally: start with nothing, add 2, take the square root, over and over.
+
+| ends of the lines | √(2 + √(2 + ...)) | still missing from 2 | half way round the circle |
+|---|---|---|---|
+| 4 (the cross) | 0 | 2 | 2.8284 |
+| 8 | 1.4142 | 0.5858 | 3.0615 |
+| 16 | 1.8478 | 0.1522 | 3.1214 |
+| 256 | 1.9994 | 0.0006 | 3.1415 |
+| without end | 2 | 0 | **π** |
+
+- **It is always short of 2, and what is missing builds the circle.** Each side of the figure has length √(what is missing). This is the
+  drawing's own doubling of lines: a circle is √2 applied over and over.
+- **The flip is adding up slices:** rings make the circle, circles or skins make the ball.
+- **The turn is a rule of change:** "change always at right angles to where you are", dz/dt = i z, draws the circle and keeps the
+  size exactly. Quantum mechanics uses a rule of this form. The rate, which is where energy enters, is not given here.
+
