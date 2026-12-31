@@ -21,6 +21,30 @@ and were re-checked here. Script: `05_exploratory/triad_chain_checks.py`; output
   families". Inside this construction it is, on the coloured parts, a third of a turn of the weak pair
   (see "A conflict found here"), so it cannot serve for families here.
 
+## The mirror, as the owner defines it (added 2026-12-31)
+
+> "I'm calling the mirror when a sphere is complete and has to double because it's unlike any move but
+> the 1st where it's replicating a 0-1 line."
+
+So **the mirror is a step, not a thing**: the jump made when a sphere is full. Checked at 1, 2, 4, 8 and
+16 parts:
+
+- **Turns** fill a sphere smoothly. **The mirror (a → a\*) cannot be reached by turning** inside that
+  sphere: it reverses orientation (sign −1).
+- **The first move is of the same kind.** On the 0–1 line, going from 1 to −1 is also a jump with no
+  path between.
+- **Doubling turns the jump into a path.** With the new turn ℓ added, a smooth turn carries each state
+  to its mirror. The bigger sphere then has a mirror of its own that it cannot reach.
+
+**Reading (not a result):** this gives a reason to repeat. Each full sphere has one natural move it
+cannot make, and doubling is what makes that move possible.
+**Limits:** the mathematics is elementary and known. Any reflection is unreachable in this sense; a → a\*
+is the one the rule supplies. It works at 16 as at the earlier steps, so **it does not explain the stop
+at five**.
+
+In the rest of this note, "mirror 1" and "mirror 2" are the triad log's names for two *exchanges*, not
+for this step.
+
 ## Three things called "mirror" — keep them apart (added 2026-12-31)
 
 | name | what it exchanges | in nature |

@@ -37,3 +37,9 @@
    relative sign +1, overall -1: 14 terms, lowest state count 7, gap/lowest 1.000, largest two-strand tie 2e-17
    relative sign -1, overall +1: 14 terms, lowest state count 7, gap/lowest 1.000, largest two-strand tie 1e+00
    relative sign -1, overall -1: 14 terms, lowest state count 1, gap/lowest 1.000, largest two-strand tie 2e-17
+9. the mirror as a jump (sign -1: no turning reaches it; +1: turning reaches it)
+    1 parts: 1 -> -1  sign -1;  after doubling, a smooth turn through l reaches it (miss 1e-16, size drift 1e-16)
+    2 parts: a -> a*  sign -1;  after doubling, a smooth turn through l reaches it (miss 1e-16, size drift 3e-16)
+    4 parts: a -> a*  sign -1;  after doubling, a smooth turn through l reaches it (miss 1e-16, size drift 2e-16)
+    8 parts: a -> a*  sign -1;  after doubling, a smooth turn through l reaches it (miss 1e-16, size drift 2e-16)
+   16 parts: a -> a*  sign -1;  after doubling, a smooth turn through l reaches it (miss 1e-16, size drift 2e-16)

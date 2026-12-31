@@ -12,6 +12,7 @@ Doubling rule (Cayley-Dickson): (a + b l)(c + d l) = (ac - d* b) + (da + b c*) l
   6  the weak pair: turns of 16 parts = two 8s that commute with colour su(3)
   7  the last mirror, 16 -> 32: the pair's turning on one 16 only (triad log's test, own code)
   8  eight strands on one spot with a four-strand rule read off the 8-part multiplication
+  9  the owner's "mirror": a jump that no turning reaches, and what the doubling does to it
 
 usage: python3 triad_chain_checks.py     (under a minute)
 """
@@ -210,6 +211,24 @@ def main():
             tie = max(abs(np.vdot(V[:, 0], g[a] @ g[b] @ V[:, 0])) for a, b in itertools.combinations(range(8), 2))
             print("   relative sign %+d, overall %+d: %d terms, lowest state count %d, gap/lowest %.3f, largest two-strand tie %.0e"
                   % (sg, o, len(terms), n0, (w[n0] - w[0]) / abs(w[0]) if n0 < 16 else 0, tie))
+
+    print("9. the mirror as a jump (sign -1: no turning reaches it; +1: turning reaches it)")
+    for n in (1, 2, 4, 8, 16):
+        Cj = np.array([conj(e) for e in np.eye(n)]).T
+        flip = -np.eye(1) if n == 1 else Cj              # first move: 1 -> -1 ; later: a -> a*
+        l = np.zeros(2 * n); l[n] = 1; one = np.eye(2 * n)[0]; bad = size = 0
+        for _ in range(20):
+            a = np.concatenate([unit(n), np.zeros(n)])
+            for t in np.linspace(0, 1, 9):
+                if n == 1:
+                    x = mul(np.cos(np.pi * t) * one + np.sin(np.pi * t) * l, a)
+                else:
+                    u, v = np.cos(np.pi * t / 2) * one + np.sin(np.pi * t / 2) * l, np.cos(np.pi * t / 2) * one - np.sin(np.pi * t / 2) * l
+                    x = mul(mul(u, a), v)
+                size = max(size, abs(np.linalg.norm(x) - 1))
+            bad = max(bad, np.linalg.norm(x[:n] - flip @ a[:n]) + np.linalg.norm(x[n:]))
+        print("   %2d parts: %-8s sign %+d;  after doubling, a smooth turn through l reaches it (miss %.0e, size drift %.0e)"
+              % (n, "1 -> -1" if n == 1 else "a -> a*", round(np.linalg.det(flip)), bad, size))
 
 
 if __name__ == "__main__":
