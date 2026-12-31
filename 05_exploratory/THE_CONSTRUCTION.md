@@ -5,6 +5,8 @@
 
 ![the construction](construction.png)
 
+**In the owner's words (2026-12-31): "what is, what isn't, and the difference between them."**
+
 ## In order
 
 1. **A line**, 0 at one end and 1 at the other.
@@ -47,6 +49,7 @@ before. At the equal split the old self is √2 fainter each time, and what the 
 | Doubling a whole into its own gaps, with balls √2 apart, fits exactly at 8 directions and leaves no room for a third | known, checked | `room_check.py` |
 | The old self stays in the whole, unturned and √2 fainter each doubling, while the whole stays 1 | follows from the equation, checked to 128 parts | `ghost_equation_check.py` |
 | A three-step clock (x to y to z and back to x) runs in **every** combination at 4 and 8 parts, and only in some from 16 on | the owner's requirement; known, counted | `clock_check.py` |
+| Label each direction by is / isn't, one question for each doubling: two directions multiplied give the one where they differ, up to a sign | known, checked to 32 parts | `difference_check.py` |
 
 All scripts are in this folder; `construction_picture.py` draws the picture.
 

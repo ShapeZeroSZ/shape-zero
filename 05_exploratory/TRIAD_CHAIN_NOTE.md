@@ -1123,3 +1123,15 @@ keys makes a song." Script: `05_exploratory/clock_check.py`, output beside it. T
 
 "0 forces it to double" and "it's a potential" are both the owner's, said in turn. They fit if 0 gives the push and nothing fixes how far it goes; that reading is this side's.
 
+## What is, what isn't, and the difference between them (2026-12-31)
+
+The owner, asked what 0 does: "I've said it as simple as what is, what isn't, and the difference between them." Script: `05_exploratory/difference_check.py`, output beside it. Known algebra.
+
+- **Each doubling is one more is / isn't question.** Label every direction by its answers. **The product of two directions is the direction labelled by their difference**, up to a sign: every product, 2 to 32 parts.
+- **The three-step clock is this sentence.** In each set of three, any one is the difference of the other two. There are 7 such sets at 8 parts.
+- **The limit at 8 becomes: three questions.** With four, the labels still work but mixtures no longer keep the clock (`clock_check.py`). So the difference rule alone does not give the limit.
+- **With one question:** the difference of is and isn't is *is* again (1), and of is and itself is isn't (0). That is the owner's "the act of adding it creates a new 1".
+
+**On the push.** "What isn't" can only be said against "what is"; neither can be stated alone, and stating both gives the difference. That is an argument about meaning, by which one never has only 0. It is not a cause in time, and it does
+not show that nothing must become something. The sign in the product (which way round) is not given by is / isn't and is extra.
+

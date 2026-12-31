@@ -897,9 +897,9 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 25,
-   "section": "In order",
-   "text": "**What it is for (the owner, 2026-12-31):** **\"It's doubling to stay what it is.\"**",
+   "line": 8,
+   "section": "The construction",
+   "text": "**In the owner's words (2026-12-31): \"what is, what isn't, and the difference between them.\"**",
    "numbers": [
     "2026",
     "12",
@@ -911,6 +911,18 @@
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
    "line": 27,
    "section": "In order",
+   "text": "**What it is for (the owner, 2026-12-31):** **\"It's doubling to stay what it is.\"**",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 29,
+   "section": "In order",
    "text": "**How it stays (the owner, 2026-12-31):** \"It can run forward and backwards through itself.\" And: \"it could go as far as it wants, it's a potential.\"",
    "numbers": [
     "2026",
@@ -921,7 +933,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 44,
+   "line": 46,
    "section": "What stands",
    "text": "| A whole can run forward and back **through itself** and return exactly, at every size tried (to 64 parts) | the owner's words; known, checked | `through_itself_check.py` |",
    "numbers": [
@@ -931,7 +943,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 45,
+   "line": 47,
    "section": "What stands",
    "text": "| What a whole does **to something else**, its inversion undoes at 1, 2, 4, 8 parts and not at 16 | known, checked | `inversion_check.py` |",
    "numbers": [
@@ -941,7 +953,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 46,
+   "line": 48,
    "section": "What stands",
    "text": "| Past 8, the largest stretch is \u221a2 for each doubling | **the owner's prediction, then measured to 128 parts** | `root_two_check.py` |",
    "numbers": [
@@ -951,7 +963,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 48,
+   "line": 50,
    "section": "What stands",
    "text": "| The old self stays in the whole, unturned and \u221a2 fainter each doubling, while the whole stays 1 | follows from the equation, checked to 128 parts | `ghost_equation_check.py` |",
    "numbers": [
@@ -961,7 +973,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 49,
+   "line": 51,
    "section": "What stands",
    "text": "| A three-step clock (x to y to z and back to x) runs in **every** combination at 4 and 8 parts, and only in some from 16 on | the owner's requirement; known, counted | `clock_check.py` |",
    "numbers": [
@@ -971,7 +983,17 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 56,
+   "line": 52,
+   "section": "What stands",
+   "text": "| Label each direction by is / isn't, one question for each doubling: two directions multiplied give the one where they differ, up to a sign | known, checked to 32 parts | `difference_check.py` |",
+   "numbers": [
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 59,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -983,7 +1005,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 61,
+   "line": 64,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -994,7 +1016,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 67,
+   "line": 70,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1007,7 +1029,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 75,
+   "line": 78,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -3636,6 +3658,28 @@
    "status": [
     "VERIFIED"
    ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1126,
+   "section": "What is, what isn't, and the difference between them (2026-12-31)",
+   "text": "## What is, what isn't, and the difference between them (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1130,
+   "section": "What is, what isn't, and the difference between them (2026-12-31)",
+   "text": "- **Each doubling is one more is / isn't question.** Label every direction by its answers. **The product of two directions is the direction labelled by their difference**, up to a sign: every product, 2 to 32 parts.",
+   "numbers": [
+    "32"
+   ],
+   "status": []
   },
   {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
@@ -37866,6 +37910,15 @@
    "docstring": " cube_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): the cube is significant, and its cornerstone is 0.   A  the doubling chain as line, square, cube: is part i times part j a"
   },
   {
+   "file": "./05_exploratory/difference_check.py",
+   "lines": 21,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " difference_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"what is, what isn't, and the difference between them\". Each doubling asks one more is / isn't question, so every ke"
+  },
+  {
    "file": "./05_exploratory/drawing_check.py",
    "lines": 103,
    "banner": false,
@@ -40055,7 +40108,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3140,
-  "scripts": 251
+  "doc_claims": 3144,
+  "scripts": 252
  }
 }
