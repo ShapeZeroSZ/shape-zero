@@ -529,3 +529,34 @@ there after round 2 and blurs from round 3 on. The drawn sphere also becomes **t
 from round 5), thick between about 0.2 and 0.6 of its radius, and thin again at the outer skin. The order is
 remembered in the members' shares, not in rings.
 
+## von Neumann's numbers (2026-12-31)
+
+The owner: "it's like von Neumann in a way numbers and sets are building, it's repeating a 0,1,2 but the construction is
+also multiplying, dividing, subtracting." Script: `05_exploratory/von_neumann_check.py`, output beside it. The
+mathematics is known; the comparison is new to this note.
+
+**The match is exact.** In von Neumann's numbers each new one is the set of all before it, as each new middle here is joined
+to everything before it. Open the number 5 up all the way and count what is inside, beside the shares after four rounds:
+
+| member | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| occurs inside 5 | 16 | 8 | 4 | 2 | 1 |
+| share in the drawing | 1/16 | 1/16 | 1/8 | 1/4 | 1/2 |
+| the two multiplied | 1 | 1/2 | 1/2 | 1/2 | 1/2 |
+
+The old ones occur twice as often each round and weigh half as much. **Multiplying and dividing cancel**, for every member
+but the 0. The 0 is the exception because the drawing gives 0 and 1 together, while von Neumann starts from 0 alone.
+
+**What the comparison suggests about the new middle.** In von Neumann's build nothing new is brought in: the next member *is*
+everything so far, taken as one thing. Read that way, the middle would be the whole of what came before. The drawing
+leaves open where a new middle comes from, so this would answer it. It is an assumption, not a result.
+
+**The four operations.** Adding and multiplying stay inside the whole numbers. Subtracting and dividing do not: 2 - 5 and 2/5
+need a *pair* of numbers. The turn e^(iφ) needs a pair as well. So each new operation is had by doubling (known), which
+is the owner's "split" seen as arithmetic.
+
+**A build that is not the same each round.** "Repeating" above found no size of its own because every round is alike.
+Collecting in *every way* what is there, which is premise P0 of this repository, grows 0, 1, 2, 4, 16, 65,536: steps of
+2, 2, 4, 4,096. It has drift built in. **Not shown:** that this gives a size for anything. The 16 here and the 16 of a
+family are counted differently (four yes/no choices against half of five), so no link is claimed.
+

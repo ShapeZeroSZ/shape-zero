@@ -1,0 +1,8 @@
+1. occurrences inside the number n, against the shares after the rounds of the owner's drawing
+   n = 3: occurs [4, 2, 1]   share ['1/4', '1/4', '1/2']   product ['1', '1/2', '1/2']
+   n = 5: occurs [16, 8, 4, 2, 1]   share ['1/16', '1/16', '1/8', '1/4', '1/2']   product ['1', '1/2', '1/2', '1/2', '1/2']
+   n = 8: occurs [128, 64, 32, 16, 8, 4, 2, 1]   share ['1/128', '1/128', '1/64', '1/32', '1/16', '1/8', '1/4', '1/2']   product ['1', '1/2', '1/2', '1/2', '1/2', '1/2', '1/2', '1/2']
+2. all collections of what is there: [0, 1, 2, 4, 16, 65536]  step to step x [2, 2, 4, 4096]
+   the numbers 0, 1, 2, 3 are all among the 16: True
+3. whole numbers: a + b and a x b always give one; 2 - 5 and 2 / 5 do not. As pairs they do:
+   2 - 5 as (have, owe): (0, 3) ; 2 / 5 as (parts, of): (2, 5) ; the turn, as a pair, done twice: (-1, 0) = the opposite of (1, 0)
