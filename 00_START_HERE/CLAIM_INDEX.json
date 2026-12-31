@@ -3392,6 +3392,19 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1077,
+   "section": "The ghost: a reason for the lean (2026-12-31)",
+   "text": "- **The old self stays, unturned, \u221a2 fainter at each doubling** at the equal split: 0.707, 0.5, 0.354, ... to 0.125 at 128 parts. The whole stays exactly 1.",
+   "numbers": [
+    "0.707",
+    "0.354",
+    "0.125",
+    "128"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -37656,6 +37669,15 @@
    "docstring": " ghost_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"each turn of itself is like a quantum spin where it leave it's old self behind like a ghost\". Reading (this side's): at "
   },
   {
+   "file": "./05_exploratory/ghost_equation_check.py",
+   "lines": 24,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " ghost_equation_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31), of the ghost: \"It's for the equation we had before\".     next = cos(t) old + sin(t) (inversion of old) l,    l a"
+  },
+  {
    "file": "./05_exploratory/inversion_check.py",
    "lines": 39,
    "banner": false,
@@ -39782,7 +39804,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3119,
-  "scripts": 248
+  "doc_claims": 3120,
+  "scripts": 249
  }
 }

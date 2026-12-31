@@ -1070,3 +1070,14 @@ The owner: "each turn of itself is like a quantum spin where it leave it's old s
 **Quantum spin (known).** One full turn of a spin-1/2 gives minus itself, two give itself again. A turning spin left alone leaves nothing behind; the ghost appears when something else keeps a trace
 (decoherence). **Not shown:** that this shrinking pulls anything else inward. It is a state losing share, not an attraction.
 
+**The ghost in the equation (added; the owner: "It's for the equation we had before").** Script: `05_exploratory/ghost_equation_check.py`, output beside it. No new term is needed:
+
+    next whole = cos θ (old self, left where it was) + sin θ (its inversion) ℓ
+
+- **The old self stays, unturned, √2 fainter at each doubling** at the equal split: 0.707, 0.5, 0.354, ... to 0.125 at 128 parts. The whole stays exactly 1.
+- **Each doubling brings its own fresh place**, the new ℓ, at right angles to everything before. So the "room" a ghost needs is supplied by the doubling itself.
+- ℓ used twice gives minus the old self, as one full turn of a quantum spin does (likeness: both are a step whose square is −1).
+
+**What changes against the section above.** There, the thing moves on and the ghost is dropped behind; here the *old self is the ghost* and the new is the inversion. And each quarter turn goes into a **new** direction, so
+this is not a spiral winding in one plane: size falls as on the √2 spiral, but it never comes round. The equal split and what is meant by "leaving" are choices, not derived.
+
