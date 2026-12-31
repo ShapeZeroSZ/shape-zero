@@ -21,6 +21,10 @@ and were re-checked here. Script: `05_exploratory/triad_chain_checks.py`; output
   families". Inside this construction it is, on the coloured parts, a third of a turn of the weak pair
   (see "A conflict found here"), so it cannot serve for families here.
 
+- **Added 2026-12-31: the owner's rule is "a whole and its inversion"** (last section). Five sections that add a new
+  member each round are marked as not that rule. What falls with them as statements about the owner's construction:
+  the triad from joined spheres, ranked shares, "acts like three", and the match with von Neumann's numbers.
+
 ## The mirror, as the owner defines it (added 2026-12-31)
 
 > "I'm calling the mirror when a sphere is complete and has to double because it's unlike any move but
@@ -398,6 +402,10 @@ reaches the five of the family code; the second skips it.
 
 ## Joined in the middle: the triad (2026-12-31)
 
+> **Not the owner's rule (corrected 2026-12-31).** This section adds one new member, a "middle", each round. That was
+> this side's reading. The owner's rule doubles the whole by its inversion: see "The whole and its inversion". The
+> mathematics below stands; it does not describe the owner's construction.
+
 The owner: "the spheres don't separate, they would be connected in the middle and the doubling after that would
 eventually overlap the spheres to fill in all the space again because only then would it need to double."
 Picture: `05_exploratory/shared_middle.png`. Script: `05_exploratory/shared_middle_check.py`, output beside it.
@@ -431,6 +439,10 @@ its 3; and a member singled out by its place in the construction: every sphere p
   yes/no rounds of "The drawing", and it does not stop at three by itself.
 
 ## One round, complete (2026-12-31; corrects the last panel of "Joined in the middle")
+
+> **Not the owner's rule (corrected 2026-12-31).** This section adds one new member, a "middle", each round. That was
+> this side's reading. The owner's rule doubles the whole by its inversion: see "The whole and its inversion". The
+> mathematics below stands; it does not describe the owner's construction.
 
 The owner, on that picture: "Yes, that's one dimension, then flip and do it again until you double enough to create
 another solid sphere." Picture: `05_exploratory/solid_round.png`. Script: `05_exploratory/solid_round_check.py`.
@@ -466,6 +478,10 @@ all, and a family's 32 states are the ways of filling five members (known). Agai
 
 ## The texture inside (2026-12-31)
 
+> **Not the owner's rule (corrected 2026-12-31).** This section adds one new member, a "middle", each round. That was
+> this side's reading. The owner's rule doubles the whole by its inversion: see "The whole and its inversion". The
+> mathematics below stands; it does not describe the owner's construction.
+
 The owner: "The middle is every two spheres touching in all of the doubling until it's a full 3d sphere. So space inside
 ends up being highly [textured] and made from many lines and spheres built from them." Script:
 `05_exploratory/texture_check.py`; the question and the expected answer were written in it before the run.
@@ -496,6 +512,10 @@ order? **Expected: it remembers. Result: it remembers.** Average share of each m
 where the middle sits is still a matter of where the drawing began.
 
 ## Repeating: does scale appear inside? (2026-12-31)
+
+> **Not the owner's rule (corrected 2026-12-31).** This section adds one new member, a "middle", each round. That was
+> this side's reading. The owner's rule doubles the whole by its inversion: see "The whole and its inversion". The
+> mathematics below stands; it does not describe the owner's construction.
 
 The owner: keep repeating, and "eventually the information inside would have to create scale within itself which is what
 matter and relativity needs." Script: `05_exploratory/scale_check.py`, output beside it. Expectations were written
@@ -531,6 +551,10 @@ remembered in the members' shares, not in rings.
 
 ## von Neumann's numbers (2026-12-31)
 
+> **Not the owner's rule (corrected 2026-12-31).** This section adds one new member, a "middle", each round. That was
+> this side's reading. The owner's rule doubles the whole by its inversion: see "The whole and its inversion". The
+> mathematics below stands; it does not describe the owner's construction.
+
 The owner: "it's like von Neumann in a way numbers and sets are building, it's repeating a 0,1,2 but the construction is
 also multiplying, dividing, subtracting." Script: `05_exploratory/von_neumann_check.py`, output beside it. The
 mathematics is known; the comparison is new to this note.
@@ -559,4 +583,37 @@ is the owner's "split" seen as arithmetic.
 Collecting in *every way* what is there, which is premise P0 of this repository, grows 0, 1, 2, 4, 16, 65,536: steps of
 2, 2, 4, 4,096. It has drift built in. **Not shown:** that this gives a size for anything. The 16 here and the 16 of a
 family are counted differently (four yes/no choices against half of five), so no link is claimed.
+
+## The whole and its inversion (2026-12-31)
+
+The owner: "It's not a new set, it's an inversion added because it's doubling a whole." Script:
+`05_exploratory/inversion_check.py`, output beside it. The mathematics is known.
+
+**This is the rule at the top of this note.** For a state of size 1, the inversion, the thing that undoes it, *is* the
+mirror x\* (checked at 1 to 32 parts). So
+
+    Ψₖ₊₁ = cos θ · Ψₖ + sin θ · Ψ′ₖ ℓ,   with   ℓΨ = Ψ⁻¹ℓ
+
+Nothing new is brought in from outside: the second half is the first kind of thing, inverted.
+
+| | result |
+|---|---|
+| where a whole and its inversion touch | **at +1 and −1 only, at every size**: the ends of the first line, the original 0 and 1 |
+| members after 1 to 5 rounds | 2, 4, 8, 16, 32 |
+| their shares | all alike; no order is remembered, no scale appears |
+
+**So the joining place is the same every round**, and it is where the drawing began.
+
+**A natural end to the first ladder.** Every whole has an inversion at every size, but it truly undoes only up to 8:
+
+| parts | 1, 2, 4, 8 | 16, 32 |
+|---|---|---|
+| does the inversion undo it: x⁻¹(x y) = y ? | **yes, exactly** | **no** (misses by up to 0.8 and 1.0) |
+
+If "a whole and its inversion" is taken to mean that one undoes the other, **the rule stops by itself after 8 is doubled**: 16 can
+be formed, but it is not a whole in that sense. (Known: 1, 2, 4, 8 are the only such systems; Hurwitz 1898,
+Zorn 1930.) Taking the word that strictly is a reading.
+
+**What this costs.** Shares alike means no ladder of scale from repeating, so the owner's question, how scale appears
+inside, is open again for this rule. And it stops at 16 parts, one doubling short of the 32 that hold a family.
 
