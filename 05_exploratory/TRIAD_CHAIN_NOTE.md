@@ -757,3 +757,24 @@ charge table already in this note, seen as geometry; it adds no new result.
 **Keep the two cubes apart.** The first numbers the parts of the 8; the second numbers states, after one of the seven directions has
 been held still. Holding one is still put in by hand, and nothing in the cube picks which: all seven are alike.
 
+## The solid cube (2026-12-31)
+
+The owner, on the drawn cube: "That's hollow though, that's not an object." Script: `05_exploratory/solid_cube_check.py`, output beside
+it. The filling is a known fact about spheres (Archimedes).
+
+![solid cube](solid_cube.png)
+
+The cube drawn above is a frame: 8 corners and 12 lines. Each edge is a 0-1 line, and a filled 0-1 line is a sphere. Take the three members
+as three filled spheres and note, for every state, how far each member is from empty to full.
+
+- **They fill the cube right through, and evenly.** Over a thousand small blocks the filling varies only by chance (0.95 to 1.06 of the
+  average, 4 million states). Three round things make one solid cube.
+- **The inside is where turns are free:** 3 at an inside point, 2 on a face, 1 on an edge, **0 at a corner**. The corners are settled; the
+  inside is still turning.
+- **The charge is only sharp at the corners.** Inside it has an average (0.4667 at the point tried), but every look finds 0, 1/3, 2/3 or 1.
+
+**Limits.** This is a solid of *possibilities*, not a lump of matter: it has no size, weight or place. The three members here are
+separate; joined ones land in the same cube but are not told apart by it. One thing in it does bear on real solidity: "each member is empty
+or full" means a second cannot go where one already is, and that rule (Pauli's) is why matter does not pass through matter. Here it
+is put in, not derived.
+

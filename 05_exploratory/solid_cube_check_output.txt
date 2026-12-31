@@ -1,0 +1,7 @@
+1. a thousand small blocks: emptiest 0.949, fullest 1.057 of the average (chance alone gives about +-0.05); the very middle 0.997
+2. free turns, one for each member that is neither empty nor full:
+   inside  3
+   face    2
+   edge    1
+   corner  0
+3. at the inside point [0.3, 0.6, 0.5] the average charge is 0.4667, but every single look finds a corner: {'0': 0.14, '1/3': 0.41, '2/3': 0.36, '1': 0.09}
