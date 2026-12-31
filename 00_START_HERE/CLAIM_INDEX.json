@@ -899,7 +899,7 @@
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
    "line": 35,
    "section": "What stands",
-   "text": "| The inversion undoes the whole at 1, 2, 4, 8 parts and fails at 16 | known, checked |",
+   "text": "| The inversion undoes the whole at 1, 2, 4, 8 parts and fails at 16 | known, checked | `inversion_check.py` |",
    "numbers": [
     "16"
    ],
@@ -911,7 +911,7 @@
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
    "line": 36,
    "section": "What stands",
-   "text": "| Past 8, the largest stretch is \u221a2 for each doubling | **the owner's prediction, then measured to 128 parts** |",
+   "text": "| Past 8, the largest stretch is \u221a2 for each doubling | **the owner's prediction, then measured to 128 parts** | `root_two_check.py` |",
    "numbers": [
     "128"
    ],
@@ -919,7 +919,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 48,
+   "line": 50,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [

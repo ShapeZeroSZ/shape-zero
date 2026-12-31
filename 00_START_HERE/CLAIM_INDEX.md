@@ -2047,9 +2047,9 @@
 
 ### `./05_exploratory/THE_CONSTRUCTION.md` (3 claims)
 
-- L35 [FAILED] `What stands` — | The inversion undoes the whole at 1, 2, 4, 8 parts and fails at 16 | known, checked |
-- L36 [-] `What stands` — | Past 8, the largest stretch is √2 for each doubling | **the owner's prediction, then measured to 128 parts** |
-- L48 [VERIFIED] `What failed or was withdrawn` — - The numbers 72 and 240, ranked shares, "acts like three", and the match with von Neumann's numbers do not belong to this construction.
+- L35 [FAILED] `What stands` — | The inversion undoes the whole at 1, 2, 4, 8 parts and fails at 16 | known, checked | `inversion_check.py` |
+- L36 [-] `What stands` — | Past 8, the largest stretch is √2 for each doubling | **the owner's prediction, then measured to 128 parts** | `root_two_check.py` |
+- L50 [VERIFIED] `What failed or was withdrawn` — - The numbers 72 and 240, ranked shares, "acts like three", and the match with von Neumann's numbers do not belong to this construction.
 
 ### `./05_exploratory/TRIAD_CHAIN_NOTE.md` (162 claims)
 
