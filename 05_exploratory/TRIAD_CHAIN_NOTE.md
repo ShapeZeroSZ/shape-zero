@@ -719,3 +719,41 @@ Take the owner's words literally: start with nothing, add 2, take the square roo
 - **The turn is a rule of change:** "change always at right angles to where you are", dz/dt = i z, draws the circle and keeps the
   size exactly. Quantum mechanics uses a rule of this form. The rate, which is where energy enters, is not given here.
 
+## The cube and its 0 corner (2026-12-31)
+
+The owner takes the cube to be significant, and 0 to be its cornerstone. Script: `05_exploratory/cube_check.py`, output beside it. The
+structure is known (Fano plane; Günaydin and Gürsey 1973). What prompted the idea is not evidence for it and is not used.
+
+![cube](cube.png)
+
+**1. The chain is a cube.** Number the parts 0 to 7 and write the numbers in twos (000 to 111). At every doubling, part i times
+part j is part (i xor j), up to a sign (checked to 16).
+
+| parts | shape | does the inversion undo? |
+|---|---|---|
+| 2 | line | yes |
+| 4 | square | yes |
+| **8** | **cube** | **yes, the last** |
+| 16 | four-dimensional cube | no |
+
+So three independent directions is the most for which everything can be undone.
+
+- **The 0 corner is the start of the chain**, the 1 of the multiplication: it changes nothing it touches.
+- **The other seven form seven triads, and each triad adds to the 0 corner.** The 0 is in none of them.
+
+**2. The triad of members is a cube too**, a different one: three alike, each empty or full. Stand it on its 0 corner. The height
+along the √3 diagonal is the charge:
+
+| height | corners | charge | matches |
+|---|---|---|---|
+| 0 | 1 | 0 | neutrino |
+| 1/3 of the way | 3 | 1/3 | anti-down quark, three colours |
+| 2/3 | 3 | 2/3 | up quark, three colours |
+| all the way | 1 | 1 | positron |
+
+**This is where √3 belongs:** colour needs three alike, and the three edges are alike about that diagonal and no other line. It is the
+charge table already in this note, seen as geometry; it adds no new result.
+
+**Keep the two cubes apart.** The first numbers the parts of the 8; the second numbers states, after one of the seven directions has
+been held still. Holding one is still put in by hand, and nothing in the cube picks which: all seven are alike.
+
