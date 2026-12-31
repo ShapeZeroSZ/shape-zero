@@ -1992,6 +1992,75 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 498,
+   "section": "Repeating: does scale appear inside? (2026-12-31)",
+   "text": "## Repeating: does scale appear inside? (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 508,
+   "section": "Repeating: does scale appear inside? (2026-12-31)",
+   "text": "| S1 a ladder of different sizes appears inside | yes | **yes**: each middle's share is half the next, 1/2, 1/4, 1/8, ... |",
+   "numbers": [
+    "1/2",
+    "1/4",
+    "1/8"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 509,
+   "section": "Repeating: does scale appear inside? (2026-12-31)",
+   "text": "| S2 one step stands out, a size of its own | no | **no**: every step is a factor 2, to round 12 |",
+   "numbers": [
+    "12"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 511,
+   "section": "Repeating: does scale appear inside? (2026-12-31)",
+   "text": "| S4 two built states keep a fixed chance of being found the same (worked out beforehand) | 1/3 | **1/3** |",
+   "numbers": [
+    "1/3",
+    "1/3"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 523,
+   "section": "Repeating: does scale appear inside? (2026-12-31)",
+   "text": "found the same settles at 1/3, as for exactly three equal members: 2, 2.67, 2.91, 2.98, 3.00, ... It is the first thing",
+   "numbers": [
+    "1/3",
+    "2.67",
+    "2.91",
+    "2.98",
+    "3.00"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 528,
+   "section": "Repeating: does scale appear inside? (2026-12-31)",
+   "text": "there after round 2 and blurs from round 3 on. The drawn sphere also becomes **thin at its joining point** (0.19 of average",
+   "numbers": [
+    "0.19"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -36132,6 +36201,15 @@
    "docstring": " missing_steps_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"I might be skipping doubling ... or maybe not doing enough.\"   A  how many independent ways to move does each ve"
   },
   {
+   "file": "./05_exploratory/scale_check.py",
+   "lines": 73,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 4,
+   "docstring": " scale_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): keep repeating, and \"eventually the information inside would have to create scale within itself which is what matter and "
+  },
+  {
    "file": "./05_exploratory/second_ladder_check.py",
    "lines": 53,
    "banner": false,
@@ -38114,7 +38192,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 2993,
-  "scripts": 223
+  "doc_claims": 2999,
+  "scripts": 224
  }
 }
