@@ -896,6 +896,237 @@
    ]
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 7,
+   "section": "Exploratory note: one rule, copied and mirrored",
+   "text": "*2026-12-31. The starting equation, \"copy\", \"mirror\", \"one sphere of spheres\" and the stop are the",
+   "numbers": [
+    "2026",
+    "12"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 13,
+   "section": "Correction, read first",
+   "text": "- **The chain stops at five copyings:** 32 = 16 + 16.",
+   "numbers": [
+    "32",
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 14,
+   "section": "Correction, read first",
+   "text": "- **The 72 and the 240 (E\u2086 and E\u2088 patterns) are set aside.** They are known mathematics with no",
+   "numbers": [
+    "72",
+    "240"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 15,
+   "section": "Correction, read first",
+   "text": "observation behind them here: they bring mirror families and 11 unseen states per family.",
+   "numbers": [
+    "11"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 28,
+   "section": "The rule",
+   "text": "The owner's equation is step 2 at \u03b8 = 45\u00b0, up to an overall turn: |2\u27e9 = (|0\u27e9 + e^(i\u03c6)|1\u27e9)/\u221a2.",
+   "numbers": [
+    "45"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 35,
+   "section": "What five yes/no choices hold",
+   "text": "fillings: 16 states with the charges of one family and a neutrino partner; odd fillings are their",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 40,
+   "section": "Answers (triad log), re-checked",
+   "text": "**Q1. The hand.** Count the hand as a sixth yes/no and keep only an even total: 16 states of one hand",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 41,
+   "section": "Answers (triad log), re-checked",
+   "text": "and their 16 opposites of the other. **Counting the hand in is by hand.** A filling and its opposite",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 46,
+   "section": "Answers (triad log), re-checked",
+   "text": "| | parts left fixed (of 16) | mixes the two 8s |",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 48,
+   "section": "Answers (triad log), re-checked",
+   "text": "| the one that first exists at 16 | 2 | yes |",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 53,
+   "section": "Answers (triad log), re-checked",
+   "text": "**Q3. In print.** Five-bit code: Baez, Huerta 2010. The third-turn at 16 used for three families:",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 54,
+   "section": "Answers (triad log), re-checked",
+   "text": "Gillard, Gresnigt 2019; Gresnigt, Gourlay, Varma 2023. The orbifold step: Dixon, Harvey, Vafa,",
+   "numbers": [
+    "2019"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 57,
+   "section": "Answers (triad log), re-checked",
+   "text": "**The turns that keep the multiplication** have dimension 3, 14, 14, 14 at 4, 8, 16, 32 parts. They",
+   "numbers": [
+    "14",
+    "14",
+    "14",
+    "16",
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 58,
+   "section": "Answers (triad log), re-checked",
+   "text": "hold colour (hold one unit still: 14 \u2192 8). They do not hold the weak pair's turning.",
+   "numbers": [
+    "14"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 65,
+   "section": "Where the weak pair's turning can come from",
+   "text": "- On the 12 coloured parts these are u(2), dimension 4: **one** weak-type su(2) and one phase, and no",
+   "numbers": [
+    "12"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 68,
+   "section": "Where the weak pair's turning can come from",
+   "text": "colour, and all 16 parts sit in pairs under it: three colours and one uncoloured, the pattern of a",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 79,
+   "section": "Where the weak pair's turning can come from",
+   "text": "**Not explained:** why only one hand feels it. The 16 parts hold only paired states; the partners that",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 82,
+   "section": "Where the weak pair's turning can come from",
+   "text": "**A conflict found here.** On the coloured parts the third-turn that is new at 16 **is** a third of a",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 87,
+   "section": "Where the weak pair's turning can come from",
+   "text": "**A lead.** The 16-part algebra's own multiplication by the held unit acts on the coloured parts as the",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 95,
+   "section": "Status",
+   "text": "| known mathematics | the rule; the mirror; 16 + 16; the dimensions; both third-turns |",
+   "numbers": [
+    "16",
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 102,
+   "section": "Next test",
+   "text": "Do the partners that do not feel the weak force appear when the last mirror (16 \u2192 32) is added, with",
+   "numbers": [
+    "16",
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 103,
+   "section": "Next test",
+   "text": "the pair's turning acting on one 16 and leaving the other alone? **It fails** if the turning must act",
+   "numbers": [
+    "16"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -35000,6 +35231,15 @@
  ],
  "scripts": [
   {
+   "file": "./05_exploratory/triad_chain_checks.py",
+   "lines": 165,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 2,
+   "docstring": " triad_chain_checks.py -- checks for TRIAD_CHAIN_NOTE.md. EXPLORATORY: not part of the model.  Doubling rule (Cayley-Dickson): (a + b l)(c + d l) = (ac - d* b) + (da + b c*) l.    1  the size rule |xy"
+  },
+  {
    "file": "./04_scripts/platform/phi_gauge_chiral.py",
    "lines": 207,
    "banner": false,
@@ -36937,7 +37177,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 2895,
-  "scripts": 214
+  "doc_claims": 2917,
+  "scripts": 215
  }
 }
