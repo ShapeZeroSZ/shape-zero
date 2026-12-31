@@ -1,0 +1,12 @@
+parts   = 16s   clean turns built   most possible (theorem)   from the 16s below + new ones   exact
+    1      -             0                   0                   0 + 0                True
+    2      -             1                   1                   0 + 1                True
+    4      -             3                   3                   0 + 3                True
+    8      -             7                   7                   0 + 7                True
+   16      1             8                   8                   8 + 0                True
+   32      2             9                   9                   8 + 1                True
+   64      4            11                  11                   8 + 3                True
+  128      8            15                  15                   8 + 7                True
+  256     16            16                  16                  16 + 0                True
+  512     32            17                  17                  16 + 1                True
+ 1024     64            19                  19                  16 + 3                True

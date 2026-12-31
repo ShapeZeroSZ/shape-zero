@@ -269,3 +269,33 @@ run; two faults were repaired after it (listed in the script).
   and the rules did not enter by folding on.
 - **Limits:** one settling rule, put in by hand; states settle one at a time, not against each other.
 
+## The second ladder: 16 as the new unit (2026-12-31)
+
+The owner: "that 128 is not a dot. 32 is two spheres made up of spheres, right? Then 64 is 4 and 128 is 8, has
+that even made enough to turn sideways and begin the next dimension?" Script:
+`05_exploratory/second_ladder_check.py`, output beside it.
+
+**Correction to "Keep folding".** "Settle back to the first circle" is about where the added settling rule sends
+states. It is not about the shape: 128 parts is a full sphere. That test also carried **one** ladder on past 8,
+where its rule no longer keeps sizes. It did not count in 16s, so it does not test what is described here.
+
+**The count is right, and known** (Radon 1922, Hurwitz 1923, Adams 1962). A *clean turn* keeps every size exactly;
+the table gives how many independent ones fit:
+
+| parts | in 16s | clean turns | carried by the 16s + new |
+|---|---|---|---|
+| 1, 2, 4, 8 | - | 0, 1, 3, 7 | 0 + 0, 1, 3, 7 |
+| **16** | **1** | 8 | **8 + 0** |
+| 32 | 2 | 9 | 8 + 1 |
+| 64 | 4 | 11 | 8 + 3 |
+| 128 | 8 | 15 | 8 + 7 |
+| **256** | **16** | 16 | **16 + 0** |
+
+- **0, 1, 3, 7 comes back.** At 16 the ladder starts again with a whole sphere of spheres in the place of the
+  first dot. The turns were built and checked exactly to 1024 parts; that no more fit is the theorem.
+- **128 is the second ladder filled, as 8 is the first.** The sideways step is the next doubling, 256 = 16 x 16.
+- In mathematics this is the eightfold (Bott) repetition: eight doublings, then the same pattern on a larger unit.
+
+**Not shown:** that nature uses a second ladder, or that matter or the rules appear in it. Also, this repeats a
+*pattern of turns*; it does not make the chain's own multiplication keep sizes past 8.
+
