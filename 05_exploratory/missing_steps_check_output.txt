@@ -1,0 +1,14 @@
+A. independent ways to move
+   round    drawn   + outer turn   + own turns   all there are
+       1        2              2             2               2
+       2        4              6             6               6
+       3        6             10            14              14
+       4        8             14            30              30
+       5       10             18            62              62
+B. overlap of a state with its opposite, 2000 random states (0 = wholly distinct)
+   after round 1: largest 0.000, typical 0.000; opposite of the opposite = -1 x itself
+   after round 2: largest 0.997, typical 0.621; opposite of the opposite = +1 x itself
+   after round 3: largest 0.000, typical 0.000; opposite of the opposite = -1 x itself
+   after round 4: largest 0.794, typical 0.308; opposite of the opposite = +1 x itself
+   after round 5: largest 0.000, typical 0.000; opposite of the opposite = -1 x itself
+   after round 6: largest 0.459, typical 0.142; opposite of the opposite = +1 x itself

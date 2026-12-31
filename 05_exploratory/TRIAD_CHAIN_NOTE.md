@@ -330,3 +330,37 @@ This is the "strands" reading of the chain. It needs no multiplication of states
 **All of this is known mathematics.** What is the owner's is reaching it by drawing. It says what can exist; it is
 not a rule of change, and it does not stop at five by itself.
 
+## Are steps missing from the drawing? (2026-12-31)
+
+The owner: "I might be skipping doubling in favor of getting to my results faster or maybe not doing enough."
+Script: `05_exploratory/missing_steps_check.py`, output beside it.
+
+**The doublings are not the problem; one turn is.** Any number of doublings past the cross fills the same sphere. But
+if the second sphere stays the exact opposite of the first, rounds after the first miss most states:
+
+| round | as drawn | plus: turn the new 0-1 line of spheres | plus instead: let the second sphere turn on its own | all there are |
+|---|---|---|---|---|
+| 1 | 2 | 2 | 2 | 2 |
+| 2 | 4 | **6** | 6 | 6 |
+| 3 | 6 | 10 | **14** | 14 |
+| 4 | 8 | 14 | **30** | 30 |
+| 5 | 10 | 18 | **62** | 62 |
+
+(Independent ways to move.) **The missing step:** after the mirror, the second sphere must be free to turn on its own
+before the round begins again. The formula in "The drawing" already allows this (Ψ′ is not tied to Ψ); the
+picture, which shows an exact opposite, does not.
+
+**The mirror is not the same every round** (known; it is Kramers' rule). Opposite here means every yes/no
+flipped and turns reversed.
+
+| after round | is a state wholly distinct from its opposite? |
+|---|---|
+| 1, 3, 5 | **always** |
+| 2, 4, 6 | not always: some states nearly are their own opposite |
+
+This agrees with the triad log's Q1 (opposites of different kind only for an odd number of copyings).
+
+**A coincidence to be careful with.** Among five rounds, three are of the first kind and two of the second. Nothing
+connects that to the 3 + 2 of colour and the weak pair: the property belongs to the whole state after a round, not
+to the choice added in it. It was noticed after the run. **Not a result.**
+
