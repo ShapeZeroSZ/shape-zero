@@ -1644,6 +1644,143 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 272,
+   "section": "The second ladder: 16 as the new unit (2026-12-31)",
+   "text": "## The second ladder: 16 as the new unit (2026-12-31)",
+   "numbers": [
+    "16",
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 274,
+   "section": "The second ladder: 16 as the new unit (2026-12-31)",
+   "text": "The owner: \"that 128 is not a dot. 32 is two spheres made up of spheres, right? Then 64 is 4 and 128 is 8, has",
+   "numbers": [
+    "128",
+    "32",
+    "64",
+    "128"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 279,
+   "section": "The second ladder: 16 as the new unit (2026-12-31)",
+   "text": "states. It is not about the shape: 128 parts is a full sphere. That test also carried **one** ladder on past 8,",
+   "numbers": [
+    "128"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 282,
+   "section": "The second ladder: 16 as the new unit (2026-12-31)",
+   "text": "**The count is right, and known** (Radon 1922, Hurwitz 1923, Adams 1962). A *clean turn* keeps every size exactly;",
+   "numbers": [
+    "1922",
+    "1923",
+    "1962"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 288,
+   "section": "The second ladder: 16 as the new unit (2026-12-31)",
+   "text": "| **16** | **1** | 8 | **8 + 0** |",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 289,
+   "section": "The second ladder: 16 as the new unit (2026-12-31)",
+   "text": "| 32 | 2 | 9 | 8 + 1 |",
+   "numbers": [
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 290,
+   "section": "The second ladder: 16 as the new unit (2026-12-31)",
+   "text": "| 64 | 4 | 11 | 8 + 3 |",
+   "numbers": [
+    "64",
+    "11"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 291,
+   "section": "The second ladder: 16 as the new unit (2026-12-31)",
+   "text": "| 128 | 8 | 15 | 8 + 7 |",
+   "numbers": [
+    "128",
+    "15"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 292,
+   "section": "The second ladder: 16 as the new unit (2026-12-31)",
+   "text": "| **256** | **16** | 16 | **16 + 0** |",
+   "numbers": [
+    "256",
+    "16",
+    "16",
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 294,
+   "section": "The second ladder: 16 as the new unit (2026-12-31)",
+   "text": "- **0, 1, 3, 7 comes back.** At 16 the ladder starts again with a whole sphere of spheres in the place of the",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 295,
+   "section": "The second ladder: 16 as the new unit (2026-12-31)",
+   "text": "first dot. The turns were built and checked exactly to 1024 parts; that no more fit is the theorem.",
+   "numbers": [
+    "1024"
+   ],
+   "status": [
+    "PROVED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 296,
+   "section": "The second ladder: 16 as the new unit (2026-12-31)",
+   "text": "- **128 is the second ladder filled, as 8 is the first.** The sideways step is the next doubling, 256 = 16 x 16.",
+   "numbers": [
+    "128",
+    "256",
+    "16"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -35766,6 +35903,15 @@
    "docstring": " keep_folding_test.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"keep going, keep folding\". crossover_test.py carried on to 64 and 128 parts, same settling (added by hand), even r"
   },
   {
+   "file": "./05_exploratory/second_ladder_check.py",
+   "lines": 53,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " second_ladder_check.py -- EXPLORATORY, not part of the model. The owner's count (2026-12-31): \"32 is two spheres made up of spheres, then 64 is 4 and 128 is 8 -- has that even made enough to turn sid"
+  },
+  {
    "file": "./05_exploratory/triad_chain_checks.py",
    "lines": 235,
    "banner": false,
@@ -37712,7 +37858,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 2963,
-  "scripts": 217
+  "doc_claims": 2975,
+  "scripts": 218
  }
 }
