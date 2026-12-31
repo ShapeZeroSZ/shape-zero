@@ -3061,6 +3061,18 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 952,
+   "section": "The star on the cross (2026-12-31)",
+   "text": "**Corrected by the owner (2026-12-31): the 0 is the top of the upright.** The sections on the fish, the almond, the standing cross, the spiral and the star put 0 and 1",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -39397,7 +39409,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3090,
+  "doc_claims": 3091,
   "scripts": 242
  }
 }

@@ -949,3 +949,7 @@ halo." And: "Where your golden ratio crosses at the top is where the head would 
 In physics the same star is drawn for the strong force: the three colours are one triangle and the three anticolours the opposite one (known). Here it is the
 charge table once more in another view, so **it is no new evidence**.
 
+**Corrected by the owner (2026-12-31): the 0 is the top of the upright.** The sections on the fish, the almond, the standing cross, the spiral and the star put 0 and 1
+at the ends of the bar. In the owner's drawing the line from 0 to 1 is the *upright*, 0 at the top, and the bar is the second line, whose ends are the 2 ("The
+drawing"). The lengths and positions found stand; the labels on the bar should read 2, not 0 and 1. So the star's inner corners fall on the 2s.
+
