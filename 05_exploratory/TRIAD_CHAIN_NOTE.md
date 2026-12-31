@@ -21,6 +21,22 @@ and were re-checked here. Script: `05_exploratory/triad_chain_checks.py`; output
   families". Inside this construction it is, on the coloured parts, a third of a turn of the weak pair
   (see "A conflict found here"), so it cannot serve for families here.
 
+## Three things called "mirror" — keep them apart (added 2026-12-31)
+
+| name | what it exchanges | in nature |
+|---|---|---|
+| **opposites** | each state with the one of opposite charges (matter and antimatter) | both exist |
+| **mirror 1** | inside one family: the 8 states that feel the weak turning with the 8 that ignore it, and the first weak turning with the second | **not exact**: no second weak force is seen |
+| **mirror 2** | the whole family with a copy of the other hand of space | the copy is not seen |
+
+- "The last mirror, 16 → 32" below is about **mirror 1** only.
+- Mirror 2 is the cancelling partner that appears at six or more choices. The triad log adds that a
+  web always brings it.
+- **Correction to this note.** "32 = 16 + 16" was used for two different splits of the same 32: by
+  opposites (even and odd fillings of five choices), and by mirror 1 (the two 16s of the chain, each
+  holding 8 states and their 8 opposites). The chain's last copying is the second. It was called
+  antimatter in the conversation behind this note; **that was wrong**.
+
 ## The rule
 
     start     Ψ₀ = ±1
@@ -99,7 +115,7 @@ though not on the uncoloured parts.
 |---|---|
 | known mathematics | the rule; the mirror; 16 + 16; the dimensions; both third-turns |
 | put in by hand | 3 + 2; the hand; the held unit; commuting with colour; the phase that sets the charges; stopping |
-| missing | three families; what holds the unit; what tips the last mirror; matter over antimatter; strengths; masses; any rule for change |
+| missing | three families; what holds the unit; what tips mirror 1; why a rule would act on mirror 2 only; matter over antimatter; strengths; masses; any rule for change |
 | failed | left minus right as the source of handedness |
 | retracted | the third-turn at 16 as the source of families, inside this construction |
 
@@ -117,15 +133,31 @@ repository.
 4. **A turning that respects the last copying must act on both 16s.** This holds whether "respects"
    means commuting with x → xℓ or with x → ℓx.
 
-**What 4 does and does not say.** If the weak force acts on one hand only, the last mirror is not exact.
-The triad log called these "the same statement". **Checked: only that one direction holds.** The mirror
-can also be uneven while the weak turning still acts on both 16s, for example through a phase that
-acts on one 16 only. So finding something that tips the mirror would not by itself give a one-handed
-weak force; it has to tip the weak turning.
+**What 4 does and does not say (corrected; accepted in the triad log).** "One hand only" implies "mirror 1
+is not exact". **The reverse does not hold:** a phase that acts on one 16 only makes the mirror uneven
+while the weak turning still acts on both 16s and respects the copying. So finding something that tips
+mirror 1 would not by itself give a one-handed weak force; it has to tip the weak turning.
 
-**Where it stops.** The chain has no rule of change, so nothing in it can tip the last mirror.
+**Where it stops.** The chain has no rule of change, so nothing in it can tip mirror 1.
 
-## Open, being worked on in the triad log
+## Mirror 2: a candidate for removing it (triad log; **not audited**)
 
-Can the lowest state be uneven by itself? By point 4 as corrected, a useful answer has to show the
-unevenness in the weak turning, not only somewhere.
+- **Claim.** The strands of mirror 2 can take on weight with no two of them tied, by a four-strand rule
+  read off the chain's own 8-part multiplication.
+- **On one spot: 8 strands. Checked here with separate code.** The 14 four-strand terms from that
+  multiplication give a single lowest state, a gap, and no two-strand tie. **This holds for one overall
+  sign of the rule only**; with the other sign there are 7 lowest states. So the sign is an input.
+  Known: Fidkowski and Kitaev 2010.
+- **In three directions: 16 of one hand.** From the literature (Wen 2013; You, BenTov, Xu 2014), not
+  checked here. That it works in three directions is argued for in print, not proven.
+- **The chain first has 16 of one hand at five copyings** (with the hand counted in, which is by hand).
+  That is a reason for five that does not use the weak force. It is separate from the bounds at the top.
+- **By hand:** that such a rule acts at all, that it acts on the mirror copy and not on the family, its
+  sign and its strength.
+- It leaves mirror 1 exact, so it does not explain the one-handed weak force.
+
+## Open: mirror 1
+
+**Why is there no second weak force?** Pass mark, agreed on both sides before any run: starting even, and
+with no strength set by hand, the lowest state must be uneven **in the weak turning**, keeping the first
+and losing the second.

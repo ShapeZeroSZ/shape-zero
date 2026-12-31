@@ -11,6 +11,7 @@ Doubling rule (Cayley-Dickson): (a + b l)(c + d l) = (ac - d* b) + (da + b c*) l
   5  dimension of the turns that keep the multiplication at 4, 8, 16, 32 parts (triad log, NEW)
   6  the weak pair: turns of 16 parts = two 8s that commute with colour su(3)
   7  the last mirror, 16 -> 32: the pair's turning on one 16 only (triad log's test, own code)
+  8  eight strands on one spot with a four-strand rule read off the 8-part multiplication
 
 usage: python3 triad_chain_checks.py     (under a minute)
 """
@@ -187,6 +188,28 @@ def main():
     ph = on(J16, O); full = [on(w, w) for w in W]        # weak turning on both 16s, plus a phase on the first only
     print("   converse fails: a phase on one 16 only ignores x -> x l (%s), while the weak turning still acts on both and respects it (%s); they commute (%s)"
           % (not np.allclose(cm(Rl, ph), 0), all(np.allclose(cm(Rl, w), 0) for w in full), all(np.allclose(cm(ph, w), 0) for w in full)))
+
+    print("8. eight strands on one spot (known: Fidkowski and Kitaev 2010)")
+    f = lambda i, j, k: T8[i, j, k]                      # f_ijk, antisymmetric on the seven units
+    s1 = [np.eye(2), np.array([[0, 1], [1, 0]], complex), np.array([[0, -1j], [1j, 0]]), np.diag([1, -1]).astype(complex)]
+    def kron(*m):
+        o = np.eye(1)
+        for x in m: o = np.kron(o, x)
+        return o
+    g = []
+    for i in range(4):
+        for x in (1, 2): g.append(kron(*([s1[3]] * i + [s1[x]] + [s1[0]] * (3 - i))))
+    asc = lambda a, b, c, d: float((T8[T8[a, b].nonzero()[0][0], c] @ np.eye(8)[d]) * T8[a, b][T8[a, b].nonzero()[0][0]]
+                                   - (T8[a, T8[b, c].nonzero()[0][0]] @ np.eye(8)[d]) * T8[b, c][T8[b, c].nonzero()[0][0]]) / 2
+    terms = {(0, i, j, k): f(i, j, k) for i, j, k in itertools.combinations(range(1, 8), 3) if f(i, j, k)}
+    terms.update({q: asc(*q) for q in itertools.combinations(range(1, 8), 4) if abs(asc(*q)) > 1e-9})
+    for sg in (1, -1):
+        H = sum(c * (sg if q[0] else 1) * g[q[0]] @ g[q[1]] @ g[q[2]] @ g[q[3]] for q, c in terms.items())
+        for o in (1, -1):
+            w, V = np.linalg.eigh(o * H); n0 = int((w < w[0] + 1e-9).sum())
+            tie = max(abs(np.vdot(V[:, 0], g[a] @ g[b] @ V[:, 0])) for a, b in itertools.combinations(range(8), 2))
+            print("   relative sign %+d, overall %+d: %d terms, lowest state count %d, gap/lowest %.3f, largest two-strand tie %.0e"
+                  % (sg, o, len(terms), n0, (w[n0] - w[0]) / abs(w[0]) if n0 < 16 else 0, tie))
 
 
 if __name__ == "__main__":

@@ -32,3 +32,8 @@
    respects x -> x l: turning one 16 only [False, False, False]; both together [True, True, True]
    respects x -> l x: turning one 16 only [False, False, False]; both together [True, True, True]
    converse fails: a phase on one 16 only ignores x -> x l (True), while the weak turning still acts on both and respects it (True); they commute (True)
+8. eight strands on one spot (known: Fidkowski and Kitaev 2010)
+   relative sign +1, overall +1: 14 terms, lowest state count 1, gap/lowest 1.000, largest two-strand tie 2e-17
+   relative sign +1, overall -1: 14 terms, lowest state count 7, gap/lowest 1.000, largest two-strand tie 2e-17
+   relative sign -1, overall +1: 14 terms, lowest state count 7, gap/lowest 1.000, largest two-strand tie 1e+00
+   relative sign -1, overall -1: 14 terms, lowest state count 1, gap/lowest 1.000, largest two-strand tie 2e-17
