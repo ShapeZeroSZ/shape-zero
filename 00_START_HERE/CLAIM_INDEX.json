@@ -2490,6 +2490,88 @@
    ]
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 681,
+   "section": "As geometry: \u221a2 and \u221a3 (2026-12-31)",
+   "text": "## As geometry: \u221a2 and \u221a3 (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 700,
+   "section": "As calculus (2026-12-31)",
+   "text": "## As calculus (2026-12-31)",
+   "numbers": [
+    "2026",
+    "12",
+    "31"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 702,
+   "section": "As calculus (2026-12-31)",
+   "text": "The owner: \"Maybe as calculus.\" Script: `05_exploratory/calculus_check.py`. All known (Archimedes; Viete 1593).",
+   "numbers": [
+    "1593"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 710,
+   "section": "As calculus (2026-12-31)",
+   "text": "| 4 (the cross) | 0 | 2 | 2.8284 |",
+   "numbers": [
+    "2.8284"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 711,
+   "section": "As calculus (2026-12-31)",
+   "text": "| 8 | 1.4142 | 0.5858 | 3.0615 |",
+   "numbers": [
+    "1.4142",
+    "0.5858",
+    "3.0615"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 712,
+   "section": "As calculus (2026-12-31)",
+   "text": "| 16 | 1.8478 | 0.1522 | 3.1214 |",
+   "numbers": [
+    "16",
+    "1.8478",
+    "0.1522",
+    "3.1214"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 713,
+   "section": "As calculus (2026-12-31)",
+   "text": "| 256 | 1.9994 | 0.0006 | 3.1415 |",
+   "numbers": [
+    "256",
+    "1.9994",
+    "0.0006",
+    "3.1415"
+   ],
+   "status": []
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -36603,6 +36685,15 @@
    "docstring": " always_missing_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"after having a new whole I'm missing the 2 and have to keep adding it but the act of adding it creates a new 1\""
   },
   {
+   "file": "./05_exploratory/calculus_check.py",
+   "lines": 53,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " calculus_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"Maybe as calculus\". His earlier words, taken literally: the square root of 2 applied over and over; always missing th"
+  },
+  {
    "file": "./05_exploratory/crossover_test.py",
    "lines": 90,
    "banner": false,
@@ -36655,6 +36746,15 @@
    "fixes": [],
    "predictions": 0,
    "docstring": " root_two_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31), asked whether the leftover past 8 parts has a size of its own: \"It's the square root of 2 applied over and over\".  MAR"
+  },
+  {
+   "file": "./05_exploratory/roots_geometry.py",
+   "lines": 67,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " roots_geometry.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"They're 3 things and yet they're 1, so maybe I'm really looking for the square root of 3 but either way I wanted to v"
   },
   {
    "file": "./05_exploratory/scale_check.py",
@@ -38657,7 +38757,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3035,
-  "scripts": 228
+  "doc_claims": 3042,
+  "scripts": 230
  }
 }
