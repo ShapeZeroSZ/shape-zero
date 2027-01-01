@@ -74,6 +74,7 @@ It then is the system of 3 × 3 tables. It gains *three alike* and "through anot
 | A three-step clock in each place keeps the whole machine in time with no common beat; two steps or none fail; the order of workers within one job is still set from outside | the owner's three-step clock; predicted, then checked; known method (Nakamura 1974) | `keep_time_test.py` |
 | With clock and two neighbours' notes, two against one, a knocked clock is put right; with one neighbour it is noticed but not put right | asked by the owner, the notes added on this side; predicted, then checked | `heal_test.py` |
 | Any worker can be carried by a chain of three, and each of those again, with the same work at every size (built in, not arising by itself) | the owner's chains of workers; true by construction, checked to 3,888 | `heal_test.py` |
+| Three workers leaving every filled place, a mark met twice cancelling: the starting figure comes back whole as 3, 9, 27 copies, each point's origin intact; true of any starting figure, not only the twelve | the owner's twelve points and three workers, the directions and combining chosen on this side; predicted, then checked (known) | `twelve_test.py` |
 
 All scripts are in this folder; `construction_picture.py` draws the picture.
 

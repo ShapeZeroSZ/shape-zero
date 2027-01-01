@@ -66,8 +66,8 @@ if __name__ == "__main__":
     G, S = main()
     if len(sys.argv) > 1:
         import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
-        fig, ax = plt.subplots(1, 4, figsize=(15, 4.6)); hue = plt.cm.hsv(np.linspace(0, .93, 12)) * [.85, .85, .85, 1]
+        fig, ax = plt.subplots(1, 4, figsize=(15, 5)); hue = plt.cm.hsv(np.linspace(0, .93, 12)) * [.85, .85, .85, 1]
         for a, t, n in zip(ax, (0, 16, 48, 112), (1, 3, 9, 27)):
             x, y = np.nonzero(G[t]); k = np.log2(G[t][x, y]).round().astype(int); X = x - C + (y - C) / 2; Y = (y - C) * 3 ** .5 / 2
-            a.scatter(X, Y, c=hue[k], s={0: 170, 16: 26, 48: 10, 112: 5}[t], lw=0); a.set_aspect("equal"); a.axis("off"); a.margins(.12); a.set_title("start" if t == 0 else "after %d steps: %d" % (t, n), fontsize=13)
-        fig.suptitle("Twelve points, three workers from each. Colour: the point each one came from.", fontsize=14); fig.tight_layout(); fig.savefig(sys.argv[1], dpi=130)
+            a.scatter(X, Y, c=hue[k], s={0: 170, 16: 26, 48: 10, 112: 5}[t], lw=0); a.set_aspect("equal"); a.axis("off"); a.margins(.06); a.set_title("start" if t == 0 else "after %d steps: %d" % (t, n), fontsize=13)
+        fig.suptitle("Twelve points, three workers from each. Colour: the point each one came from.", fontsize=14); fig.tight_layout(rect=(0, 0, 1, .96)); fig.savefig(sys.argv[1], dpi=130)

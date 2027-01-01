@@ -1,0 +1,8 @@
+OWN: three whole copies and nothing else, steps 8 16 32 64 128: [True, True, True, True, True] ; steps 2 4: [False, True]
+     whole figures at steps 16 48 112: [(3, True), (9, True), (27, True)]
+SIX, step   8: even/odd copied exactly True; arrangement right at 32 of 36 places; other places filled: 34
+SIX, step  16: even/odd copied exactly True; arrangement right at 32 of 36 places; other places filled: 121
+SIX, step  32: even/odd copied exactly True; arrangement right at 32 of 36 places; other places filled: 393
+SIX, step  64: even/odd copied exactly True; arrangement right at 32 of 36 places; other places filled: 1407
+SIX, step 128: even/odd copied exactly True; arrangement right at 32 of 36 places; other places filled: 5690
+CONTROL: random figures of 12 copied exactly: 20 of 20

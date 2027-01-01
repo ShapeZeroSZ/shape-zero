@@ -1389,7 +1389,17 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 83,
+   "line": 77,
+   "section": "What stands",
+   "text": "| Three workers leaving every filled place, a mark met twice cancelling: the starting figure comes back whole as 3, 9, 27 copies, each point's origin intact; true of any starting figure, not only the twelve | the owner's",
+   "numbers": [
+    "27"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 84,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1401,7 +1411,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 88,
+   "line": 89,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1412,7 +1422,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 94,
+   "line": 95,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1425,7 +1435,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 98,
+   "line": 99,
    "section": "What is open",
    "text": "- One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it. A three-step clock run on the whole always holds something still: one key, or one whole three. With one key held, ",
    "numbers": [
@@ -1437,7 +1447,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 101,
+   "line": 102,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1449,7 +1459,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 103,
+   "line": 104,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -5271,6 +5281,93 @@
    "numbers": [
     "16",
     "888"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1539,
+   "section": "Twelve points, three workers from each (2027-01-01)",
+   "text": "## Twelve points, three workers from each (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1541,
+   "section": "Twelve points, three workers from each (2027-01-01)",
+   "text": "The owner: \"I'd say 3 workers, one for each of the 12 points and each carrying the information of their point of origin\". Script, with predictions committed first (33a4af9): `05_exploratory/twelve_test.py`, output beside",
+   "numbers": [
+    "12"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1545,
+   "section": "Twelve points, three workers from each (2027-01-01)",
+   "text": "Start: the 12 points of two interlocked triangles, the middle empty. One rule: from every filled place three workers leave, one in each of three directions, carrying what is there; where they arrive it is combined. Nothi",
+   "numbers": [
+    "12"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1547,
+   "section": "Twelve points, three workers from each (2027-01-01)",
+   "text": "- **OWN mark for each point, a mark met twice cancels: hit.** After 8, 16, 32, 64 and 128 steps there are three whole copies, every mark of origin in its place, and nothing else. After 16, 48 and 112 steps: 3, 9 and 27 w",
+   "numbers": [
+    "16",
+    "32",
+    "64",
+    "128",
+    "16",
+    "48",
+    "112",
+    "27"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1548,
+   "section": "Twelve points, three workers from each (2027-01-01)",
+   "text": "- **SIX arrangements as marks: hit, with a surprise.** Which of the two triangles a place belongs to is copied exactly. The arrangement is not, but it is right at 32 of 36 places at every one of the five sizes, which thi",
+   "numbers": [
+    "32",
+    "36",
+    "34",
+    "690"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1549,
+   "section": "Twelve points, three workers from each (2027-01-01)",
+   "text": "- **CONTROL: hit.** 20 of 20 random figures of 12 points were copied just as well. **The copying belongs to the rule, not to the twelve.**",
+   "numbers": [
+    "20",
+    "20",
+    "12"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1552,
+   "section": "Twelve points, three workers from each (2027-01-01)",
+   "text": "Why it happens is known: when odd and even are counted, 2^k steps of such a rule amount to one big step. So here the same pattern at every size does come about by itself, from the three ways out and the cancelling. Doubl",
+   "numbers": [
+    "16",
+    "32"
    ],
    "status": []
   },
@@ -40014,6 +40111,15 @@
    "docstring": " triad_chain_checks.py -- checks for TRIAD_CHAIN_NOTE.md. EXPLORATORY: not part of the model.  Doubling rule (Cayley-Dickson): (a + b l)(c + d l) = (ac - d* b) + (da + b c*) l.    1  the size rule |xy"
   },
   {
+   "file": "./05_exploratory/twelve_test.py",
+   "lines": 73,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " twelve_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"I'd say 3 workers, one for each of the 12 points and each carrying the information of their point of origin\". Question: "
+  },
+  {
    "file": "./05_exploratory/two_figures_edge_check.py",
    "lines": 29,
    "banner": false,
@@ -42005,7 +42111,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3286,
-  "scripts": 277
+  "doc_claims": 3294,
+  "scripts": 278
  }
 }

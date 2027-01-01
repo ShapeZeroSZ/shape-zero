@@ -1536,3 +1536,18 @@ The owner: "see if the neighbors can notice a knocked clock and fix it, also I t
 - **What it does not show:** that such nesting comes about by itself, or that patterns in nature have this cause. Here it was put in by hand.
 - A worker carried by three uses only other workers of the same six: nothing new is needed to go down a size.
 
+## Twelve points, three workers from each (2027-01-01)
+
+The owner: "I'd say 3 workers, one for each of the 12 points and each carrying the information of their point of origin". Script, with predictions committed first (33a4af9): `05_exploratory/twelve_test.py`, output beside it.
+
+![twelve](twelve.png)
+
+Start: the 12 points of two interlocked triangles, the middle empty. One rule: from every filled place three workers leave, one in each of three directions, carrying what is there; where they arrive it is combined. Nothing in the rule mentions a copy or a size. The directions and the combining are this side's choices.
+
+- **OWN mark for each point, a mark met twice cancels: hit.** After 8, 16, 32, 64 and 128 steps there are three whole copies, every mark of origin in its place, and nothing else. After 16, 48 and 112 steps: 3, 9 and 27 whole figures, set out as threes of threes.
+- **SIX arrangements as marks: hit, with a surprise.** Which of the two triangles a place belongs to is copied exactly. The arrangement is not, but it is right at 32 of 36 places at every one of the five sizes, which this side did not expect and has not explained. The space between fills more and more (34 to 5,690 places).
+- **CONTROL: hit.** 20 of 20 random figures of 12 points were copied just as well. **The copying belongs to the rule, not to the twelve.**
+- Between those steps the figures overlap and are not separate.
+
+Why it happens is known: when odd and even are counted, 2^k steps of such a rule amount to one big step. So here the same pattern at every size does come about by itself, from the three ways out and the cancelling. Doubling sets when it happens (8, 16, 32 ...) and threes set how many. It is not shown that patterns in nature arise like this.
+
