@@ -1512,3 +1512,27 @@ Places wake in random order. Each sees only its two neighbours, and waits if one
 
 **The owner on cause and effect:** "cause only matters when effect is understood beforehand and when cause is before effect then the effect is not predictable". Kept as said. What the machine shows beside it: each place only has to come after its neighbours' last step, and there is no one order for the whole. In it every effect is settled by its causes, so unpredictable here could only mean that there is no general short cut to the answer, which is believed for rule 110 and not shown here. Some effects (eclipses) are predictable from earlier causes.
 
+## Healing a knocked clock, and workers carried by workers (2027-01-01)
+
+The owner: "see if the neighbors can notice a knocked clock and fix it, also I think workers that do something would carry workers that do something in chains in that the central computer would be actively visible in scale just as we see repeating patterns in nature". Script, with predictions committed first (dfb80df): `05_exploratory/heal_test.py`, outputs beside it.
+
+**Healing.** From the three-step clocks alone a knock cannot be noticed: behind, level and ahead are all its readings, and all are proper. Added on this side: each neighbour keeps a note of what a place last showed, so a clock has three witnesses, and two outvote one.
+
+| | result | prediction |
+|---|---|---|
+| one knock, of a clock or a note | right and clear 20 of 20 | hit |
+| a knock every 1,000 wakings | right and clear 20 of 20 | hit (at least 16) |
+| a knock every 10 wakings | 0 of 10 | hit |
+| a clock knocked at an end (one neighbour) | noticed, never put right; all comes to a stand, 5 of 5 | hit |
+
+(The count of knocks in a run, up to 2,105, includes those after the work was done: a run was only closed after a long quiet spell.)
+
+**Chains.** Every worker replaced by three that together do its work, and so on, five times over: 16 workers up to 3,888, all 8 questions right at each size. Prediction hit, but true by the way it is built.
+
+![chains](chains.png)
+
+- **Changed after the first run:** the first chains were mostly of a cheap kind, two workers undoing each other beside the original (`heal_output_first.txt`). The chains now used have no two side by side that undo each other within a three; where one three meets the next it can still happen.
+- **What it shows:** gather any row in threes and the row above comes back, so the same work is visible at every size.
+- **What it does not show:** that such nesting comes about by itself, or that patterns in nature have this cause. Here it was put in by hand.
+- A worker carried by three uses only other workers of the same six: nothing new is needed to go down a size.
+

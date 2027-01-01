@@ -60,22 +60,27 @@ def through_all(q, w):
 
 
 def triples():
-    """For each worker, three workers (none the 0, not all alike) that together do the same to every page."""
-    return {e: next(t for t in itertools.product(range(1, 6), repeat=3) if len(set(t)) > 1 and all(through_all(q, t) == TURN[q][e] for q in range(6))) for e in range(1, 6)}
+    """For each worker, three workers (none the 0) that together do the same to every page. Changed after the first run: no two side by side may undo each other."""
+    idle = lambda a, b: all(through_all(q, (a, b)) == q for q in range(6))
+    return {e: next(t for t in itertools.product(range(1, 6), repeat=3) if not idle(*t[:2]) and not idle(*t[1:]) and all(through_all(q, t) == TURN[q][e] for q in range(6))) for e in range(1, 6)}
 
 
-def main():
+def heal():
     with Pool(4) as p:
         R = p.map(run, [(s, "one", 0) for s in range(20)], chunksize=1); print("ONE: right and clear %d of 20; knocks put right %d" % (sum(x[0] for x in R), sum(x[3] for x in R)), flush=True)
         for rate, c in ((1000, 20), (10, 10)): R = p.map(run, [(s, "steady", rate) for s in range(c)], chunksize=1); print("STEADY, one in %4d: right and clear %d of %d; knocks in a run %d to %d" % (rate, sum(x[0] for x in R), c, min(x[2] for x in R), max(x[2] for x in R)), flush=True)
         R = p.map(run, [(s, "end", 0) for s in range(5)], chunksize=1); print("END: right and clear %d of 5; steps done of 26,400: %s; put right: %d" % (sum(x[0] for x in R), [x[1] for x in R], sum(x[3] for x in R)))
+
+
+def main(only_chains=False):
+    if not only_chains: heal()
     t = triples(); w = list(ROW); ans = [0 if x in ((0, 0, 0), (1, 0, 0), (1, 1, 1)) else 1 for x in IN]; out = []
     for _ in range(6): out.append((len(w), sum(send([YES if v else NO for v in x], NO, w) == (YES if a else NO) for x, a in zip(IN, ans)))); w = [(f, i) for e, i in w for f in t[e]]
     print("CHAINS: (workers, right of 8):", out, " each is carried by:", t)
 
 
 if __name__ == "__main__":
-    main()
+    main('chains' in sys.argv)
     if len(sys.argv) > 1:
         import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
         col = [None, "#2b5c8a", "#c98a1b", "#b5482f", "#1f9e89", "#7a5a9a"]; t = triples(); fig, ax = plt.subplots(figsize=(11, 4.6)); w = [1]
