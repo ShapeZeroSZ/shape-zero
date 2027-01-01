@@ -1413,3 +1413,21 @@ The owner: "our computer was closer because we're back into speculation." Script
 **Limits.** The starting row is laid out by someone: the question is the arrangement of the pieces. An input must be laid down several times, and rows grow quickly as inputs are added. A row answers one question and is done; it has not been shown to run an open-ended program.
 The method is close to known ones (programs over groups, Barrington 1989).
 
+## Feeding each answer back in (2027-01-01)
+
+The owner: "feed each answer back in and see if it keeps going." Script, with predictions committed first (fbe9591): `05_exploratory/feed_back_test.py`, output beside it.
+
+![feed back](feed_back.png)
+
+| | result | prediction |
+|---|---|---|
+| **With a helper:** counter | right for 400 rounds | hit |
+| **With a helper:** field of 120 places, 110 rounds | all 13,200 answers right; no round repeats; neither noise nor stripes (judged by eye) | hit |
+| **No helper:** ring, one-sided rule | back at its start after 1 to 3 times round, 60 of 60 | hit (within 6) |
+| **No helper:** ring, turned in turns | median 3, longest 6, 6 and 39 times round for 8, 12 and 16 places | longer, as expected, but still short |
+
+- **With a helper it keeps going, and can in principle run any program.** The field is the rule called 110, for which that is proved (Cook, 2004), given endless room. Here every step of it is answered by rows of the six.
+- **Without a helper it does not.** It goes round and comes back.
+- **What the helper does:** it *copies* an answer, to the three places that ask about it next. The passing rule never makes a copy: pieces are only kept and turned. So copying is the missing part.
+- Departure: "in turns" switches sides every two steps, not every other step as the heading of the script says.
+
