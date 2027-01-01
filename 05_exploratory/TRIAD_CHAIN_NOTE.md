@@ -1390,3 +1390,12 @@ As numbers √2 is not √3, and 2² is not 3². What does meet is the two *syst
 
 It is a fact about these numbers and not evidence about the world.
 
+**How the equation would change (added; the owner asked).** Script: `05_exploratory/changed_equation_check.py`, output beside it. Building is unchanged. Combining goes from x·y to x ⋆ y = τ(x̄)·τ²(ȳ): invert both, clock one step on the first and two on the second, three in all.
+
+| | sizes multiply | a plain 1 that changes nothing | (x y) x = y, for x of size 1 | the three alike |
+|---|---|---|---|---|
+| x·y | yes | yes | no | no |
+| x ⋆ y | yes | **no** | **yes** | **yes** |
+
+The last two columns already come from the two inversions alone; the clock is what makes it the 3 × 3 system. Known algebra. The cost is the plain 1: no element leaves the others as they are.
+

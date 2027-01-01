@@ -41,6 +41,12 @@ Read with the owner's "ghost": the first term is the old self, left where it was
 
 The old self stays at full strength, 1, and the whole grows by √2 in size, twice in amount, at each doubling. Dividing by √2 each time, as written further up, keeps only the shares; it is the same state seen as parts of 1.
 
+**A variant (2027-01-01), proposed on this side when the owner asked how the equation would have to change for the √2 and √3 systems to be equal.** Building stays as it is. Combining two things becomes, at 8 parts,
+
+    x ⋆ y = τ(x̄) · τ²(ȳ)          both inverted; τ is the three-step clock: one step on the first, two on the second
+
+It then is the system of 3 × 3 tables. It gains *three alike* and "through another and back" exactly, and loses the plain 1. Not adopted: whether the construction should combine this way is the owner's to say. `changed_equation_check.py`
+
 ## What stands
 
 | | status | script |
