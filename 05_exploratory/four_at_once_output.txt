@@ -1,0 +1,14 @@
+machines: 128 runs finished with every working page blank: 128; same pages in all four machines: True
+ONE         25.83 to 25.83
+APART       vote: 36.77 to 36.77
+SHARED OUT  the one that has it: 78.12 to 78.13; one drawer named: 19.53 to 19.53
+TOGETHER    best reading 57.76, no reading above 57.76; pages alike 0.5862
+ORDINARY    one look each 15.62, two looks each 28.12
+ANY, 4 AT ONCE, 32 drawers: pages alike 17/31, best 61.40, no reading above 61.40; the 1240 sets adding up to nothing: 61.40 to 61.40
+SURE        largest number of drawers, one try each: 1: 4, 2: 6, 3: 9, 4: 11, 5: 13, 6: 16, 7: 18, 8: 20, 9: 22, 10: 25, 11: 27, 12: 29, 13: 31, 14: 33; four on 11: pages alike 0 exactly; four on 12: 99.78
+SIDE BY SIDE, 32 drawers: 1: 25.83, 2: 39.84, 3: 51.47, 4: 61.40, 5: 69.94, 6: 77.23, 7: 83.40, 8: 88.51, 9: 92.62, 10: 95.79, 11: 98.05, 12: 99.44, 13: 99.99, 14: 100.00; 14 at once pages alike 0 exactly
+CHECKS      rule on 1,000 small machines, largest difference 3e-13; 200 random four-at-once machines: best found 61.33, highest bound 61.33
+
+real	0m12.319s
+user	0m41.030s
+sys	0m0.415s

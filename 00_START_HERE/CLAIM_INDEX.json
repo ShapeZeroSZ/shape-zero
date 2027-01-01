@@ -1542,7 +1542,26 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 96,
+   "line": 90,
+   "section": "What stands",
+   "text": "| Four double wheels side by side, one try each, on 32 drawers: no machines trying at once can pass 61 in a hundred (the four read together: 58; apart: 37); four at once are sure only up to 11 drawers, and 32 need 14 sid",
+   "numbers": [
+    "32",
+    "61",
+    "58",
+    "37",
+    "11",
+    "32",
+    "14",
+    "2008"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 97,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1554,7 +1573,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 101,
+   "line": 102,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1565,7 +1584,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 107,
+   "line": 108,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1578,7 +1597,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 111,
+   "line": 112,
    "section": "What is open",
    "text": "- One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it. A three-step clock run on the whole always holds something still: one key, or one whole three. With one key held, ",
    "numbers": [
@@ -1593,7 +1612,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 114,
+   "line": 115,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1605,7 +1624,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 116,
+   "line": 117,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -6755,6 +6774,131 @@
    "numbers": [
     "16",
     "10"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1819,
+   "section": "Four double wheels side by side (2027-01-01)",
+   "text": "## Four double wheels side by side (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1829,
+   "section": "Four double wheels side by side (2027-01-01)",
+   "text": "| the 32 drawers, one try each, all at the same moment | found, in a hundred |",
+   "numbers": [
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1839,
+   "section": "Four double wheels side by side (2027-01-01)",
+   "text": "- **Sure in one try each:** four side by side only up to 11 drawers. 32 drawers need 14 side by side; 13 reach 99.99.",
+   "numbers": [
+    "11",
+    "32",
+    "14",
+    "13"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1840,
+   "section": "Four double wheels side by side (2027-01-01)",
+   "text": "- **Why.** After one try each, the pages for two hiding places x and y differ only through what asked about exactly one of them an odd number of times. How alike they are is 1 - 2 c, c being the chance of that. To be sur",
+   "numbers": [
+    "1/2"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1841,
+   "section": "Four double wheels side by side (2027-01-01)",
+   "text": "- **Known as a bound:** Wu and Duan (https://arxiv.org/abs/0709.3627) proved it, with this argument, and left open whether it can be reached. **Reached here:** let the tries ask about a random set of p drawers, mixed as ",
+   "numbers": [
+    "0709.3627"
+   ],
+   "status": [
+    "OPEN",
+    "PROVED",
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1842,
+   "section": "Four double wheels side by side (2027-01-01)",
+   "text": "- **The best four:** four drawers whose pages add up to nothing, each the difference of the other three, chosen at random among all 1,240 such sets, reach the limit 61.40.",
+   "numbers": [
+    "240"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1843,
+   "section": "Four double wheels side by side (2027-01-01)",
+   "text": "- **Checks:** the rule above on 1,000 random small machines, largest difference 3e-13; 200 random four-at-once machines, the best found 61.33 and no reading above 61.33.",
+   "numbers": [
+    "000",
+    "13",
+    "200",
+    "61.33"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1844,
+   "section": "Four double wheels side by side (2027-01-01)",
+   "text": "- **In a row instead:** four tries, 99.92 (measured before). With an adjusted turn, four tries can be made sure (Long 2001, Phys. Rev. A 64, 022307; H\u00f8yer 2000, Phys. Rev. A 62, 052304). Not built here. The adjusted turn",
+   "numbers": [
+    "99.92",
+    "2001",
+    "64",
+    "022307",
+    "2000",
+    "62",
+    "052304"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1845,
+   "section": "Four double wheels side by side (2027-01-01)",
+   "text": "- **The saving comes from order.** In a row, each try turns the whole a little further, so the turns add up and the chance grows with the square of the number of tries. Side by side, each try turns only its own machine, ",
+   "numbers": [
+    "9711070"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1847,
+   "section": "Four double wheels side by side (2027-01-01)",
+   "text": "- **The text.** The four wheels move when the creatures move and stop when they stop (Ezekiel 1:19-21), so side by side is a fair reading. A likeness, not evidence.",
+   "numbers": [
+    "19",
+    "21"
    ],
    "status": []
   },
@@ -41183,6 +41327,24 @@
    "docstring": " focus_check.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"Every one can change to an inversion too by focusing on what something isn't 0 rather than what it is 1, or focusing on "
   },
   {
+   "file": "./05_exploratory/four_at_once_picture.py",
+   "lines": 45,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": "four_at_once_picture.py -- EXPLORATORY. Draws four_at_once.png from the machines of four_at_once_test.py. usage: python3 four_at_once_picture.py [picture.png]"
+  },
+  {
+   "file": "./05_exploratory/four_at_once_test.py",
+   "lines": 105,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " four_at_once_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"I won't argue with your results but I meant 4 of the double wheels like in Ezekiel\"; \"They run in parallel\"; \"And "
+  },
+  {
    "file": "./05_exploratory/four_spirals_check.py",
    "lines": 34,
    "banner": false,
@@ -43624,7 +43786,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3412,
-  "scripts": 292
+  "doc_claims": 3423,
+  "scripts": 294
  }
 }

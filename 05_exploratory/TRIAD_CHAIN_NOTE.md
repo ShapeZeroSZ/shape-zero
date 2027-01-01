@@ -1815,3 +1815,33 @@ Script: `05_exploratory/four_wheels_test.py`. The open point was that a parted p
 - **Known.** Six keys with the seventh held are the group of two pages, Spin(6) = SU(4) (e.g. https://arxiv.org/abs/2209.05088). Two joined pages as points of a 7-sphere: Mosseri and Dandoloff (https://arxiv.org/abs/quant-ph/0108137). A preprint by Szangolies (https://arxiv.org/abs/2512.17328, December 2025) goes further on a related road: three joined pages with one direction held give the symmetry of the Standard Model, and it speculates that four give a whole family of particles. Not checked here.
 - **The text.** In Ezekiel the four wheels look alike (1:16); it is the four faces that differ (1:10). Here too the wheels are alike, differ only in the yes and no they belong to, and one shared turn moves them all. A likeness, not evidence.
 - **For the model.** Open thread B-4 lists the Born rule and entanglement as not derived. The model's eight-part stage uses the same left multiplication by keys (`03_current/LADDER_TWO.md`), so this may bear on it. Not checked; B-4 is not closed; no model document was changed.
+
+## Four double wheels side by side (2027-01-01)
+
+The owner: "I won't argue with your results but I meant 4 of the double wheels like in Ezekiel"; "They run in parallel"; "And I meant it on your original problem, finding the hidden item in 1 try or whatever that problem was to test quantum ability."
+
+**Misreading.** The section before read "four of those" as four single wheels. The owner meant four whole machines, each a wheel in the middle of a wheel, running side by side. That section's results stand; its reading was this side's.
+
+Predictions were committed before any run (dc40e9e) and all came out. They were worked out on paper, so the hits check the sums and the build. Script: `05_exploratory/four_at_once_test.py`; picture: `four_at_once_picture.py`.
+
+![four at once](four_at_once.png)
+
+| the 32 drawers, one try each, all at the same moment | found, in a hundred |
+|---|---|
+| four ordinary machines, one look each | 15.6 (two looks each: 28.1) |
+| four machines, the drawers shared out, one drawer named | 19.5; the one that has it is right 78.1, but nothing shows which |
+| one machine alone | 25.8 |
+| four machines apart, the answer most of them give | 36.8 |
+| four machines read together in the best way | 57.8 |
+| **any machines making four tries at once** | **at most 61.4** |
+| *one machine, four tries one after another* | *99.9* |
+
+- **Sure in one try each:** four side by side only up to 11 drawers. 32 drawers need 14 side by side; 13 reach 99.99.
+- **Why.** After one try each, the pages for two hiding places x and y differ only through what asked about exactly one of them an odd number of times. How alike they are is 1 - 2 c, c being the chance of that. To be sure, every two must be wholly unlike: c = 1/2 for every pair. Relabelling the drawers at random changes nothing in how well a machine does; then, with k drawers asked an odd number of times, c = 2k(N - k)/(N(N - 1)), at most 2p(N - p)/(N(N - 1)) for p machines. So to be sure, 4p(N - p) >= N(N - 1), that is p >= (N - sqrt N)/2.
+- **Known as a bound:** Wu and Duan (https://arxiv.org/abs/0709.3627) proved it, with this argument, and left open whether it can be reached. **Reached here:** let the tries ask about a random set of p drawers, mixed as needed with asking nothing useful. Short of sure, the best chance follows from how alike the pages are (the square-root reading, optimal for pages all equally alike; checked by a bound from above).
+- **The best four:** four drawers whose pages add up to nothing, each the difference of the other three, chosen at random among all 1,240 such sets, reach the limit 61.40.
+- **Checks:** the rule above on 1,000 random small machines, largest difference 3e-13; 200 random four-at-once machines, the best found 61.33 and no reading above 61.33.
+- **In a row instead:** four tries, 99.92 (measured before). With an adjusted turn, four tries can be made sure (Long 2001, Phys. Rev. A 64, 022307; Høyer 2000, Phys. Rev. A 62, 052304). Not built here. The adjusted turn is not a quarter or eighth click.
+- **The saving comes from order.** In a row, each try turns the whole a little further, so the turns add up and the chance grows with the square of the number of tries. Side by side, each try turns only its own machine, and the chance grows only in step with the number of machines. Zalka showed that as the drawers grow, several machines at once do no better than sharing the drawers out (https://arxiv.org/abs/quant-ph/9711070).
+- **Not built:** reading the four together is computed as the best possible reading, not made from workers; the best start (61.4) was not built either.
+- **The text.** The four wheels move when the creatures move and stop when they stop (Ezekiel 1:19-21), so side by side is a fair reading. A likeness, not evidence.
