@@ -4497,6 +4497,42 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/ZERO_ALONE_PREDICTIONS.md",
+   "line": 5,
+   "section": "Is the 0 enough? Predictions, committed before any run",
+   "text": "**The owner (2027-01-01):** \"I think the 0 is enough. It causes both the order and the noise and it should compute them both.\"",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/ZERO_ALONE_PREDICTIONS.md",
+   "line": 12,
+   "section": "Is the 0 enough? Predictions, committed before any run",
+   "text": "| **Noise** | read at the square places, it does not squeeze (over 99%), all 256 patterns of eight occur, and rarest/commonest is above 0.8 |",
+   "numbers": [
+    "99",
+    "256"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/ZERO_ALONE_PREDICTIONS.md",
+   "line": 13,
+   "section": "Is the 0 enough? Predictions, committed before any run",
+   "text": "| **Computes both** | fed by that noise in place of random numbers, the structure of `emerge_test.py` grows in at least 12 of 16 runs, with a median wait within a factor 2 of ordinary random numbers |",
+   "numbers": [
+    "12",
+    "16"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
    "file": "./04_scripts/c1s/README.md",
    "line": 18,
    "section": "Shape Zero \u2014 C1 Supplemental (C1S)",
@@ -39069,6 +39105,15 @@
    "docstring": " von_neumann_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"it's like von Neumann in a way numbers and sets are building, it's repeating a 0,1,2 but the construction is also "
   },
   {
+   "file": "./05_exploratory/zero_alone_test.py",
+   "lines": 44,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " zero_alone_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"I think the 0 is enough. It causes both the order and the noise and it should compute them both.\" Marks: ZERO_ALONE_"
+  },
+  {
    "file": "./04_scripts/platform/phi_gauge_chiral.py",
    "lines": 207,
    "banner": false,
@@ -41006,7 +41051,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3210,
-  "scripts": 266
+  "doc_claims": 3213,
+  "scripts": 267
  }
 }

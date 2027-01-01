@@ -46,7 +46,7 @@ def emerge(a):
             c = clusters(s)
             if first is None and c[0] >= BIG: first = t; many = int((c >= BIG).sum())
             if first and c[:20].sum() > .5 * n * n: return first, t, int((c >= BIG).sum())
-    return first or limit, limit if first is None else -1, 0
+    return first or limit, -1, 0                          # never took over (corrected after the first run: was reported as emerged)
 
 
 def planted(a):
