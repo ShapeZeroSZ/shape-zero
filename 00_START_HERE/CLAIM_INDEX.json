@@ -1561,7 +1561,23 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 97,
+   "line": 91,
+   "section": "What stands",
+   "text": "| With the inner wheel turned smoothly, 158.41 degrees instead of whole clicks, four tries one after another find the thing hidden in 32 drawers always: 100 in a hundred, every drawer. Whole quarter or eighth clicks neve",
+   "numbers": [
+    "158.41",
+    "32",
+    "100",
+    "99.92",
+    "99.95",
+    "2001",
+    "2013"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 98,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1573,7 +1589,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 102,
+   "line": 103,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1584,7 +1600,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 108,
+   "line": 109,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1597,7 +1613,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 112,
+   "line": 113,
    "section": "What is open",
    "text": "- One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it. A three-step clock run on the whole always holds something still: one key, or one whole three. With one key held, ",
    "numbers": [
@@ -1612,7 +1628,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 115,
+   "line": 116,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1624,7 +1640,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 117,
+   "line": 118,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -6899,6 +6915,250 @@
    "numbers": [
     "19",
     "21"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1849,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "## The smooth wheel, four tries in a row (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1854,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "- 32 drawers and four rounds",
+   "numbers": [
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1856,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "- in the plain search both turns are half a turn: 180 degrees, two quarter clicks",
+   "numbers": [
+    "180"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1858,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "Long (2001, https://arxiv.org/abs/quant-ph/0106071) showed that if all the turns are the same smooth turn, the right one makes the search sure. For 32 drawers and four rounds it is 2 asin(sqrt 32 sin 10 degrees) = 158.41",
+   "numbers": [
+    "2001",
+    "0106071",
+    "32",
+    "32",
+    "10",
+    "158.41",
+    "1.76"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1862,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "| SMOOTH: all eight turns 158.41 degrees, in the machine | 100.00 for all 32 drawers, short of sure by less than 1e-12, working pages blank | 100.000000 for all 32; short by 1.1e-15 at most (rounding); blank 32 of 32. **",
+   "numbers": [
+    "158.41",
+    "100.00",
+    "32",
+    "12",
+    "100.000000",
+    "32",
+    "1.1e-15",
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1863,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "| plain search, for comparison | 99.92 | 99.918232. **Hit** |",
+   "numbers": [
+    "99.92"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1864,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "| THREE rounds, best over any turns | 89.69, never sure | 89.6937, both from all click combinations and from smooth turns (300 starts). **Hit** |",
+   "numbers": [
+    "89.69",
+    "89.6937",
+    "300"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1865,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "| CLICKS, quarter, four rounds, all 65,536 combinations | guess: nothing beats 99.92 | 99.918, the plain search itself. **Hit** |",
+   "numbers": [
+    "65",
+    "536",
+    "99.92",
+    "99.918"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1866,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "| CLICKS, eighth, four rounds, all 16,777,216 combinations | never sure, every one short by more than 1e-12; guess: best within 1 in 10,000 of sure | best 99.9489, short by 5.1e-4: never sure, a hit. **The guess missed**",
+   "numbers": [
+    "16",
+    "777",
+    "216",
+    "12",
+    "10",
+    "000",
+    "99.9489",
+    "5.1e-4",
+    "10",
+    "000"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1867,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "| that best eighth combination, in the machine | the same number | 99.94889249 for all 32. **Hit** |",
+   "numbers": [
+    "99.94889249"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1868,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "| EXACT | eighth clicks can never make the turn exactly | cos(turn) = 32 cos 20 - 31 to 2e-15; 8x^3 - 6x - 1 has no rational root. **Hit** (the proof is below; it is not a run) |",
+   "numbers": [
+    "32",
+    "20",
+    "31",
+    "15"
+   ],
+   "status": [
+    "PROVED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1870,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "- **Along the way** (drawer 20, rounds 1 to 4): plain 25.83, 60.24, 89.69, 99.92; smooth 25.08, 58.73, 88.32, 100. The smooth wheel is a little behind after each early round and lands exactly on the last.",
+   "numbers": [
+    "20",
+    "25.83",
+    "60.24",
+    "89.69",
+    "99.92",
+    "25.08",
+    "58.73",
+    "88.32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1871,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "- **The best eighth-click search** turns 180/180, 180/135, 135/180, 180/180 (try / all no, round by round).",
+   "numbers": [
+    "180/180",
+    "180/135",
+    "135/180",
+    "180/180"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1873,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "- Everything built exactly from eighth clicks, with any number of extra pages, has entries written with whole numbers, 1/sqrt 2 and i (Giles and Selinger 2013, https://arxiv.org/abs/1212.0506).",
+   "numbers": [
+    "2013",
+    "1212.0506"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1875,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "- cos(turn) = 1 - 64 sin^2 10 degrees = 32 cos 20 degrees - 31, so cos 20 degrees would be written that way too.",
+   "numbers": [
+    "64",
+    "10",
+    "32",
+    "20",
+    "31",
+    "20"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1876,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "- But cos 20 degrees is a root of 8x^3 - 6x - 1 (from cos 60 = 4 cos^3 20 - 3 cos 20). That cubic has no rational root, so it cannot be factored over fractions.",
+   "numbers": [
+    "20",
+    "60",
+    "20",
+    "20"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1877,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "- A number written with fractions and sqrt 2 solves an equation of degree 1 or 2 over fractions; cos 20 degrees needs degree 3, and 3 does not go into 2.",
+   "numbers": [
+    "20"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1879,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "- **Three tries can never be sure**, by any method: Zalka (https://arxiv.org/abs/quant-ph/9711070) showed the plain search is the best possible for each number of tries. So four tries in a row is the fewest that can be s",
+   "numbers": [
+    "9711070",
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1881,
+   "section": "The smooth wheel, four tries in a row (2027-01-01)",
+   "text": "- Long's turn is known (2001); what is shown here is only that the owner's machine carries it.",
+   "numbers": [
+    "2001"
    ],
    "status": []
   },
@@ -41229,7 +41489,7 @@
   },
   {
    "file": "./05_exploratory/crossed_machine_test.py",
-   "lines": 146,
+   "lines": 147,
    "banner": false,
    "blocked": false,
    "fixes": [],
@@ -41631,6 +41891,24 @@
    "fixes": [],
    "predictions": 0,
    "docstring": " smooth_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"the two workers at the sides of the 3, are they degrees of mixing so that the wheel is smooth?\" and \"if each of the 12 i"
+  },
+  {
+   "file": "./05_exploratory/smooth_turn_picture.py",
+   "lines": 33,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": "smooth_turn_picture.py -- EXPLORATORY. Draws smooth_turn.png: where the turn that makes four tries sure lies among the clicks. Numbers from smooth_turn_test.py. usage: python3 smooth_turn_picture.py ["
+  },
+  {
+   "file": "./05_exploratory/smooth_turn_test.py",
+   "lines": 92,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " smooth_turn_test.py -- EXPLORATORY, not part of the model. Asked \"Want me to test whether your smooth wheel makes four tries in a row certain?\", the owner (2027-01-01): \"Yes\".  THE SEARCH of crossed_"
   },
   {
    "file": "./05_exploratory/solid_cube_check.py",
@@ -43786,7 +44064,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3423,
-  "scripts": 294
+  "doc_claims": 3443,
+  "scripts": 296
  }
 }

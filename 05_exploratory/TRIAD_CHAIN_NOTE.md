@@ -1841,7 +1841,43 @@ Predictions were committed before any run (dc40e9e) and all came out. They were 
 - **Known as a bound:** Wu and Duan (https://arxiv.org/abs/0709.3627) proved it, with this argument, and left open whether it can be reached. **Reached here:** let the tries ask about a random set of p drawers, mixed as needed with asking nothing useful. Short of sure, the best chance follows from how alike the pages are (the square-root reading, optimal for pages all equally alike; checked by a bound from above).
 - **The best four:** four drawers whose pages add up to nothing, each the difference of the other three, chosen at random among all 1,240 such sets, reach the limit 61.40.
 - **Checks:** the rule above on 1,000 random small machines, largest difference 3e-13; 200 random four-at-once machines, the best found 61.33 and no reading above 61.33.
-- **In a row instead:** four tries, 99.92 (measured before). With an adjusted turn, four tries can be made sure (Long 2001, Phys. Rev. A 64, 022307; Høyer 2000, Phys. Rev. A 62, 052304). Not built here. The adjusted turn is not a quarter or eighth click.
+- **In a row instead:** four tries, 99.92 (measured before). With an adjusted turn, four tries can be made sure (Long 2001, Phys. Rev. A 64, 022307; Høyer 2000, Phys. Rev. A 62, 052304). Not built here. The adjusted turn is not a quarter or eighth click. (Built afterwards, in the machine: see "The smooth wheel, four tries in a row" below.)
 - **The saving comes from order.** In a row, each try turns the whole a little further, so the turns add up and the chance grows with the square of the number of tries. Side by side, each try turns only its own machine, and the chance grows only in step with the number of machines. Zalka showed that as the drawers grow, several machines at once do no better than sharing the drawers out (https://arxiv.org/abs/quant-ph/9711070).
 - **Not built:** reading the four together is computed as the best possible reading, not made from workers; the best start (61.4) was not built either.
 - **The text.** The four wheels move when the creatures move and stop when they stop (Ezekiel 1:19-21), so side by side is a fair reading. A likeness, not evidence.
+
+## The smooth wheel, four tries in a row (2027-01-01)
+
+Asked "Want me to test whether your smooth wheel makes four tries in a row certain?", the owner said: "Yes". Predictions were committed before any run (841fa21). Script `smooth_turn_test.py`, output `smooth_turn_output.txt`, picture `smooth_turn.png` (`smooth_turn_picture.py`).
+
+**The search** is the one from the crossed-wheel section:
+- 32 drawers and four rounds
+- each round is a try (look out, turn the page that says yes, look back), then the same for "all no"
+- in the plain search both turns are half a turn: 180 degrees, two quarter clicks
+
+Long (2001, https://arxiv.org/abs/quant-ph/0106071) showed that if all the turns are the same smooth turn, the right one makes the search sure. For 32 drawers and four rounds it is 2 asin(sqrt 32 sin 10 degrees) = 158.41 degrees. The size comes from his formula; neither the owner nor the machine found it. In the machine it is the inner wheel's turn, set to 1.76 quarter clicks. Nothing else changed: the three earlier tests give the same output line for line.
+
+| | predicted | found |
+|---|---|---|
+| SMOOTH: all eight turns 158.41 degrees, in the machine | 100.00 for all 32 drawers, short of sure by less than 1e-12, working pages blank | 100.000000 for all 32; short by 1.1e-15 at most (rounding); blank 32 of 32. **Hit** |
+| plain search, for comparison | 99.92 | 99.918232. **Hit** |
+| THREE rounds, best over any turns | 89.69, never sure | 89.6937, both from all click combinations and from smooth turns (300 starts). **Hit** |
+| CLICKS, quarter, four rounds, all 65,536 combinations | guess: nothing beats 99.92 | 99.918, the plain search itself. **Hit** |
+| CLICKS, eighth, four rounds, all 16,777,216 combinations | never sure, every one short by more than 1e-12; guess: best within 1 in 10,000 of sure | best 99.9489, short by 5.1e-4: never sure, a hit. **The guess missed**: short by 5 in 10,000, not 1 |
+| that best eighth combination, in the machine | the same number | 99.94889249 for all 32. **Hit** |
+| EXACT | eighth clicks can never make the turn exactly | cos(turn) = 32 cos 20 - 31 to 2e-15; 8x^3 - 6x - 1 has no rational root. **Hit** (the proof is below; it is not a run) |
+
+- **Along the way** (drawer 20, rounds 1 to 4): plain 25.83, 60.24, 89.69, 99.92; smooth 25.08, 58.73, 88.32, 100. The smooth wheel is a little behind after each early round and lands exactly on the last.
+- **The best eighth-click search** turns 180/180, 180/135, 135/180, 180/180 (try / all no, round by round).
+- **Why eighth clicks can never make the turn.**
+  - Everything built exactly from eighth clicks, with any number of extra pages, has entries written with whole numbers, 1/sqrt 2 and i (Giles and Selinger 2013, https://arxiv.org/abs/1212.0506).
+  - So if the turn could be built, even up to a common factor, cos(turn) would be written with fractions and sqrt 2.
+  - cos(turn) = 1 - 64 sin^2 10 degrees = 32 cos 20 degrees - 31, so cos 20 degrees would be written that way too.
+  - But cos 20 degrees is a root of 8x^3 - 6x - 1 (from cos 60 = 4 cos^3 20 - 3 cos 20). That cubic has no rational root, so it cannot be factored over fractions.
+  - A number written with fractions and sqrt 2 solves an equation of degree 1 or 2 over fractions; cos 20 degrees needs degree 3, and 3 does not go into 2.
+  - More clicks can come as close as wanted (Solovay-Kitaev), never exactly.
+- **Three tries can never be sure**, by any method: Zalka (https://arxiv.org/abs/quant-ph/9711070) showed the plain search is the best possible for each number of tries. So four tries in a row is the fewest that can be sure for 32 drawers, and the smooth wheel reaches it.
+- **Limits.**
+  - Long's turn is known (2001); what is shown here is only that the owner's machine carries it.
+  - The turn comes from the formula.
+  - "Never sure with eighth clicks" was checked only for this way of searching, with each of the eight turns a whole number of clicks. Whether some other arrangement of eighth clicks and extra pages could be sure in four tries was not tested.
