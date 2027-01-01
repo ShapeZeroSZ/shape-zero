@@ -1,0 +1,8 @@
+given nothing more:               bare points:  2 different of 12;  with the three directions there:  3 of 12, and  7 of 36 workers
+given the middle marked:          bare points:  2 different of 12;  with the three directions there:  3 of 12, and  7 of 36 workers
+given a way round:                bare points:  2 different of 12;  with the three directions there:  4 of 12, and 12 of 36 workers
+given one tip first:              bare points:  7 different of 12;  with the three directions there: 12 of 12, and 36 of 36 workers
+given one crossing first:         bare points:  7 different of 12;  with the three directions there:  7 of 12, and 19 of 36 workers
+given one first, and a way round: bare points: 12 different of 12;  with the three directions there: 12 of 12, and 36 of 36 workers
+B: characters 12, workers 36, all different meetings: True
+   each character's three workers lead to the three corners of one triangle: True; each of the six is reached by [6] workers

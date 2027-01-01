@@ -1551,3 +1551,26 @@ Start: the 12 points of two interlocked triangles, the middle empty. One rule: f
 
 Why it happens is known: when odd and even are counted, 2^k steps of such a rule amount to one big step. So here the same pattern at every size does come about by itself, from the three ways out and the cancelling. Doubling sets when it happens (8, 16, 32 ...) and threes set how many. It is not shown that patterns in nature arise like this.
 
+## Twelve characters, three workers each (2027-01-01)
+
+**Correction by the owner** to the section above: "I didn't mean the whole of where they came from, I meant the relative information of their position so that they're 12 unique characters with each of them having 3 subordinates unique to their origin". The section above answers a different question and stays as it is.
+
+Script: `05_exploratory/twelve_characters_check.py`, output beside it. Plain geometry and counting; no predictions were written.
+
+Two points count as the same character if some turn or flip of the figure, keeping what is given, carries one onto the other.
+
+| given | bare points, of 12 | with three workers in three directions, of 12 | workers, of 36 |
+|---|---|---|---|
+| nothing more | 2 (tip, crossing) | 3 | 7 |
+| the middle marked | 2 | 3 | 7 |
+| a way round | 2 | 4 | 12 |
+| one crossing first | 7 | 7 | 19 |
+| **one tip first** | 7 | **12** | **36** |
+| one first, and a way round | 12 | 12 | 36 |
+
+- **Relative position alone does not make twelve characters.** It takes one tip that is first. With the three workers' directions there, that is enough, for all 12 and all 36. Without the workers a way round is needed as well.
+- **Marking the middle adds nothing:** it stands in the same relation to all six tips, and to all six crossings.
+- If the tips are the six arrangements, one of them is already unlike the rest: 0,1,2, straight through. That it should be the first is this side's suggestion.
+- **A possible job for them (this side's):** a character is an arrangement together with one of the two triangles, 6 x 2 = 12; its three workers are that triangle's three arrangements. The 36 workers are then exactly the 36 ways two of the six can meet, each once. Each character's three lead to the three corners of one triangle, and each of the six is reached by 6 workers. This numbering is not tied to tips and crossings.
+- **First version corrected before recording:** it counted the workers' directions wrongly.
+
