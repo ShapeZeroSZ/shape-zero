@@ -1424,7 +1424,21 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 86,
+   "line": 80,
+   "section": "What stands",
+   "text": "| On the wheel of 36, if every character faces its negative straight across, a single turn does all 256 rules, for every one of the 46,080 such wheels; next to each other, only 60% of wheels manage it | the owner's \"oppo",
+   "numbers": [
+    "36",
+    "256",
+    "46",
+    "080",
+    "60"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 87,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1436,7 +1450,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 91,
+   "line": 92,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1447,7 +1461,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 97,
+   "line": 98,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1460,7 +1474,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 101,
+   "line": 102,
    "section": "What is open",
    "text": "- One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it. A three-step clock run on the whole always holds something still: one key, or one whole three. With one key held, ",
    "numbers": [
@@ -1472,7 +1486,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 104,
+   "line": 105,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1484,7 +1498,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 106,
+   "line": 107,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -5612,6 +5626,117 @@
    "text": "- 6 of the 36 (those of 0,1,2) never have an effect.",
    "numbers": [
     "36"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1599,
+   "section": "Opposite is the negative (2027-01-01)",
+   "text": "## Opposite is the negative (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1603,
+   "section": "Opposite is the negative (2027-01-01)",
+   "text": "On the wheel of the last section a character's negative is the same arrangement sent by the other answer. How often does one turn do all 256 rules?",
+   "numbers": [
+    "256"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1605,
+   "section": "Opposite is the negative (2027-01-01)",
+   "text": "| the negative stands | all 256 in one turn | lowest count | |",
+   "numbers": [
+    "256"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1607,
+   "section": "Opposite is the negative (2027-01-01)",
+   "text": "| **straight across** | **46,080 of 46,080** (every such wheel) | 256 | predicted better than beside: hit |",
+   "numbers": [
+    "46",
+    "080",
+    "46",
+    "080",
+    "256"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1608,
+   "section": "Opposite is the negative (2027-01-01)",
+   "text": "| next to it | 27,648 of 46,080 (every such wheel) | 80 | |",
+   "numbers": [
+    "27",
+    "648",
+    "46",
+    "080",
+    "80"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1609,
+   "section": "Opposite is the negative (2027-01-01)",
+   "text": "| in the other half, never straight across | 39,756 of 40,000 sampled | 239 | added last, no prediction |",
+   "numbers": [
+    "39",
+    "756",
+    "40",
+    "000",
+    "239"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1610,
+   "section": "Opposite is the negative (2027-01-01)",
+   "text": "| anywhere | 974 of 1,000 sampled | 180 | |",
+   "numbers": [
+    "974",
+    "000",
+    "180"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1613,
+   "section": "Opposite is the negative (2027-01-01)",
+   "text": "- **Half-turn: hit, 200 of 200,** true by how it is built: move every mark to the place across, begin there, and the same job is done for pages with yes and no changed over.",
+   "numbers": [
+    "200",
+    "200"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1615,
+   "section": "Opposite is the negative (2027-01-01)",
+   "text": "- This is for the 12 and 3 as read on this side, with each character's three workers kept together.",
+   "numbers": [
+    "12"
    ],
    "status": []
   },
@@ -40103,6 +40228,15 @@
    "docstring": " noise_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"And it is ruling over disorder\" / \"Maybe feed it noise?\" Marks: NOISE_PREDICTIONS.md, committed before any run. No rule s"
   },
   {
+   "file": "./05_exploratory/opposite_test.py",
+   "lines": 69,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " opposite_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"what's opposite of each point says what it's negative is\". The wheel of wheel_test.py: 12 characters, each an arrangem"
+  },
+  {
    "file": "./05_exploratory/overlap_check.py",
    "lines": 46,
    "banner": false,
@@ -42373,7 +42507,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3315,
-  "scripts": 280
+  "doc_claims": 3325,
+  "scripts": 281
  }
 }

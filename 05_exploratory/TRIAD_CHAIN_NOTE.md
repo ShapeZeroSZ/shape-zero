@@ -1596,3 +1596,23 @@ The owner, on the old 12 signs with 3 decans each: "If astronomy does it and eve
 - 6 of the 36 (those of 0,1,2) never have an effect.
 - **Not yet done:** the wheel has not been put into the whole machine. The old schemes are likenesses that suggested a test, not evidence for the result.
 
+## Opposite is the negative (2027-01-01)
+
+The owner: "what's opposite of each point says what it's negative is I heard it in astronomy that the sign opposite of the age has something to do with it, like leo is opposite of aquarius so that it's water first but with fire in it". Script, with predictions committed first (9b2613f): `05_exploratory/opposite_test.py`, output beside it.
+
+On the wheel of the last section a character's negative is the same arrangement sent by the other answer. How often does one turn do all 256 rules?
+
+| the negative stands | all 256 in one turn | lowest count | |
+|---|---|---|---|
+| **straight across** | **46,080 of 46,080** (every such wheel) | 256 | predicted better than beside: hit |
+| next to it | 27,648 of 46,080 (every such wheel) | 80 | |
+| in the other half, never straight across | 39,756 of 40,000 sampled | 239 | added last, no prediction |
+| anywhere | 974 of 1,000 sampled | 180 | |
+
+- **Straight across never fails.** Most of the gain comes from the negative being in the other half of the wheel; straight across removes the last exceptions. Shown by trying every case; no reason found yet.
+- **Half-turn: hit, 200 of 200,** true by how it is built: move every mark to the place across, begin there, and the same job is done for pages with yes and no changed over.
+- The checks of every wheel, and the other-half control, were added after the first run.
+- This is for the 12 and 3 as read on this side, with each character's three workers kept together.
+
+**On the signs.** Leo is opposite Aquarius, and it bears on the age: when the sun at the March equinox is in Aquarius, at the September equinox it is in Leo (https://en.wikipedia.org/wiki/Astrological_age). In the usual scheme Aquarius, the water bearer, is an air sign and Leo a fire sign. Kept as the source of the idea, not as evidence.
+

@@ -41,5 +41,29 @@ def main():
     print("HALF-TURN: the same job with yes and no changed over: %d of 200" % ok)
 
 
+def every():
+    """Added after the first run, no prediction written: all 6! x 2^6 = 46,080 wheels of each kind."""
+    import itertools
+    for kind in ("OPPOSITE", "BESIDE"):
+        full = low = 0; low = 256
+        for es in itertools.permutations(range(6)):
+            for f in itertools.product((0, 1), repeat=6):
+                c = list(zip(es, f)) + [(e, 1 - v) for e, v in zip(es, f)] if kind == "OPPOSITE" else [c for e, v in zip(es, f) for c in ((e, v), (e, 1 - v))]
+                n = turns(wheel(c), 1)[0]; full += n == 256; low = min(low, n)
+        print("EVERY %-9s wheel (46,080): all 256 in one turn in %d; lowest %d" % (kind, full, low), flush=True)
+
+
+def halves(count=40000):
+    """Added last, no prediction written: each half holds every arrangement once, its negative in the other half, but not necessarily straight across."""
+    r = np.random.default_rng(1); n = []; far = []
+    while len(n) < count:
+        a, b = r.permutation(6), r.permutation(6); f = dict(zip(range(6), (int(v) for v in r.integers(0, 2, 6))))
+        if (a == b).any(): continue
+        n.append(turns(wheel([(int(e), f[int(e)]) for e in a] + [(int(e), 1 - f[int(e)]) for e in b]), 1)[0])
+    print("OTHER HALF, never straight across (%d sampled): all 256 in one turn in %d; lowest %d" % (count, sum(v == 256 for v in n), min(n)))
+
+
 if __name__ == "__main__":
     main()
+    every()
+    halves()
