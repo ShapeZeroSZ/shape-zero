@@ -1,0 +1,10 @@
+x y  difference  order matters
+0 0       0            0
+0 1       1            0
+1 0       1            0
+1 1       0            1
+2 parts: rules of three questions that can be built: 16 of 256
+4 parts: rules of three questions that can be built: 256 of 256
+8 parts: rules of three questions that can be built: 256 of 256
+adding, every pair from 0 to 31: True
+multiplying, 62 pairs up to 31 x 31: True ; 6 x 7 = 42

@@ -57,6 +57,7 @@ The old self stays at full strength, 1, and the whole grows by √2 in size, twi
 | Label each direction by is / isn't, one question for each doubling: two directions multiplied give the one where they differ, up to a sign | known, checked to 32 parts | `difference_check.py` |
 | At 8 parts, *is / isn't / difference*, played either way, with the clock kept in every combination, leaves **one** set of numbers: all settings that work differ only by reversed keys | the owner's three requirements; known, counted | `both_ways_check.py` |
 | Only at 8 parts do the threes overlap in every direction (each two share exactly one key) and behave as ones themselves: 7 keys, 7 threes | the owner's words; known, counted | `overlap_check.py` |
+| From 4 parts on, *difference* and *does the order matter* are together enough to compute anything a computer can; at 2 parts they are not | the owner's proposal; known logic, checked | `compute_check.py` |
 
 All scripts are in this folder; `construction_picture.py` draws the picture.
 

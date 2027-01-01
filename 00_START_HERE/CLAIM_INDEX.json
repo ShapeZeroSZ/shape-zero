@@ -1005,7 +1005,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 66,
+   "line": 67,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1017,7 +1017,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 71,
+   "line": 72,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1028,7 +1028,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 77,
+   "line": 78,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1041,7 +1041,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 84,
+   "line": 85,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1053,7 +1053,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 86,
+   "line": 87,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -3957,6 +3957,40 @@
     "2027",
     "01",
     "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1275,
+   "section": "It computes (2027-01-01)",
+   "text": "## It computes (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1285,
+   "section": "It computes (2027-01-01)",
+   "text": "- **Yes, from 4 parts on.** The two moves and a plain \"is\" build all 256 yes/no rules of three questions; they are the two halves of ordinary binary arithmetic (exclusive-or and and). Every sum from 0 to 31 and 62 produc",
+   "numbers": [
+    "256",
+    "31",
+    "62"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1286,
+   "section": "It computes (2027-01-01)",
+   "text": "- **Not at 2 parts:** 16 of 256. There the order never matters, and difference alone is not enough. So computing begins at the second doubling.",
+   "numbers": [
+    "16"
    ],
    "status": []
   },
@@ -38171,6 +38205,15 @@
    "docstring": " clock_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"all we need is something like the DNA of the world that keeps a three step clock in every combination. And maybe it's li"
   },
   {
+   "file": "./05_exploratory/compute_check.py",
+   "lines": 52,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " compute_check.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"this should also work as a computational system with the arrangements now understood\". A bit is a key struck (1, is) o"
+  },
+  {
    "file": "./05_exploratory/construction_picture.py",
    "lines": 51,
    "banner": false,
@@ -40450,7 +40493,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3168,
-  "scripts": 259
+  "doc_claims": 3171,
+  "scripts": 260
  }
 }

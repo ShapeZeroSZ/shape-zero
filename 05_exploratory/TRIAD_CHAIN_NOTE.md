@@ -1272,3 +1272,21 @@ taken as plain numbers this is not so. By the pattern of the others the answer t
 **Settled by the owner (2027-01-01)** for the one that did not fit: "how 2 is 1 and the answer is that 2 is 0. So if 2 is 0 there is no separation so that's likeness." (Typed as 0,1,2; taken here as 2,0,1, the order that asks it.) The pattern
 now holds for the four orders given. It agrees with the arithmetic of difference, where 0 is "no difference". The owner likens it to Zen and to a marriage; that is meaning, not evidence.
 
+## It computes (2027-01-01)
+
+The owner: "this should also work as a computational system with the arrangements now understood." Script: `05_exploratory/compute_check.py`, output beside it. Known logic and algebra, checked. A bit is a key struck (is) or not (isn't).
+
+| x, y | difference | does the order matter |
+|---|---|---|
+| isn't, isn't | 0 | 0 |
+| one is | 1 | 0 |
+| both are | 0 | 1 |
+
+- **Yes, from 4 parts on.** The two moves and a plain "is" build all 256 yes/no rules of three questions; they are the two halves of ordinary binary arithmetic (exclusive-or and and). Every sum from 0 to 31 and 62 products came out right.
+- **Not at 2 parts:** 16 of 256. There the order never matters, and difference alone is not enough. So computing begins at the second doubling.
+- **One and one:** the difference is 0 and the order gives 1, carried to the next place: a new 1, one level up. Compare the owner's "the act of adding it creates a new 1".
+- **The same table gives the two ways of being the same:** neither and both have the same difference (0), and the order tells them apart.
+
+**Limits.** The wiring, the memory, and reading a result and striking the next key by it are supplied from outside; nothing here runs by itself. Very many systems can compute everything, so this does not single this one out, and it
+is no faster than an ordinary computer. The 0, 1, 2 arrangements enter only through difference and direction; a machine whose basic digit is the 2 itself has not been tried.
+
