@@ -1516,7 +1516,33 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 94,
+   "line": 88,
+   "section": "What stands",
+   "text": "| Something hidden in one of four places is found in one try, always; with 8, 16 and 32 places one try gives 78, 47 and 26 in a hundred. Four is the only case where it is certain | the owner's \"it should only take 1 try\"",
+   "numbers": [
+    "16",
+    "32",
+    "78",
+    "47",
+    "26",
+    "1996",
+    "2010"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 89,
+   "section": "What stands",
+   "text": "| A number of 8 parts with its newest key held is two partners held as one thing: four wheels, one partner turned by the keys of the whole, the other by those of its inversion. The plain number 1 is a perfectly joined pa",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 96,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1528,7 +1554,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 99,
+   "line": 101,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1539,7 +1565,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 105,
+   "line": 107,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1552,11 +1578,14 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 109,
+   "line": 111,
    "section": "What is open",
    "text": "- One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it. A three-step clock run on the whole always holds something still: one key, or one whole three. With one key held, ",
    "numbers": [
-    "14"
+    "14",
+    "2027",
+    "01",
+    "01"
    ],
    "status": [
     "OPEN"
@@ -1564,7 +1593,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 112,
+   "line": 114,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1576,7 +1605,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 114,
+   "line": 116,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -6530,6 +6559,202 @@
    "numbers": [
     "0205115",
     "0301040"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1765,
+   "section": "Four wheels, one try (2027-01-01)",
+   "text": "## Four wheels, one try (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1779,
+   "section": "One try",
+   "text": "| **4 places** | **100.00**, in a single pass | 50 |",
+   "numbers": [
+    "100.00",
+    "50"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1780,
+   "section": "One try",
+   "text": "| 8 places | 78.13 | 37.5 |",
+   "numbers": [
+    "78.13"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1781,
+   "section": "One try",
+   "text": "| 16 places | 47.27 | 18.8 |",
+   "numbers": [
+    "16",
+    "47.27"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1782,
+   "section": "One try",
+   "text": "| 32 places | 25.83 | 9.4 |",
+   "numbers": [
+    "32",
+    "25.83"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1785,
+   "section": "One try",
+   "text": "- **Four is the only case.** The plain method is exact for one in four and for nothing else, however many tries are allowed (proved: Diao, https://arxiv.org/abs/1010.3652). With one question to the box, nothing can beat ",
+   "numbers": [
+    "1010.3652",
+    "9711070"
+   ],
+   "status": [
+    "PROVED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1786,
+   "section": "One try",
+   "text": "- **The 32 drawers, one try each:** four machines with 8 drawers 78.13; eight machines with 4 drawers 100. One more look each then shows which machine has it. Sharing out is the best that several machines can do (Zalka).",
+   "numbers": [
+    "32",
+    "78.13"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1787,
+   "section": "One try",
+   "text": "- **Another kind of box,** which only says odd or even, gives up all 32 secrets in one pass, 100.00; an ordinary machine has 1 chance in 16 (known: Bernstein and Vazirani 1993). How many tries are needed depends on what ",
+   "numbers": [
+    "32",
+    "100.00",
+    "16",
+    "1993"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1788,
+   "section": "One try",
+   "text": "- **Settling too early:** 100 found in 400, a bare guess.",
+   "numbers": [
+    "100",
+    "400"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1802,
+   "section": "Four wheels are one pair",
+   "text": "- **The plain number 1 is a perfectly joined pair:** half on no-yes and half on yes-no, two opposite wheels. Each partner alone is even. Asked the same question they always answer the opposite, in 1,000 of 1,000 directio",
+   "numbers": [
+    "000",
+    "000"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1803,
+   "section": "Four wheels are one pair",
+   "text": "- **All 70 ways** to hold one key and share the other six between two partners: the 1 is perfectly joined in 28 and fully parted in 42. Joined exactly when one partner has a closed three and the other its inversion, the ",
+   "numbers": [
+    "70",
+    "28"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1805,
+   "section": "Four wheels are one pair",
+   "text": "- **The page nobody can read,** from the section before, is \u2113, the held key: 1,000 of 1,000.",
+   "numbers": [
+    "000"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1806,
+   "section": "Four wheels are one pair",
+   "text": "- **The one try** runs inside a single number of 8 parts, 100.00 for all four directions. The partners are parted before the look, joined after it, and parted again at the end, when the answer is there.",
+   "numbers": [
+    "100.00"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1813,
+   "section": "What this does and does not give",
+   "text": "- **Pairs only.** At 8 parts all 21 pairs of keys turn against each other, at 16 only 63 of 105. Moves on pairs are known to be enough to build any larger machine (DiVincenzo 1995), but holding a larger machine as one th",
+   "numbers": [
+    "21",
+    "16",
+    "63",
+    "1995"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1814,
+   "section": "What this does and does not give",
+   "text": "- **Four machines** held as one would have 16 wheels. Four wheels are two machines.",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1815,
+   "section": "What this does and does not give",
+   "text": "- **Known.** Six keys with the seventh held are the group of two pages, Spin(6) = SU(4) (e.g. https://arxiv.org/abs/2209.05088). Two joined pages as points of a 7-sphere: Mosseri and Dandoloff (https://arxiv.org/abs/quan",
+   "numbers": [
+    "2209.05088",
+    "0108137",
+    "2512.17328",
+    "2025"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1816,
+   "section": "What this does and does not give",
+   "text": "- **The text.** In Ezekiel the four wheels look alike (1:16); it is the four faces that differ (1:10). Here too the wheels are alike, differ only in the yes and no they belong to, and one shared turn moves them all. A li",
+   "numbers": [
+    "16",
+    "10"
    ],
    "status": []
   },
@@ -40860,7 +41085,7 @@
   },
   {
    "file": "./05_exploratory/crossed_machine_test.py",
-   "lines": 145,
+   "lines": 146,
    "banner": false,
    "blocked": false,
    "fixes": [],
@@ -40967,6 +41192,24 @@
    "docstring": " four_spirals_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"sounds like we would need two more spirals to get 1/4. I guess if it were 3 dimensional maybe the other side has "
   },
   {
+   "file": "./05_exploratory/four_wheels_picture.py",
+   "lines": 40,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": "four_wheels_picture.py -- EXPLORATORY. Draws four_wheels.png from four_wheels_test.py (hands) and one_try_test.py (bars). usage: python3 four_wheels_picture.py [picture.png]"
+  },
+  {
+   "file": "./05_exploratory/four_wheels_test.py",
+   "lines": 101,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " four_wheels_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"Hm, the Ezekiel symbol has four of those. And they all have opposite qualities making me wonder if they're wheels a"
+  },
+  {
    "file": "./05_exploratory/full_ghost_check.py",
    "lines": 20,
    "banner": false,
@@ -41046,6 +41289,15 @@
    "fixes": [],
    "predictions": 0,
    "docstring": " noise_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"And it is ruling over disorder\" / \"Maybe feed it noise?\" Marks: NOISE_PREDICTIONS.md, committed before any run. No rule s"
+  },
+  {
+   "file": "./05_exploratory/one_try_test.py",
+   "lines": 61,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " one_try_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01), on Ezekiel's four wheels: \"... or just what four of these machines working together would look like automatically. I fee"
   },
   {
    "file": "./05_exploratory/opposite_test.py",
@@ -43372,7 +43624,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3393,
-  "scripts": 289
+  "doc_claims": 3412,
+  "scripts": 292
  }
 }

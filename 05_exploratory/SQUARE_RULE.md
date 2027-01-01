@@ -24,3 +24,4 @@
 - **It does not give** why there is chance at all, why one answer comes and the others do not, or assumption 1, which carries much of the weight.
 - **It does not touch** the other thing put in by hand: that a parted pair is one thing.
 - **For the model:** a candidate for part of open thread B-4, not a closing of it. No model document was changed.
+- **Added later the same day:** a single page splits only in two, so by itself it does not meet assumption 4. Two pages held as one thing have four wheels and can be split with any amounts (`four_wheels_test.py`), so they do. Assumption 1 is unchanged. The same script also reads the pair being one thing off the 8-part numbers, so it need not be put in by hand there.

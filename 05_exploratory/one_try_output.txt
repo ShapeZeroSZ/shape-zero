@@ -1,0 +1,11 @@
+FOUR places, one pass:             100.00 to 100.00 in a hundred; finished with every working page blank 80 of 80; amounts add to 1 within 4e-16
+ 4 places, one round, out and back: 100.00 to 100.00 in a hundred; finished with every working page blank 20 of 20; amounts add to 1 within 2e-16
+ 8 places, one round, out and back:  78.12 to  78.13 in a hundred; finished with every working page blank 40 of 40; amounts add to 1 within 6e-16
+16 places, one round, out and back:  47.27 to  47.27 in a hundred; finished with every working page blank 80 of 80; amounts add to 1 within 7e-16
+32 places, one round, out and back:  25.83 to  25.83 in a hundred; finished with every working page blank 160 of 160; amounts add to 1 within 6e-16
+TOO EARLY: found 100 of 400
+ODD EVEN, 32 secrets, one pass:    100.00 to 100.00 in a hundred; finished with every working page blank 160 of 160; amounts add to 1 within 4e-16
+
+real	0m1.557s
+user	0m5.029s
+sys	0m0.091s

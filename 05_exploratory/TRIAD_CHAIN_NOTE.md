@@ -1761,3 +1761,57 @@ Script: `05_exploratory/two_wheels_score.py`. The game is that of Renou and othe
 - *"The second wheel is the part we didn't have."* Not for computing. One wheel with selecting was already enough for everything a quantum computer can do (Shi, quant-ph/0205115; Aharonov, quant-ph/0301040), and the table above shows the second wheel changing nothing. What it adds is every direction, and truly separate pairs in the game.
 - *"If your wheel does it, the machine is truly quantum and not just a good imitation."* The rules are quantum. The program is still an imitation.
 - *"It has to settle often"* was right for the smooth wheel only. Here settling on the way ruins it.
+
+## Four wheels, one try (2027-01-01)
+
+The owner: "Hm, the Ezekiel symbol has four of those. And they all have opposite qualities making me wonder if they're wheels attached to the four directions or just what four of these machines working together would look like automatically. I feel like it should only take 1 try to answer your problem."
+
+Predictions were committed before any run (cab5009) and all came out. They had been worked out on paper, so the hits check the sums and the machine, not nature.
+
+![four wheels](four_wheels.png)
+
+### One try
+
+Script: `05_exploratory/one_try_test.py`, in the machine of the section before.
+
+| hidden in one of | found in one try, in a hundred | ordinary machine, as many looks |
+|---|---|---|
+| **4 places** | **100.00**, in a single pass | 50 |
+| 8 places | 78.13 | 37.5 |
+| 16 places | 47.27 | 18.8 |
+| 32 places | 25.83 | 9.4 |
+
+- **The look for four places** is three quarter clicks, each forward or back: one by what is asked of the first page, one by what is asked of the second, one by whether those two differ.
+- **Four is the only case.** The plain method is exact for one in four and for nothing else, however many tries are allowed (proved: Diao, https://arxiv.org/abs/1010.3652). With one question to the box, nothing can beat the numbers above (proved: Zalka, https://arxiv.org/abs/quant-ph/9711070).
+- **The 32 drawers, one try each:** four machines with 8 drawers 78.13; eight machines with 4 drawers 100. One more look each then shows which machine has it. Sharing out is the best that several machines can do (Zalka).
+- **Another kind of box,** which only says odd or even, gives up all 32 secrets in one pass, 100.00; an ordinary machine has 1 chance in 16 (known: Bernstein and Vazirani 1993). How many tries are needed depends on what the box is able to answer.
+- **Settling too early:** 100 found in 400, a bare guess.
+
+### Four wheels are one pair
+
+Script: `05_exploratory/four_wheels_test.py`. The open point was that a parted pair being one thing was put in by hand. Two pages, each yes or no, have four directions, opposite ones differing in both. Each direction has a size and a turn, a wheel: 8 plain numbers in all. The owner's third doubling has 8 parts. Hold its newest key ℓ, and turn the number only by the owner's multiplication, two keys at a time:
+
+| keys used | what they do |
+|---|---|
+| two of the whole (i, j, k) | turn partner one |
+| two of its inversion (iℓ, jℓ, kℓ) | turn partner two |
+| one of each | turn both together |
+| ℓ alone | turns all four wheels at once; no answer changes |
+
+- There are exactly four wheels, and these are all the moves that two pages held as one thing can make.
+- **The plain number 1 is a perfectly joined pair:** half on no-yes and half on yes-no, two opposite wheels. Each partner alone is even. Asked the same question they always answer the opposite, in 1,000 of 1,000 directions. Score 2.8284. Nothing was prepared first.
+- **All 70 ways** to hold one key and share the other six between two partners: the 1 is perfectly joined in 28 and fully parted in 42. Joined exactly when one partner has a closed three and the other its inversion, the owner's "splits into itself and its inversion".
+- **How joined** a + bℓ is: | |a|² - |b|² + 2i <a, mirror of b> |. If the inversion is the mirror of the whole, the two stay joined. If it is at right angles to that, they part as |cos(2 angle)|, completely at the equal split, the √2 step.
+- **The page nobody can read,** from the section before, is ℓ, the held key: 1,000 of 1,000.
+- **The one try** runs inside a single number of 8 parts, 100.00 for all four directions. The partners are parted before the look, joined after it, and parted again at the end, when the answer is there.
+
+### What this does and does not give
+
+- **The pair being one thing is no longer added by hand.** It is what a number of 8 parts already is, once one key is held and the others are shared out as whole and inversion.
+- **Still put in:** that a key is held, and which one (all seven work alike); that chance goes only by amount; and that the two partners can be carried far apart. The construction has no distance in it.
+- **The square rule** needs a whole that splits in three (`SQUARE_RULE.md`). One page splits only in two. Four wheels are enough.
+- **Pairs only.** At 8 parts all 21 pairs of keys turn against each other, at 16 only 63 of 105. Moves on pairs are known to be enough to build any larger machine (DiVincenzo 1995), but holding a larger machine as one thing would again be added by hand.
+- **Four machines** held as one would have 16 wheels. Four wheels are two machines.
+- **Known.** Six keys with the seventh held are the group of two pages, Spin(6) = SU(4) (e.g. https://arxiv.org/abs/2209.05088). Two joined pages as points of a 7-sphere: Mosseri and Dandoloff (https://arxiv.org/abs/quant-ph/0108137). A preprint by Szangolies (https://arxiv.org/abs/2512.17328, December 2025) goes further on a related road: three joined pages with one direction held give the symmetry of the Standard Model, and it speculates that four give a whole family of particles. Not checked here.
+- **The text.** In Ezekiel the four wheels look alike (1:16); it is the four faces that differ (1:10). Here too the wheels are alike, differ only in the yes and no they belong to, and one shared turn moves them all. A likeness, not evidence.
+- **For the model.** Open thread B-4 lists the Born rule and entanglement as not derived. The model's eight-part stage uses the same left multiplication by keys (`03_current/LADDER_TWO.md`), so this may bear on it. Not checked; B-4 is not closed; no model document was changed.

@@ -1,0 +1,19 @@
+WHEELS: parts in each: [2, 2, 2, 2]; l keeps each to itself: True
+MOVES: pairs of keys 15, all keeping l: True; with l itself 16 independent; turnings that keep l 16; the partners' own turns never disturb each other: True
+ONE: the number 1 on no-no, no-yes, yes-no, yes-yes: [0.0, 0.5, 0.5, 0.0]; each partner alone, farthest from even: 0e+00; same question, opposite answers: 1000 of 1,000
+     score 2.8284
+SPLITS: 70; the 1 joined 28, parted 42; joined exactly when one three is closed: True
+PARTING: the rule for any number 1000 of 1,000; mirror as inversion stays joined 1000; at right angles |cos(2 angle)| 1000
+SHARED: two pages with one wheel and the unreadable page = one number of 8 parts, eight random steps each: 1000 of 1,000
+no-no is the number +0.7071 i +0.7071 jl
+ONE TRY, hidden in no -no : found 100.00 in a hundred; joined before, after the look, at the end: 0.0000 1.0000 0.0000; settled right after the look: 25.00
+ONE TRY, hidden in no -yes: found 100.00 in a hundred; joined before, after the look, at the end: 0.0000 1.0000 0.0000; settled right after the look: 25.00
+ONE TRY, hidden in yes-no : found 100.00 in a hundred; joined before, after the look, at the end: 0.0000 1.0000 0.0000; settled right after the look: 25.00
+ONE TRY, hidden in yes-yes: found 100.00 in a hundred; joined before, after the look, at the end: 0.0000 1.0000 0.0000; settled right after the look: 25.00
+STOPS: at  4 parts, pairs of keys that turn against each other everywhere: 3 of 3
+STOPS: at  8 parts, pairs of keys that turn against each other everywhere: 21 of 21
+STOPS: at 16 parts, pairs of keys that turn against each other everywhere: 63 of 105
+
+real	0m4.727s
+user	0m4.600s
+sys	0m0.058s
