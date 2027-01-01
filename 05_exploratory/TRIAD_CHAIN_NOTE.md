@@ -1897,3 +1897,58 @@ Write-up: `CHECK_IN.md`. Tools: `rerun_all.py` and `record_check.py`, with their
   - one key held is the model's J at D8;
   - the three-step clock is proposed as a test of whether J-compatibility can be derived. Not run.
 
+## The first test of the model: the D8 rung's second generator (2027-01-01)
+
+The owner: "Let's turn it towards the repo for testing. Finding hidden things quickly isn't my goal." The choice of test is this side's.
+- **Record.** Predictions were committed before any run (878b9f8). Script `second_generator_test.py`, output `second_generator_output.txt`, picture `second_generator.png`.
+- **The picture** is drawn by the same script when given a file name. Its layout was tidied after the first run; the printout stayed identical, line for line.
+- **The model.** Nothing in it was changed. The octonions, u(4) and g₂ are its own (`04_scripts/session/d8_passivity_targets.py`), and so is the lattice (`04_scripts/session/model.py`).
+
+**The model's item.** The model records as a failure that its lattice cannot carry the D8 rung's own flow, ψ̇ = ψa + bψ, with generator M = R_a + L_b: "exact J-compatibility forbids the second generator, [R_a, L_b] = 0 only for b ∥ a" (`00_START_HERE/README.md` §9, `03_current/BUILD_CHECKLIST.md` 2.1, `00_START_HERE/MODEL_SPEC.md` §9). It leaves open: "Can J-compatibility be derived, or weakened to admit a second generator?" The argument takes J to be one held key, L_x or R_x.
+
+**The construction's reading.** Split the 8 parts into the whole H (spanned by 1, a, b and ab) and its inversion V.
+- **On the whole** the two generators commute: one wheel.
+- **On the inversion** both act from the same side: two crossed wheels, at the angle θ between a and b. The machine's crossed wheel is θ = 90°.
+- **So a J can be made that holds no single key:** L_b on the whole, and a turn from the other side on the inversion. It commutes with both generators. Call it J′.
+
+| | predicted | found |
+|---|---|---|
+| A1: matrices commuting with both generators | 8 at every angle; 20 when b ∥ a | 8 at 30, 60, 90, 120 and 150°; 20 at 0° and 180°. **Hit** |
+| A2: complex structures among them | four 2-spheres: ±L_b or ±R_a on the whole, any unit from the other side on the inversion | antisymmetric part 5 = 2 + 3; at each angle 200 random starts of Newton's iteration all end in the four families, all four reached. **Hit** |
+| A3: none is a held key | distance from all L_x 0.866, from all R_x 1.000, from both together 0.816 (L and R swapped for the R_a families); a held key works only when b ∥ a | exactly these; the best a held key can do misses by 2.83 (30°), 10.14 (60°), 16 (90°), and by 0 at 0° and 180°. **Hit** |
+| A4: both generators admitted | the links −J′R_a and −J′L_b symmetric and commuting with J′ | to 1e-14. **Hit** |
+| A5: the price | u(4) ∩ g₂ = u(2), dimension 4 (the model's record: 8 for J = L_e1 and R_e1, 3 for its lattice J) | 4, centre 1, derived part 3, for every J′ at every angle; the record reproduced, 8, 8, 3. **Hit** |
+| A6: the trade | the complex structures that keep all of su(3) are ±L_e1 and ±R_e1, held keys | commutant 6, antisymmetric part 2, exactly those four. **Hit** |
+| A7: orientation | Pfaffian +1 for the L_b families, the class of the model's lattice J; −1 for the R_a families | as predicted (the record reproduced: +1 for the lattice J, −1 for L_e, +1 for R_e); a relabelling of the node components with determinant +1 built; the rung flow, so written, commutes with the model's own J to 2e-15. **Hit** |
+| A8: what J lets through of the rung | with J′: 0, 2 and 2 sin(θ/2), the whole rung law; with a held key: 0, 2 and 1 − cos θ | at every angle; at 90°, √2 against 1. **Hit** |
+| B0: the lattice, calibrated | without the rung term, the model's branch frequency plus the node well's shift, to 1e-6 | off by 1.5e-8. **Hit** |
+| B1: the lattice carries the rung | each of four waves shifted by λ = 0, −2, +2 sin(θ/2), −2 sin(θ/2) with J′; by 0, −2 and −(1 − cos θ) twice with a held key; to 1e-6 | all 16 waves off by 1.5e-8 to 1.6e-8. **Hit** |
+| B2: with J′ a wave keeps its handedness | leak below 1e-6 | 8e-16 (90°), 7e-16 (60°). **Hit** |
+| B3: held key, whole rung flow | leak at least 1e-3 | 1.1e-2 (90°), 1.3e-2 (60°). **Hit** |
+| B4: energy | drift below 1e-6 in both runs | 8e-8 in both. **Hit** |
+
+- **14 of 14 hit.** Most were worked out on paper first, so the hits check the algebra and the model's code, not nature.
+- **The shared offset of 1.5e-8** in every lattice frequency is RK4's own lag at the model's step: (ωΔt)⁵/120 per step, 1.55e-8 at ω = 1.63. The calibration run has it too.
+- **The leak** with the held key is the size worked out in advance: about g sin θ/(2κ), one in a hundred.
+
+**What it means for the model** (this side's reading; no model document was changed):
+- **The recorded "fails" holds when J holds one key.** It does not hold for every J: one that holds no single key admits both generators, at every angle.
+- **The model's own lattice J already has the right orientation** (Pfaffian +1, recorded in `MODEL_SPEC.md` §9). So an orientation-preserving relabelling of the node components, the kind the model already weighed for J = R_a, makes it such a J.
+- **After that relabelling** the rung flow sits on one node as a velocity term that does no work and keeps J-compatibility. The model's lattice, run unchanged, then shows the rung's frequencies as the split of its chi branch.
+- **So, for the open question:** admitting the second generator needs neither a derivation nor a weakening of J-compatibility, only another labelling.
+- **The price.** Keeping all of su(3) forces a held key, and then there is no second generator. With both generators, what survives of g₂ is u(2), dimension 4.
+  - Against J = L_e1, which the D8 analysis uses (su(3), dimension 8; `00_START_HERE/PROVENANCE.md` §6ac), that is a loss.
+  - Against the lattice's present labelling (dimension 3), it is a gain of one.
+  - The u(3) that `PROVENANCE.md` §6ac draws from "selecting a unit" assumes J = L_e1, and would need rereading.
+
+**What it does not settle.**
+- **Which labelling is right,** or why J-compatibility at all.
+- **Which route the model wants.** The model weighed a different route, with κ𝕁 itself as one generator and the residual C_r L_g as the other. That route stays blocked, because there J is a held key. Here the rung flow is a separate on-site term.
+- **θ_ab.** It would gain a lattice counterpart (the ratio of the split), but nothing here fixes its value.
+
+**Not tested.**
+- The rung term at large amplitude, with gauge links, in q = 3, or on packets.
+- The slot used here is the model's C_r tower slot. The model adopted C_r = 0 for its coded coupling; here the slot carries a different matrix, and the model's lattice has no rung term today.
+
+**Also:** the check-in said the second half of the open question had "nothing new to test". That holds when J holds one key; this test is about a J that holds none. A line added to `CHECK_IN.md` says so.
+

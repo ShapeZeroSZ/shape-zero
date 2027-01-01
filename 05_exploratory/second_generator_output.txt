@@ -1,0 +1,180 @@
+A. ALGEBRA (the model's octonions; a = e1, b = cos(theta) e1 + sin(theta) e2)
+   calibration: |[R_e1, L_e2]| = 4.0000 (record 4.0); dim u(4) ∩ g2 for L_e1, R_e1, model's block J: 8, 8, 3 (record 8, 8, 3); Pf of model's J, L_e1, R_e1: +1, -1, +1 (record +1, -1, +1)
+theta   0: commutant 20, antisymmetric 10; held keys: smallest |[J,R_a]|^2 + |[J,L_b]|^2 = 0.0000
+   A1 control: 20
+   A2 control: 10
+   A3 control: a held key works when b ∥ a
+theta 180: commutant 20, antisymmetric 10; held keys: smallest |[J,R_a]|^2 + |[J,L_b]|^2 = 0.0000
+   A1 control: 20
+   A2 control: 10
+   A3 control: a held key works when b ∥ a
+theta  30: commutant  8, antisymmetric  5 (3 on V); held keys: smallest |[J,R_a]|^2 + |[J,L_b]|^2 = 2.8340
+   A1: 8
+   A2: 5 = 2 + 3
+   A3 control: no held key works
+   A2: Newton, 200 starts: 0 outside the four families; families reached: +L_b +R_a -L_b -R_a
+   +L_b: J'^2 = -1 to 2e-15, antisymmetric to 2e-15; distance from L, R, L+R spans 0.8660 1.0000 0.8165; links symmetric and J'-commuting to 6e-15; u(4)∩g2 4 (centre 1, derived 3); Pf +1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian +1
+   -L_b: J'^2 = -1 to 2e-15, antisymmetric to 2e-15; distance from L, R, L+R spans 0.8660 1.0000 0.8165; links symmetric and J'-commuting to 6e-15; u(4)∩g2 4 (centre 1, derived 3); Pf +1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian +1
+   +R_a: J'^2 = -1 to 2e-15, antisymmetric to 2e-15; distance from L, R, L+R spans 1.0000 0.8660 0.8165; links symmetric and J'-commuting to 6e-15; u(4)∩g2 4 (centre 1, derived 3); Pf -1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian -1
+   -R_a: J'^2 = -1 to 2e-15, antisymmetric to 2e-15; distance from L, R, L+R spans 1.0000 0.8660 0.8165; links symmetric and J'-commuting to 6e-15; u(4)∩g2 4 (centre 1, derived 3); Pf -1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian -1
+   frequencies of the part J allows: J' [0.0, 0.517638, 2.0]; held key R_a [0.0, 0.133975, 2.0], L_b [0.0, 0.133975, 2.0]
+   A8: 0, 2, 2 sin(theta/2) against 0, 2, 1 - cos(theta)
+theta  60: commutant  8, antisymmetric  5 (3 on V); held keys: smallest |[J,R_a]|^2 + |[J,L_b]|^2 = 10.1436
+   A1: 8
+   A2: 5 = 2 + 3
+   A3 control: no held key works
+   A2: Newton, 200 starts: 0 outside the four families; families reached: +L_b +R_a -L_b -R_a
+   +L_b: J'^2 = -1 to 2e-15, antisymmetric to 3e-15; distance from L, R, L+R spans 0.8660 1.0000 0.8165; links symmetric and J'-commuting to 8e-15; u(4)∩g2 4 (centre 1, derived 3); Pf +1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian +1
+   -L_b: J'^2 = -1 to 3e-15, antisymmetric to 4e-15; distance from L, R, L+R spans 0.8660 1.0000 0.8165; links symmetric and J'-commuting to 1e-14; u(4)∩g2 4 (centre 1, derived 3); Pf +1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian +1
+   +R_a: J'^2 = -1 to 3e-15, antisymmetric to 4e-15; distance from L, R, L+R spans 1.0000 0.8660 0.8165; links symmetric and J'-commuting to 9e-15; u(4)∩g2 4 (centre 1, derived 3); Pf -1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian -1
+   -R_a: J'^2 = -1 to 3e-15, antisymmetric to 4e-15; distance from L, R, L+R spans 1.0000 0.8660 0.8165; links symmetric and J'-commuting to 1e-14; u(4)∩g2 4 (centre 1, derived 3); Pf -1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian -1
+   frequencies of the part J allows: J' [0.0, 1.0, 2.0]; held key R_a [0.0, 0.5, 2.0], L_b [0.0, 0.5, 2.0]
+   A8: 0, 2, 2 sin(theta/2) against 0, 2, 1 - cos(theta)
+   relabelling for the lattice: J' (+L_b family) -> model's J: det +1, orthogonal to 2e-15, J' -> block J to 2e-15, |[rung flow, model's J]| 2e-15; held key R_a: det +1, |[rung flow, model's J]| 3.4641 (4 sin theta = 3.4641)
+   A7: orientation-preserving relabelling found
+theta  90: commutant  8, antisymmetric  5 (3 on V); held keys: smallest |[J,R_a]|^2 + |[J,L_b]|^2 = 16.0000
+   A1: 8
+   A2: 5 = 2 + 3
+   A3 control: no held key works
+   A2: Newton, 200 starts: 0 outside the four families; families reached: +L_b +R_a -L_b -R_a
+   +L_b: J'^2 = -1 to 2e-15, antisymmetric to 3e-15; distance from L, R, L+R spans 0.8660 1.0000 0.8165; links symmetric and J'-commuting to 8e-15; u(4)∩g2 4 (centre 1, derived 3); Pf +1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian +1
+   -L_b: J'^2 = -1 to 2e-15, antisymmetric to 3e-15; distance from L, R, L+R spans 0.8660 1.0000 0.8165; links symmetric and J'-commuting to 9e-15; u(4)∩g2 4 (centre 1, derived 3); Pf +1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian +1
+   +R_a: J'^2 = -1 to 3e-15, antisymmetric to 3e-15; distance from L, R, L+R spans 1.0000 0.8660 0.8165; links symmetric and J'-commuting to 1e-14; u(4)∩g2 4 (centre 1, derived 3); Pf -1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian -1
+   -R_a: J'^2 = -1 to 2e-15, antisymmetric to 2e-15; distance from L, R, L+R spans 1.0000 0.8660 0.8165; links symmetric and J'-commuting to 7e-15; u(4)∩g2 4 (centre 1, derived 3); Pf -1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian -1
+   frequencies of the part J allows: J' [0.0, 1.414214, 2.0]; held key R_a [0.0, 1.0, 2.0], L_b [0.0, 1.0, 2.0]
+   A8: 0, 2, 2 sin(theta/2) against 0, 2, 1 - cos(theta)
+   relabelling for the lattice: J' (+L_b family) -> model's J: det +1, orthogonal to 2e-14, J' -> block J to 2e-14, |[rung flow, model's J]| 1e-15; held key R_a: det +1, |[rung flow, model's J]| 4.0000 (4 sin theta = 4.0000)
+   A7: orientation-preserving relabelling found
+theta 120: commutant  8, antisymmetric  5 (3 on V); held keys: smallest |[J,R_a]|^2 + |[J,L_b]|^2 = 10.1436
+   A1: 8
+   A2: 5 = 2 + 3
+   A3 control: no held key works
+   A2: Newton, 200 starts: 0 outside the four families; families reached: +L_b +R_a -L_b -R_a
+   +L_b: J'^2 = -1 to 2e-15, antisymmetric to 2e-15; distance from L, R, L+R spans 0.8660 1.0000 0.8165; links symmetric and J'-commuting to 7e-15; u(4)∩g2 4 (centre 1, derived 3); Pf +1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian +1
+   -L_b: J'^2 = -1 to 3e-15, antisymmetric to 3e-15; distance from L, R, L+R spans 0.8660 1.0000 0.8165; links symmetric and J'-commuting to 1e-14; u(4)∩g2 4 (centre 1, derived 3); Pf +1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian +1
+   +R_a: J'^2 = -1 to 3e-15, antisymmetric to 2e-15; distance from L, R, L+R spans 1.0000 0.8660 0.8165; links symmetric and J'-commuting to 9e-15; u(4)∩g2 4 (centre 1, derived 3); Pf -1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian -1
+   -R_a: J'^2 = -1 to 3e-15, antisymmetric to 3e-15; distance from L, R, L+R spans 1.0000 0.8660 0.8165; links symmetric and J'-commuting to 9e-15; u(4)∩g2 4 (centre 1, derived 3); Pf -1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian -1
+   frequencies of the part J allows: J' [0.0, 1.732051, 2.0]; held key R_a [0.0, 1.5, 2.0], L_b [0.0, 1.5, 2.0]
+   A8: 0, 2, 2 sin(theta/2) against 0, 2, 1 - cos(theta)
+theta 150: commutant  8, antisymmetric  5 (3 on V); held keys: smallest |[J,R_a]|^2 + |[J,L_b]|^2 = 2.8340
+   A1: 8
+   A2: 5 = 2 + 3
+   A3 control: no held key works
+   A2: Newton, 200 starts: 0 outside the four families; families reached: +L_b +R_a -L_b -R_a
+   +L_b: J'^2 = -1 to 3e-15, antisymmetric to 3e-15; distance from L, R, L+R spans 0.8660 1.0000 0.8165; links symmetric and J'-commuting to 1e-14; u(4)∩g2 4 (centre 1, derived 3); Pf +1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian +1
+   -L_b: J'^2 = -1 to 2e-15, antisymmetric to 2e-15; distance from L, R, L+R spans 0.8660 1.0000 0.8165; links symmetric and J'-commuting to 8e-15; u(4)∩g2 4 (centre 1, derived 3); Pf +1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian +1
+   +R_a: J'^2 = -1 to 3e-15, antisymmetric to 3e-15; distance from L, R, L+R spans 1.0000 0.8660 0.8165; links symmetric and J'-commuting to 1e-14; u(4)∩g2 4 (centre 1, derived 3); Pf -1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian -1
+   -R_a: J'^2 = -1 to 3e-15, antisymmetric to 3e-15; distance from L, R, L+R spans 1.0000 0.8660 0.8165; links symmetric and J'-commuting to 1e-14; u(4)∩g2 4 (centre 1, derived 3); Pf -1
+   A3: distances as predicted
+   A4: both generators admitted
+   A5: u(2)
+   A7: Pfaffian -1
+   frequencies of the part J allows: J' [0.0, 1.931852, 2.0]; held key R_a [0.0, 1.866025, 2.0], L_b [0.0, 1.866025, 2.0]
+   A8: 0, 2, 2 sin(theta/2) against 0, 2, 1 - cos(theta)
+A6. commuting with the whole su(3) fixing e1 (dim 8): commutant 6, antisymmetric 2; complex structures found from 100 starts: +L_e1 +R_e1 -L_e1 -R_e1
+   A6: one key or u(2)
+B. THE MODEL'S LATTICE (model.py: n = 4, N = 24, kappa* = 0.971737, node well, DT = 0.02, RK4; wavenumber 1.5708, g = 0.02, T = 100)
+   B1 theta 90 J': rung eigenvalues on the chi branch [-2.       -1.414214 -0.        1.414214] (predicted [-2.       -1.414214  0.        1.414214])
+   B1 theta 90 key: rung eigenvalues on the chi branch [-2. -1. -1.  0.] (predicted [-2. -1. -1.  0.])
+   B1 theta 60 J': rung eigenvalues on the chi branch [-2. -1.  0.  1.] (predicted [-2. -1.  0.  1.])
+   B1 theta 60 key: rung eigenvalues on the chi branch [-2.  -0.5 -0.5  0. ] (predicted [-2.  -0.5 -0.5  0. ])
+   B0                     measured w 1.629110662, predicted 1.629110677, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 9e-16; energy drift 8e-08)
+   90 J' 0 lam -2.0000    measured w 1.613794584, predicted 1.613794599, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 1e-15; energy drift 8e-08)
+   90 J' 1 lam -1.4142    measured w 1.618262078, predicted 1.618262093, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 9e-16; energy drift 8e-08)
+   90 J' 2 lam +0.0000    measured w 1.629110662, predicted 1.629110677, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 9e-16; energy drift 8e-08)
+   90 J' 3 lam +1.4142    measured w 1.640048818, predicted 1.640048834, difference -1.6e-08 (phase off a straight line by 9e-11; handedness leak 2e-15; energy drift 9e-08)
+   90 key 0 lam -2.0000   measured w 1.613794584, predicted 1.613794599, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 9e-16; energy drift 8e-08)
+   90 key 1 lam -1.0000   measured w 1.621430304, predicted 1.621430319, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 1e-15; energy drift 8e-08)
+   90 key 2 lam -1.0000   measured w 1.621430304, predicted 1.621430319, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 1e-15; energy drift 8e-08)
+   90 key 3 lam +0.0000   measured w 1.629110662, predicted 1.629110677, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 8e-16; energy drift 8e-08)
+   60 J' 0 lam -2.0000    measured w 1.613794584, predicted 1.613794599, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 1e-15; energy drift 8e-08)
+   60 J' 1 lam -1.0000    measured w 1.621430304, predicted 1.621430319, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 1e-15; energy drift 8e-08)
+   60 J' 2 lam +0.0000    measured w 1.629110662, predicted 1.629110677, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 1e-15; energy drift 8e-08)
+   60 J' 3 lam +1.0000    measured w 1.636835807, predicted 1.636835822, difference -1.6e-08 (phase off a straight line by 8e-11; handedness leak 9e-16; energy drift 9e-08)
+   60 key 0 lam -2.0000   measured w 1.613794584, predicted 1.613794599, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 7e-16; energy drift 8e-08)
+   60 key 1 lam -0.5000   measured w 1.625264894, predicted 1.625264909, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 1e-15; energy drift 8e-08)
+   60 key 2 lam -0.5000   measured w 1.625264894, predicted 1.625264909, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 1e-15; energy drift 8e-08)
+   60 key 3 lam +0.0000   measured w 1.629110662, predicted 1.629110677, difference -1.5e-08 (phase off a straight line by 8e-11; handedness leak 1e-15; energy drift 8e-08)
+   B2 theta 90, J': largest handedness leak 8.3e-16
+   B3 theta 90, held key with the whole flow: largest handedness leak 1.1e-02
+   B4 theta 90: energy drift 8.2e-08 (J'), 8.2e-08 (held key)
+   B2 theta 60, J': largest handedness leak 6.6e-16
+   B3 theta 60, held key with the whole flow: largest handedness leak 1.3e-02
+   B4 theta 60: energy drift 8.1e-08 (J'), 8.1e-08 (held key)
+RESULT  calibration hit  A1 hit  A2 hit  A3 hit  A4 hit  A5 hit  A6 hit  A7 hit  A8 hit  B0 hit  B1 hit  B2 hit  B3 hit  B4 hit

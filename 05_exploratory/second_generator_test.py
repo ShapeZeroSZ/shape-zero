@@ -249,24 +249,28 @@ def part_B(keep):
 def picture(path, out, want):
     import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
     INK, MUTED, GRID, BLUE, ORANGE, GRAY = "#191919", "#666666", "#e6e6e6", "#257de0", "#f47230", "#a3a3a3"
-    fig, (ax, bx) = plt.subplots(1, 2, figsize=(11, 4.6), gridspec_kw=dict(width_ratios=[1, 1.25]))
-    w0 = out["B0"][1]
-    for x0, (case, col, title) in enumerate((("J'", BLUE, "J' holds no single key:\nboth generators"), ("key", ORANGE, "held key, J = R_a:\nthe part J allows"))):
-        keys = [k for k in want if k.startswith("90 %s " % case)]
-        for k in keys:
-            lam = float(k.split("lam")[1]); y = out[k][1] - w0; ax.plot([x0 + 0.62, x0 + 1.38], [y, y], color=col, lw=2.4, solid_capstyle="round")
-        for lam in sorted({round(float(k.split("lam")[1]), 4) for k in keys}):
-            y = out[[k for k in keys if abs(float(k.split("lam")[1]) - lam) < 1e-9][0]][1] - w0; n = sum(abs(float(k.split("lam")[1]) - lam) < 1e-9 for k in keys)
-            ax.text(x0 + 1.43, y, "λ = %+.3g%s" % (lam, "  (two waves)" if n > 1 else ""), va="center", fontsize=8.5, color=MUTED)
-        ax.text(x0 + 1.0, 0.0205, title, ha="center", va="bottom", fontsize=9, color=INK)
-    ax.plot([-0.4, 0.4], [0, 0], color=GRAY, lw=2.4, solid_capstyle="round"); ax.text(0, 0.0205, "no rung term:\nfour waves, one frequency", ha="center", va="bottom", fontsize=9, color=INK)
-    ax.axhline(0, color=GRID, lw=0.8, zorder=0); ax.set_xlim(-0.6, 3.15); ax.set_ylim(-0.02, 0.028); ax.set_xticks([])
-    ax.set_ylabel("frequency shift of the wave, measured", color=MUTED); ax.set_title("The rung's frequencies in the model's lattice (θ = 90°)", fontsize=10.5, color=INK, loc="left")
-    for k, col, lab in (("90 leak J'", BLUE, "J' (no single key)"), ("90 leak key, whole flow", ORANGE, "held key with the whole rung flow")):
-        t, lk = out[k][5], np.maximum(out[k][6], 1e-17); bx.semilogy(t, lk, color=col, lw=1.6); bx.text(t[-1] + 1, lk[-60:].mean(), lab, color=INK, fontsize=9, va="center")
-        bx.plot([t[-1] - 0.5], [lk[-60:].mean()], marker="s", color=col, ms=5)
-    bx.set_xlim(0, T * 1.55); bx.set_ylim(1e-17, 1); bx.grid(True, color=GRID, lw=0.6); bx.set_xlabel("time", color=MUTED)
-    bx.set_ylabel("part of the wave in the model's other J eigenspace", color=MUTED); bx.set_title("Does the wave keep its handedness? (θ = 90°, amplitude 1e-8)", fontsize=10.5, color=INK, loc="left")
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(12.5, 5.2), gridspec_kw=dict(width_ratios=[1.25, 1]))
+    w0, lab = out["B0"][1], lambda l: "λ = 0" if abs(l) < 1e-9 else "λ = " + ("%+.2f" % l).rstrip("0").rstrip(".")
+    cols = ((0.0, None, GRAY, "no rung term"), (1.55, "J'", BLUE, "J' holds no single key:\nboth generators"), (3.1, "key", ORANGE, "held key, J = R_a:\nonly the part J allows"))
+    for x0, case, col, title in cols:
+        ax.text(x0, 0.0215, title, ha="center", va="bottom", fontsize=9, color=INK)
+        if case is None:
+            ax.plot([x0 - 0.38, x0 + 0.38], [0, 0], color=col, lw=2.4, solid_capstyle="round"); ax.text(x0, -0.0012, "four waves,\none frequency", ha="center", va="top", fontsize=8.5, color=MUTED); continue
+        keys = [k for k in want if k.startswith("90 %s " % case)]; lams = sorted({round(float(k.split("lam")[1]), 4) for k in keys})
+        for k in keys: y = out[k][1] - w0; ax.plot([x0 - 0.38, x0 + 0.38], [y, y], color=col, lw=2.4, solid_capstyle="round")
+        for l in lams:
+            ks = [k for k in keys if abs(float(k.split("lam")[1]) - l) < 1e-9]
+            ax.text(x0 + 0.44, out[ks[0]][1] - w0, lab(l) + ("  (two waves)" if len(ks) > 1 else ""), va="center", fontsize=8.5, color=MUTED)
+    ax.axhline(0, color=GRID, lw=0.8, zorder=0); ax.set_xlim(-0.55, 4.55); ax.set_ylim(-0.02, 0.0285); ax.set_xticks([])
+    ax.set_ylabel("frequency shift of the wave, measured in the lattice", color=MUTED)
+    ax.set_title("The rung's frequencies in the model's lattice (θ = 90°)", fontsize=10.5, color=INK, loc="left")
+    ax.text(-0.5, -0.0192, "each measured frequency within 2e-8 of its prediction (RK4's own lag)", fontsize=7.5, color=MUTED)
+    for k, col, name in (("90 leak J'", BLUE, "J' (no single key)"), ("90 leak key, whole flow", ORANGE, "held key with the whole rung flow")):
+        t, lk = out[k][5], np.maximum(out[k][6], 1e-17); y = 10 ** np.log10(lk[-60:]).mean()
+        bx.semilogy(t, lk, color=col, lw=1.6); bx.plot([t[-1] + 2], [y], marker="s", color=col, ms=5, clip_on=False); bx.text(t[-1] + 5, y, name, color=INK, fontsize=9, va="center")
+    bx.set_xlim(0, T * 1.6); bx.set_ylim(1e-17, 1); bx.grid(True, color=GRID, lw=0.6); bx.set_xlabel("time", color=MUTED)
+    bx.set_ylabel("part of the wave in the model's other J eigenspace", color=MUTED)
+    bx.set_title("Does the wave keep its handedness? (θ = 90°, amplitude 1e-8)", fontsize=10.5, color=INK, loc="left")
     for a in (ax, bx):
         for sp in a.spines.values(): sp.set_color(GRID)
         a.tick_params(colors=MUTED, labelsize=8.5)

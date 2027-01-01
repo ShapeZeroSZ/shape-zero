@@ -130,3 +130,4 @@ The owner (2027-01-01): "Let's turn it towards the repo for testing. Finding hid
   - **Scope:** it would move the premise rather than remove it. "Why a clock" would then be the premise, and which key is held would still not be picked.
 - **The record.** Either result would be written in this folder first. A model document would change only after a report and the owner's word.
 - **Not offered:** the model's largest open item, what fixes the fibre metric scale. The construction gives ratios only ("What is open" in `THE_CONSTRUCTION.md`).
+- **Added after this check-in's commit (acd216d).** "Nothing new to test" above holds when J holds one key. A J that holds no single key is a different question, and it was taken up first, as this side's choice: `second_generator_test.py`, the section "The first test of the model" in `TRIAD_CHAIN_NOTE.md`.

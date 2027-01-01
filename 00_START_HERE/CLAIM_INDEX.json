@@ -1858,7 +1858,18 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 100,
+   "line": 94,
+   "section": "What stands",
+   "text": "| Turned toward the model: the D8 rung's second generator, which the model records as forbidden by J-compatibility, is forbidden only when J holds one key. A J that holds no single key (the whole turned by one key, the i",
+   "numbers": [
+    "14",
+    "14"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 101,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1870,7 +1881,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 105,
+   "line": 106,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1881,7 +1892,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 111,
+   "line": 112,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1894,7 +1905,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 115,
+   "line": 116,
    "section": "What is open",
    "text": "- One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it. A three-step clock run on the whole always holds something still: one key, or one whole three. With one key held, ",
    "numbers": [
@@ -1909,7 +1920,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 118,
+   "line": 119,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1921,7 +1932,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 120,
+   "line": 121,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -7462,6 +7473,146 @@
    "text": "- not one line of the 23 sets of committed predictions has changed;",
    "numbers": [
     "23"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1900,
+   "section": "The first test of the model: the D8 rung's second generator (2027-01-01)",
+   "text": "## The first test of the model: the D8 rung's second generator (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1911,
+   "section": "The first test of the model: the D8 rung's second generator (2027-01-01)",
+   "text": "- **On the inversion** both act from the same side: two crossed wheels, at the angle \u03b8 between a and b. The machine's crossed wheel is \u03b8 = 90\u00b0.",
+   "numbers": [
+    "90"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1916,
+   "section": "The first test of the model: the D8 rung's second generator (2027-01-01)",
+   "text": "| A1: matrices commuting with both generators | 8 at every angle; 20 when b \u2225 a | 8 at 30, 60, 90, 120 and 150\u00b0; 20 at 0\u00b0 and 180\u00b0. **Hit** |",
+   "numbers": [
+    "20",
+    "30",
+    "60",
+    "90",
+    "120",
+    "150",
+    "20",
+    "180"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1917,
+   "section": "The first test of the model: the D8 rung's second generator (2027-01-01)",
+   "text": "| A2: complex structures among them | four 2-spheres: \u00b1L_b or \u00b1R_a on the whole, any unit from the other side on the inversion | antisymmetric part 5 = 2 + 3; at each angle 200 random starts of Newton's iteration all end",
+   "numbers": [
+    "200"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1918,
+   "section": "The first test of the model: the D8 rung's second generator (2027-01-01)",
+   "text": "| A3: none is a held key | distance from all L_x 0.866, from all R_x 1.000, from both together 0.816 (L and R swapped for the R_a families); a held key works only when b \u2225 a | exactly these; the best a held key can do mi",
+   "numbers": [
+    "0.866",
+    "1.000",
+    "0.816",
+    "2.83",
+    "30",
+    "10.14",
+    "60",
+    "16",
+    "90",
+    "180"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1923,
+   "section": "The first test of the model: the D8 rung's second generator (2027-01-01)",
+   "text": "| A8: what J lets through of the rung | with J\u2032: 0, 2 and 2 sin(\u03b8/2), the whole rung law; with a held key: 0, 2 and 1 \u2212 cos \u03b8 | at every angle; at 90\u00b0, \u221a2 against 1. **Hit** |",
+   "numbers": [
+    "90"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1925,
+   "section": "The first test of the model: the D8 rung's second generator (2027-01-01)",
+   "text": "| B1: the lattice carries the rung | each of four waves shifted by \u03bb = 0, \u22122, +2 sin(\u03b8/2), \u22122 sin(\u03b8/2) with J\u2032; by 0, \u22122 and \u2212(1 \u2212 cos \u03b8) twice with a held key; to 1e-6 | all 16 waves off by 1.5e-8 to 1.6e-8. **Hit** |",
+   "numbers": [
+    "16",
+    "1.5e-8"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1926,
+   "section": "The first test of the model: the D8 rung's second generator (2027-01-01)",
+   "text": "| B2: with J\u2032 a wave keeps its handedness | leak below 1e-6 | 8e-16 (90\u00b0), 7e-16 (60\u00b0). **Hit** |",
+   "numbers": [
+    "16",
+    "90",
+    "16",
+    "60"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1927,
+   "section": "The first test of the model: the D8 rung's second generator (2027-01-01)",
+   "text": "| B3: held key, whole rung flow | leak at least 1e-3 | 1.1e-2 (90\u00b0), 1.3e-2 (60\u00b0). **Hit** |",
+   "numbers": [
+    "1.1e-2",
+    "90",
+    "1.3e-2",
+    "60"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1930,
+   "section": "The first test of the model: the D8 rung's second generator (2027-01-01)",
+   "text": "- **14 of 14 hit.** Most were worked out on paper first, so the hits check the algebra and the model's code, not nature.",
+   "numbers": [
+    "14",
+    "14"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1931,
+   "section": "The first test of the model: the D8 rung's second generator (2027-01-01)",
+   "text": "- **The shared offset of 1.5e-8** in every lattice frequency is RK4's own lag at the model's step: (\u03c9\u0394t)\u2075/120 per step, 1.55e-8 at \u03c9 = 1.63. The calibration run has it too.",
+   "numbers": [
+    "1.5e-8",
+    "120",
+    "1.55e-8"
    ],
    "status": []
   },
@@ -42170,7 +42321,7 @@
   },
   {
    "file": "./05_exploratory/second_generator_test.py",
-   "lines": 284,
+   "lines": 288,
    "banner": false,
    "blocked": false,
    "fixes": [],
@@ -44403,7 +44554,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3468,
+  "doc_claims": 3480,
   "scripts": 300
  }
 }
