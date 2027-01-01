@@ -1410,7 +1410,21 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 85,
+   "line": 79,
+   "section": "What stands",
+   "text": "| One wheel of 36 workers, always in the same order, does all 256 rules of three inputs within two turns; a job is only which of them are marked to act; without workers sent by \"no\", half the rules are out of reach | the",
+   "numbers": [
+    "36",
+    "256",
+    "36"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 86,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1422,7 +1436,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 90,
+   "line": 91,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1433,7 +1447,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 96,
+   "line": 97,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1446,7 +1460,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 100,
+   "line": 101,
    "section": "What is open",
    "text": "- One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it. A three-step clock run on the whole always holds something still: one key, or one whole three. With one key held, ",
    "numbers": [
@@ -1458,7 +1472,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 103,
+   "line": 104,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1470,7 +1484,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 105,
+   "line": 106,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -5477,6 +5491,126 @@
    "numbers": [
     "12",
     "36",
+    "36"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1577,
+   "section": "One wheel of 36 for every job (2027-01-01)",
+   "text": "## One wheel of 36 for every job (2027-01-01)",
+   "numbers": [
+    "36",
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1579,
+   "section": "One wheel of 36 for every job (2027-01-01)",
+   "text": "The owner, on the old 12 signs with 3 decans each: \"If astronomy does it and even has 3 decans than it might be a lead on how it works\". Script, with predictions committed first (f466091): `05_exploratory/wheel_test.py`,",
+   "numbers": [
+    "12"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1581,
+   "section": "One wheel of 36 for every job (2027-01-01)",
+   "text": "**Looked up.** The Egyptian decans were 36 star groups whose risings marked the hours of the night, and a new one led every ten days (https://en.wikipedia.org/wiki/Decan); whether the coffin-lid tables were used to read ",
+   "numbers": [
+    "36"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1583,
+   "section": "One wheel of 36 for every job (2027-01-01)",
+   "text": "**Taken from it:** 36 in a fixed order, handing over one to the next. 12 characters = the six arrangements x (goes when the page says yes | goes when it says no); 3 workers = one for each page looked at (left, own, right",
+   "numbers": [
+    "36",
+    "12",
+    "36"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1585,
+   "section": "One wheel of 36 for every job (2027-01-01)",
+   "text": "| wheel | rules done, of 256, after 1, 2, 3 turns | prediction |",
+   "numbers": [
+    "256"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1587,
+   "section": "One wheel of 36 for every job (2027-01-01)",
+   "text": "| all 36 | 80, **256**, 256 | hit (within 2) |",
+   "numbers": [
+    "36",
+    "80",
+    "256",
+    "256"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1588,
+   "section": "One wheel of 36 for every job (2027-01-01)",
+   "text": "| 200 shuffled orders, one turn | 184 to 256; all 256 in 198 of 200 | hit (order matters) |",
+   "numbers": [
+    "200",
+    "184",
+    "256",
+    "256",
+    "198",
+    "200"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1589,
+   "section": "One wheel of 36 for every job (2027-01-01)",
+   "text": "| no \"goes when it says no\" | 40, 128, 128 (and no more after 5) | **MISS**: all 256 were expected |",
+   "numbers": [
+    "40",
+    "128",
+    "128",
+    "256"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1590,
+   "section": "One wheel of 36 for every job (2027-01-01)",
+   "text": "| only the 3 swaps | 16, 128, 256 | none made |",
+   "numbers": [
+    "16",
+    "128",
+    "256"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1596,
+   "section": "One wheel of 36 for every job (2027-01-01)",
+   "text": "- 6 of the 36 (those of 0,1,2) never have an effect.",
+   "numbers": [
     "36"
    ],
    "status": []
@@ -40275,6 +40409,15 @@
    "docstring": " von_neumann_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"it's like von Neumann in a way numbers and sets are building, it's repeating a 0,1,2 but the construction is also "
   },
   {
+   "file": "./05_exploratory/wheel_test.py",
+   "lines": 49,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " wheel_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01), on the old 12 signs with 3 decans each: \"it might be a lead on how it works\". The decans were a clock: 36 in a fixed order"
+  },
+  {
    "file": "./05_exploratory/workers_write_test.py",
    "lines": 73,
    "banner": false,
@@ -42230,7 +42373,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3304,
-  "scripts": 279
+  "doc_claims": 3315,
+  "scripts": 280
  }
 }

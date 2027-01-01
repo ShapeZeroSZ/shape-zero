@@ -1574,3 +1574,25 @@ Two points count as the same character if some turn or flip of the figure, keepi
 - **A possible job for them (this side's):** a character is an arrangement together with one of the two triangles, 6 x 2 = 12; its three workers are that triangle's three arrangements. The 36 workers are then exactly the 36 ways two of the six can meet, each once. Each character's three lead to the three corners of one triangle, and each of the six is reached by 6 workers. This numbering is not tied to tips and crossings.
 - **First version corrected before recording:** it counted the workers' directions wrongly.
 
+## One wheel of 36 for every job (2027-01-01)
+
+The owner, on the old 12 signs with 3 decans each: "If astronomy does it and even has 3 decans than it might be a lead on how it works". Script, with predictions committed first (f466091): `05_exploratory/wheel_test.py`, output beside it.
+
+**Looked up.** The Egyptian decans were 36 star groups whose risings marked the hours of the night, and a new one led every ten days (https://en.wikipedia.org/wiki/Decan); whether the coffin-lid tables were used to read the time is disputed. In one Indian scheme the three parts of a sign go to the 1st, 5th and 9th sign from it (https://en.wikipedia.org/wiki/Drekkana): the corners of a triangle that starts at the sign itself.
+
+**Taken from it:** 36 in a fixed order, handing over one to the next. 12 characters = the six arrangements x (goes when the page says yes | goes when it says no); 3 workers = one for each page looked at (left, own, right). A job is only a list of marks: which of the 36 act as the wheel turns. This reading is this side's.
+
+| wheel | rules done, of 256, after 1, 2, 3 turns | prediction |
+|---|---|---|
+| all 36 | 80, **256**, 256 | hit (within 2) |
+| 200 shuffled orders, one turn | 184 to 256; all 256 in 198 of 200 | hit (order matters) |
+| no "goes when it says no" | 40, 128, 128 (and no more after 5) | **MISS**: all 256 were expected |
+| only the 3 swaps | 16, 128, 256 | none made |
+| only the 2 rotations | 8, 8, 8 | none made |
+
+- **The miss has a plain reason this side overlooked:** if every page says no, nobody goes and the answer can only be no. Half the rules answer yes there. *What isn't* has to be able to send someone too.
+- **The tidy order is a poor one.** Almost any shuffled order does every rule in a single turn.
+- **What it settles:** the order of workers inside a job, until now set from outside job by job, can be one fixed turning wheel. What is left of a job is which workers are marked to act, and that is something written.
+- 6 of the 36 (those of 0,1,2) never have an effect.
+- **Not yet done:** the wheel has not been put into the whole machine. The old schemes are likenesses that suggested a test, not evidence for the result.
+

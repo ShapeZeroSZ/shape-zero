@@ -76,6 +76,7 @@ It then is the system of 3 × 3 tables. It gains *three alike* and "through anot
 | Any worker can be carried by a chain of three, and each of those again, with the same work at every size (built in, not arising by itself) | the owner's chains of workers; true by construction, checked to 3,888 | `heal_test.py` |
 | Three workers leaving every filled place, a mark met twice cancelling: the starting figure comes back whole as 3, 9, 27 copies, each point's origin intact; true of any starting figure, not only the twelve | the owner's twelve points and three workers, the directions and combining chosen on this side; predicted, then checked (known) | `twelve_test.py` |
 | Twelve points with three workers each are 12 different characters and 36 different workers by relative position alone, once one tip is first; marking the middle does not do it | the owner's twelve characters; counted | `twelve_characters_check.py` |
+| One wheel of 36 workers, always in the same order, does all 256 rules of three inputs within two turns; a job is only which of them are marked to act; without workers sent by "no", half the rules are out of reach | the owner's lead from the 36 decans; predicted, then checked, with one miss | `wheel_test.py` |
 
 All scripts are in this folder; `construction_picture.py` draws the picture.
 
