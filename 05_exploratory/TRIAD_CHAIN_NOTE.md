@@ -1366,3 +1366,7 @@ is enough. It causes both the order and the noise and it should compute them bot
 - **Emerge, hold, shape:** all three steps happen, in a narrow range of settings. Both of the owner's alternatives occur: how many structures there are depends on how much room there is. One mark missed (a small field usually had more than one).
 - **From 0:** 0, 01, 0110, 01101001, ... the whole and its inversion. Ordered read straight, noise read at the squares, and that noise grows the structure as random numbers do. The rules are supplied; the chance is not.
 
+## The √2 proved (2027-01-01)
+
+Asked for by the owner. Proof, credit and machine check: `ROOT_TWO_PROOF.md`, `05_exploratory/root_two_proof.py`. The stretch past 8 is exactly √2 for each doubling, at every size. It was already known (Biss, Christensen, Dugger, Isaksen, 2009).
+

@@ -1100,6 +1100,53 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/ROOT_TWO_PROOF.md",
+   "line": 3,
+   "section": "The \u221a2 for each doubling: a proof",
+   "text": "> **NOT PART OF THE MODEL.** Exploratory. **Known before:** Biss, Christensen, Dugger and Isaksen, *Eigentheory of Cayley-Dickson algebras* (arXiv 0905.2987, 2009): Corollary 4.8 gives the bound, by the same argument as ",
+   "numbers": [
+    "0905.2987",
+    "2009"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/ROOT_TWO_PROOF.md",
+   "line": 4,
+   "section": "The \u221a2 for each doubling: a proof",
+   "text": "> Remark 4.9 with Theorem 8.3 that it is reached. The prediction was the owner's, made before it was measured and, as far as this side knows, without knowing of that paper. Part 2 was worked out here (2027-01-01) before ",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": [
+    "PROVED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/ROOT_TWO_PROOF.md",
+   "line": 18,
+   "section": "Part 1. It can never exceed \u221a2 per doubling",
+   "text": "Therefore |xy|\u00b2 \u2264 C\u00b2 [cos\u00b2(u \u2212 v) + sin\u00b2(u + v)] \u2264 2C\u00b2. Equality needs u = v = 45\u00b0: **the equal split.**",
+   "numbers": [
+    "45"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/ROOT_TWO_PROOF.md",
+   "line": 39,
+   "section": "What it means for the construction",
+   "text": "- The owner's \"square root of 2 applied over and over\" is a theorem, not a pattern that happened to hold to 128 parts.",
+   "numbers": [
+    "128"
+   ],
+   "status": [
+    "PROVED"
+   ]
+  },
+  {
    "file": "./05_exploratory/RUNS_ITSELF_PREDICTIONS.md",
    "line": 10,
    "section": "Does it run by itself? Predictions, committed before any run",
@@ -1234,11 +1281,14 @@
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
    "line": 53,
    "section": "What stands",
-   "text": "| Past 8, the largest stretch is \u221a2 for each doubling | **the owner's prediction, then measured to 128 parts** | `root_two_check.py` |",
+   "text": "| Past 8, the largest stretch is \u221a2 for each doubling | **the owner's prediction, then measured to 128 parts, now proved for every size** (`ROOT_TWO_PROOF.md`; known since 2009, Biss and others) | `root_two_check.py`, `r",
    "numbers": [
-    "128"
+    "128",
+    "2009"
    ],
-   "status": []
+   "status": [
+    "PROVED"
+   ]
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
@@ -4530,6 +4580,32 @@
    ],
    "status": [
     "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1369,
+   "section": "The \u221a2 proved (2027-01-01)",
+   "text": "## The \u221a2 proved (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": [
+    "PROVED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1371,
+   "section": "The \u221a2 proved (2027-01-01)",
+   "text": "Asked for by the owner. Proof, credit and machine check: `ROOT_TWO_PROOF.md`, `05_exploratory/root_two_proof.py`. The stretch past 8 is exactly \u221a2 for each doubling, at every size. It was already known (Biss, Christensen",
+   "numbers": [
+    "2009"
+   ],
+   "status": [
+    "PROVED"
    ]
   },
   {
@@ -39029,6 +39105,15 @@
    "docstring": " root_two_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31), asked whether the leftover past 8 parts has a size of its own: \"It's the square root of 2 applied over and over\".  MAR"
   },
   {
+   "file": "./05_exploratory/root_two_proof.py",
+   "lines": 23,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " root_two_proof.py -- EXPLORATORY, not part of the model. Machine check of the steps in ROOT_TWO_PROOF.md. Claim (the owner's prediction): in the doubling (p + q l)(r + s l) = (p r - s* q) + (s p + q "
+  },
+  {
    "file": "./05_exploratory/roots_geometry.py",
    "lines": 67,
    "banner": false,
@@ -41173,7 +41258,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3222,
-  "scripts": 267
+  "doc_claims": 3228,
+  "scripts": 268
  }
 }

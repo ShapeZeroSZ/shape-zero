@@ -1,0 +1,10 @@
+start, 8 parts: a, b, c, d are single keys, d = key 7 ; ac = db: True ; da = cb: True
+the same start at 4 parts fails: True (there d would have to be the plain 1, which is not allowed)
+   8 parts: ac = db True, da = cb True, all without a plain part True, needed right angles True; stretch squared 1 = 2^0
+  16 parts: ac = db True, da = cb True, all without a plain part True, needed right angles True; stretch squared 2 = 2^1
+  32 parts: ac = db True, da = cb True, all without a plain part True, needed right angles True; stretch squared 4 = 2^2
+  64 parts: ac = db True, da = cb True, all without a plain part True, needed right angles True; stretch squared 8 = 2^3
+ 128 parts: ac = db True, da = cb True, all without a plain part True, needed right angles True; stretch squared 16 = 2^4
+ 256 parts: ac = db True, da = cb True, all without a plain part True, needed right angles True; stretch squared 32 = 2^5
+ 512 parts: ac = db True, da = cb True, all without a plain part True, needed right angles True; stretch squared 64 = 2^6
+upper half, the one inequality used: largest cos^2(u - v) + sin^2(u + v) = 2.000000000000 (at 45, 45 degrees)

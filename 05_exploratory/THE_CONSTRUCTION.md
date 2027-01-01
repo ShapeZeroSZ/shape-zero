@@ -50,7 +50,7 @@ The old self stays at full strength, 1, and the whole grows by √2 in size, twi
 | Only 3 independent lines fit in one sphere; a fourth needs a second sphere | known, checked | `drawing_check.py` |
 | A whole can run forward and back **through itself** and return exactly, at every size tried (to 64 parts) | the owner's words; known, checked | `through_itself_check.py` |
 | What a whole does **to something else**, its inversion undoes at 1, 2, 4, 8 parts and not at 16 | known, checked | `inversion_check.py` |
-| Past 8, the largest stretch is √2 for each doubling | **the owner's prediction, then measured to 128 parts** | `root_two_check.py` |
+| Past 8, the largest stretch is √2 for each doubling | **the owner's prediction, then measured to 128 parts, now proved for every size** (`ROOT_TWO_PROOF.md`; known since 2009, Biss and others) | `root_two_check.py`, `root_two_proof.py` |
 | Doubling a whole into its own gaps, with balls √2 apart, fits exactly at 8 directions and leaves no room for a third | known, checked | `room_check.py` |
 | The old self stays in the whole unturned and at full strength, and the whole grows √2 each doubling (as shares of 1: the old self is √2 less each time) | follows from the equation, checked to 128 parts | `full_ghost_check.py`, `ghost_equation_check.py` |
 | A three-step clock (x to y to z and back to x) runs in **every** combination at 4 and 8 parts, and only in some from 16 on | the owner's requirement; known, counted | `clock_check.py` |
