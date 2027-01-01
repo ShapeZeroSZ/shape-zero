@@ -1616,3 +1616,24 @@ On the wheel of the last section a character's negative is the same arrangement 
 
 **On the signs.** Leo is opposite Aquarius, and it bears on the age: when the sun at the March equinox is in Aquarius, at the September equinox it is in Leo (https://en.wikipedia.org/wiki/Astrological_age). In the usual scheme Aquarius, the water bearer, is an air sign and Leo a fire sign. Kept as the source of the idea, not as evidence.
 
+## A smooth wheel (2027-01-01)
+
+The owner: "the two workers at the sides of the 3, are they degrees of mixing so that the wheel is smooth?" and "if each of the 12 is it's own 1 and it's shadow of the 6 then the mixing works". Script, with predictions committed first (2bb9e00): `05_exploratory/smooth_test.py`, outputs beside it.
+
+A middle worker does its own character's work; a side worker 2/3 its own and 1/3 that of the character on its side (the shares are this side's). A page then holds shares of three swaps, adding to 1. Settling: the largest share takes all.
+
+- **ONE: hit.** A character and its shadow make one: for any page exactly one of the two is awake, so 18 of the 36 always are. True by how it is built.
+- **EACH: hit.** Settling after every worker gives the clicking wheel's answers, always: 2/3 beats 1/3.
+
+Rules found, of 256, average over 8 wheels, 200,000 mark lists each (so "at least"):
+
+| settling | shadow opposite: any winner | ahead by 5% | ahead by 20% | shadow beside: any winner | ahead by 5% | ahead by 20% |
+|---|---|---|---|---|---|---|
+| after each character | 256 | 246 | 200 | 256 | 178 | 145 |
+| after half a turn | 256 | 199 | 57 | 256 | 148 | 40 |
+| once a turn | 256 | 156 | 36 | 256 | 132 | 28 |
+
+- **TURN: MISS as written.** All 256 were found with a single settling. But many of those are won by a hair: with a winner ahead by 5%, asked for after the first run, 156 remain. First output kept (`smooth_output_first.txt`).
+- **SHADOW: hit,** and clearer once near ties are left out: the opposite wheel does better at every settling.
+- **Reading:** a smooth wheel computes, if it settles often. The longer it goes without settling, the less certain its answers.
+

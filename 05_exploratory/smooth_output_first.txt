@@ -1,0 +1,10 @@
+ONE: workers awake, over all pages and wheels: {18}
+EACH: same as clicking, every list and case: True
+OPPOSITE  settling click      rules found, of 256: average 255.8   [256, 256, 256, 256, 255, 255, 256, 256]
+OPPOSITE  settling character  rules found, of 256: average 256.0   [256, 256, 256, 256, 256, 256, 256, 256]
+OPPOSITE  settling half turn  rules found, of 256: average 256.0   [256, 256, 256, 256, 256, 256, 256, 256]
+OPPOSITE  settling turn       rules found, of 256: average 256.0   [256, 256, 256, 256, 256, 256, 256, 256]
+BESIDE    settling click      rules found, of 256: average 210.5   [227, 249, 233, 236, 96, 176, 233, 234]
+BESIDE    settling character  rules found, of 256: average 255.6   [256, 256, 256, 256, 253, 256, 256, 256]
+BESIDE    settling half turn  rules found, of 256: average 256.0   [256, 256, 256, 256, 256, 256, 256, 256]
+BESIDE    settling turn       rules found, of 256: average 255.9   [256, 256, 256, 256, 255, 256, 256, 256]
