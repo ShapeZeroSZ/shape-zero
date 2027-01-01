@@ -1333,3 +1333,21 @@ The owner: "I think it would decide where to send it if that makes sense, imagin
   different ways, 40 of 40. So it is state-dependent and context-aware in the plain sense of the words.
 - **It remembers but does not learn.** The same signal sent again never took the same road (0 of 40). Nothing strengthens with use and nothing counts as better or worse. Nothing here bears on awareness.
 
+## Reliable partners (2027-01-01)
+
+The owner: "Think of it like a kingdom, it would want good reliable partners like protons and electrons etc." Script: `05_exploratory/partners_check.py`, output beside it. Known algebra; not a blind test. "Partners" is read by this side as a thing
+and its inversion: two arrangements that together make the quiet one.
+
+| a stranger passes | partners (25 cases) | not partners (100 cases) |
+|---|---|---|
+| partners afterwards | 100% | 0% |
+| one or both were changed | 72% | 96% |
+| the stranger is left unchanged by the pair | 100% | 28% |
+
+- **Partners are reliable without being fixed:** each may be changed by what passes, and they are changed so as to remain each other's inversion. (Turning both by the same thing keeps their product quiet.)
+- **Together they are quiet to the rest.** A likeness to an atom: charge plus and minus, and little felt from outside.
+- **Settling needs a rule put in by hand.** If partners who meet keep together, 99.8% of 1000 pieces end in pairs. Without that rule none do, which is so by construction, since nothing then holds a pair. The rule cannot be run backward: something is let
+  go. In nature, a proton and an electron that join give off light (known).
+
+**Limits.** Proton and electron are not each other's inversion (the proton is some 1,836 times heavier, and is made of parts). "Wanting" is a figure of speech: nothing here prefers anything, and no energy has been defined. Why partners should keep together is open.
+

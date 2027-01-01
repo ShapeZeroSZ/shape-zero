@@ -4212,6 +4212,85 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1336,
+   "section": "Reliable partners (2027-01-01)",
+   "text": "## Reliable partners (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1341,
+   "section": "Reliable partners (2027-01-01)",
+   "text": "| a stranger passes | partners (25 cases) | not partners (100 cases) |",
+   "numbers": [
+    "25",
+    "100"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1343,
+   "section": "Reliable partners (2027-01-01)",
+   "text": "| partners afterwards | 100% | 0% |",
+   "numbers": [
+    "100"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1344,
+   "section": "Reliable partners (2027-01-01)",
+   "text": "| one or both were changed | 72% | 96% |",
+   "numbers": [
+    "72",
+    "96"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1345,
+   "section": "Reliable partners (2027-01-01)",
+   "text": "| the stranger is left unchanged by the pair | 100% | 28% |",
+   "numbers": [
+    "100",
+    "28"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1349,
+   "section": "Reliable partners (2027-01-01)",
+   "text": "- **Settling needs a rule put in by hand.** If partners who meet keep together, 99.8% of 1000 pieces end in pairs. Without that rule none do, which is so by construction, since nothing then holds a pair. The rule cannot ",
+   "numbers": [
+    "1000"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1352,
+   "section": "Reliable partners (2027-01-01)",
+   "text": "**Limits.** Proton and electron are not each other's inversion (the proton is some 1,836 times heavier, and is made of parts). \"Wanting\" is a figure of speech: nothing here prefers anything, and no energy has been define",
+   "numbers": [
+    "836"
+   ],
+   "status": [
+    "OPEN"
+   ]
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -38575,6 +38654,15 @@
    "docstring": " overlap_check.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"the first three is 1, the second three is 2, and they overlap in every and all directions\". Threes: the three-step clo"
   },
   {
+   "file": "./05_exploratory/partners_check.py",
+   "lines": 37,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " partners_check.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"Think of it like a kingdom, it would want good reliable partners like protons and electrons etc\". Partners (this side"
+  },
+  {
    "file": "./05_exploratory/reactive_check.py",
    "lines": 59,
    "banner": false,
@@ -40737,7 +40825,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3189,
-  "scripts": 263
+  "doc_claims": 3196,
+  "scripts": 264
  }
 }
