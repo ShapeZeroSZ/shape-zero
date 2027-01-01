@@ -42169,6 +42169,15 @@
    "docstring": " scale_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): keep repeating, and \"eventually the information inside would have to create scale within itself which is what matter and "
   },
   {
+   "file": "./05_exploratory/second_generator_test.py",
+   "lines": 284,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 15,
+   "docstring": " second_generator_test.py -- EXPLORATORY, NOT PART OF THE MODEL. The first test of the model with the construction; the choice of test is this side's (2027-01-01).  The model's open D8 item (00_START_"
+  },
+  {
    "file": "./05_exploratory/second_ladder_check.py",
    "lines": 53,
    "banner": false,
@@ -44395,6 +44404,6 @@
  ],
  "counts": {
   "doc_claims": 3468,
-  "scripts": 299
+  "scripts": 300
  }
 }
