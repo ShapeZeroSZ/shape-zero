@@ -80,6 +80,7 @@ It then is the system of 3 × 3 tables. It gains *three alike* and "through anot
 | On the wheel of 36, if every character faces its negative straight across, a single turn does all 256 rules, for every one of the 46,080 such wheels; next to each other, only 60% of wheels manage it | the owner's "opposite is the negative"; predicted better, then every case tried | `opposite_test.py` |
 | A character and its shadow make one: exactly one of the two is awake for any page. With side workers mixing 2/3 and 1/3 the wheel still computes exactly if it settles after every worker, and less surely the longer it waits; best with the shadow opposite | the owner's mixing and shadow, the shares chosen on this side; predicted, then checked, with one miss | `smooth_test.py` |
 | The parts run together as one machine: wheel of 36, shadows across, mixing and settling, selecting, three-step clock, healing, and the return; 20 different jobs right and every page blank after, 20 of 20; an altered page is not mended | the owner's ingredients, the joining done on this side; predicted, then checked, with one miss | `whole_machine_test.py` |
+| Two parted partners: the machine as it is scores 2, the most for any ordinary machine; with the equation's turn in the mixing, 2√2, the most for quantum physics. Settling by the square of the size, and the pair being one thing, are put in, not derived | asked by the owner; predicted, then checked; known physics | `pair_test.py` |
 
 All scripts are in this folder; `construction_picture.py` draws the picture.
 

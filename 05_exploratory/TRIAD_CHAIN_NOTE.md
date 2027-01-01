@@ -1657,3 +1657,28 @@ Running at once: 120 places in a ring (a ring so that every place has two witnes
 - **Still from outside:** waking, which is chance; the comparing, waiting and mending, and moving the wheel hand, done by the program; and the marks, that is, which job to do.
 - **What it is:** a small general computer whose every change of a page is one of the six arrangements. That its parts, each known, can run together from the owner's ingredients is what is shown. It is not evidence that the world is made this way.
 
+## Parted partners: the machine is scored (2027-01-01)
+
+The owner: "yes, set it up and score the machine. It's also what our model is missing". Script, with predictions committed first (2e26eaf): `05_exploratory/pair_test.py`, outputs beside it.
+
+![pair](pair.png)
+
+Two partners are prepared together, parted, and each is freely asked one of two questions. The score is the one of Clauser, Horne, Shimony and Holt (1969): ordinary machines reach at most 2 (Bell), quantum physics at most 2 x sqrt 2 = 2.828.
+
+| | best score | prediction |
+|---|---|---|
+| **WHEEL**, the machine as it is, all 65,536 pairs of jobs | 2 | hit |
+| **SHARES**, equal split, one page selecting the worker that writes its partner, then each side mixing with plain shares | 2.0000 | hit |
+| **TURN**, the same steps with the mixing cos(angle) whole + sin(angle) l | **2.8284**; 400,000 played rounds: 2.829 | hit |
+| what one side sees of the other's question | nothing: yes half the time whatever was asked (0.499 to 0.502) | hit |
+
+- **The only difference between SHARES and TURN** is that l takes yes to *minus* no, so that l l = -1 and contributions can cancel, and that settling goes by the square of the size.
+- **The turn and the equal split are in the owner's equation. Two things are not, and were put in from quantum physics:**
+  1. settling by chance according to the square of the size (the Born rule);
+  2. the pair is held as one thing with four numbers; neither partner has a state of its own. The program keeps it in one place. No machine with the two parts truly apart, and without signals, can do the same.
+- **Cost:** n pages held like this need 2^n numbers. The 120 places of the whole machine would need 2^120.
+- **Corrected after the first run:** a wrong sign in the scoring table gave 2.4142 for TURN. First output kept (`pair_output_first.txt`).
+- All three results are known physics, recovered here with the owner's ingredients. Passing is needed for anything that is to describe the world; it is not evidence that this does.
+
+**On the model.** The owner is right that it is missing there: open thread B-4 in `01_source/shape_zero_open_threads.md` lists the Born rule and entanglement as not derived, and `03_current/C1S2.md` says they "remain untouched". This section does not close B-4, since it assumes the first and puts in the second. No model document was changed.
+

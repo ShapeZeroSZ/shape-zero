@@ -12,6 +12,8 @@ PREDICTIONS, committed before any run (on paper these are known results).
   WHEEL   best of all 65,536 pairs of jobs: exactly 2.
   SHARES  best over all angles: 2, not more.
   TURN    best over all angles: 2.828, never more; 400,000 played rounds within 0.02 of it; neither side can tell from its own answers what the other was asked.
+Corrected after the first run: the table SIGN had no-yes as agreeing (+1). First output kept as pair_output_first.txt. Questions are numbered so that the
+subtracted pair in the played rounds is (1, 0).
 usage: python3 pair_test.py [picture.png]
 """
 import itertools
@@ -20,7 +22,7 @@ import numpy as np
 from select_test import NO, YES
 from whole_machine_test import G, IN, marks
 
-L = np.array([[0., -1.], [1., 0.]]); ONE = np.eye(2); SIGN = np.array([[1, 1], [1, -1]])
+L = np.array([[0., -1.], [1., 0.]]); ONE = np.eye(2); SIGN = np.array([[1, -1], [-1, 1]])        # agree +1, differ -1
 
 
 def wheel_answers():
@@ -56,7 +58,8 @@ def main():
     print("WHEEL: best score of 65,536 pairs of jobs: %g; above 2: %d" % best_wheel()); print("SHARES: best score over angles: %.4f" % best(False)[0]); print("TURN: best score over angles: %.4f   (2 sqrt 2 = %.4f)" % (best(True)[0], 8 ** .5))
     r = np.random.default_rng(0); qa, qb = (0, np.pi / 4), (-np.pi / 8, np.pi / 8); n = 400000; s, t = r.integers(0, 2, (2, n)); S = 0; own = []
     for x, y in itertools.product((0, 1), repeat=2):
-        k = int(((s == x) & (t == y)).sum()); d = r.choice(4, k, p=chances(qa[x], qb[y], True).ravel()); e = SIGN.ravel()[d].mean(); S += -e if (x, y) == (1, [0, 1][0]) else e; own.append((x, y, round(float((d > 1).mean()), 3)))
+        k = int(((s == x) & (t == y)).sum()); d = r.choice(4, k, p=chances(qa[x], qb[y], True).ravel()); e = SIGN.ravel()[d].mean(); S += -e if (x, y) == (1, 0) else e
+        own.append((x, y, round(float((d > 1).mean()), 3)))
     print("TURN, played 400,000 rounds: score %.3f; first side's share of yes, by (own question, other's question): %s" % (abs(S), own))
 
 

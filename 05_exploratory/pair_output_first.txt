@@ -1,0 +1,4 @@
+WHEEL: best score of 65,536 pairs of jobs: 2; above 2: 0
+SHARES: best score over angles: 2.0000
+TURN: best score over angles: 2.4142   (2 sqrt 2 = 2.8284)
+TURN, played 400,000 rounds: score 0.416; first side's share of yes, by (own question, other's question): [(0, 0, 0.502), (0, 1, 0.5), (1, 0, 0.501), (1, 1, 0.499)]

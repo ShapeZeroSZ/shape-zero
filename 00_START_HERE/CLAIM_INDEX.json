@@ -1466,7 +1466,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 89,
+   "line": 90,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1478,7 +1478,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 94,
+   "line": 95,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1489,7 +1489,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 100,
+   "line": 101,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1502,7 +1502,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 104,
+   "line": 105,
    "section": "What is open",
    "text": "- One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it. A three-step clock run on the whole always holds something still: one key, or one whole three. With one key held, ",
    "numbers": [
@@ -1514,7 +1514,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 107,
+   "line": 108,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1526,7 +1526,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 109,
+   "line": 110,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -6003,6 +6003,93 @@
    "text": "- **Corrected after the first run:** rule numbers were read back to front, so the first picture showed rule 118 and not 110. Results unchanged; first output kept.",
    "numbers": [
     "118"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1660,
+   "section": "Parted partners: the machine is scored (2027-01-01)",
+   "text": "## Parted partners: the machine is scored (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1666,
+   "section": "Parted partners: the machine is scored (2027-01-01)",
+   "text": "Two partners are prepared together, parted, and each is freely asked one of two questions. The score is the one of Clauser, Horne, Shimony and Holt (1969): ordinary machines reach at most 2 (Bell), quantum physics at mos",
+   "numbers": [
+    "1969"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1670,
+   "section": "Parted partners: the machine is scored (2027-01-01)",
+   "text": "| **WHEEL**, the machine as it is, all 65,536 pairs of jobs | 2 | hit |",
+   "numbers": [
+    "65",
+    "536"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1671,
+   "section": "Parted partners: the machine is scored (2027-01-01)",
+   "text": "| **SHARES**, equal split, one page selecting the worker that writes its partner, then each side mixing with plain shares | 2.0000 | hit |",
+   "numbers": [
+    "2.0000"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1672,
+   "section": "Parted partners: the machine is scored (2027-01-01)",
+   "text": "| **TURN**, the same steps with the mixing cos(angle) whole + sin(angle) l | **2.8284**; 400,000 played rounds: 2.829 | hit |",
+   "numbers": [
+    "2.8284",
+    "400",
+    "000",
+    "2.829"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1673,
+   "section": "Parted partners: the machine is scored (2027-01-01)",
+   "text": "| what one side sees of the other's question | nothing: yes half the time whatever was asked (0.499 to 0.502) | hit |",
+   "numbers": [
+    "0.499",
+    "0.502"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1679,
+   "section": "Parted partners: the machine is scored (2027-01-01)",
+   "text": "- **Cost:** n pages held like this need 2^n numbers. The 120 places of the whole machine would need 2^120.",
+   "numbers": [
+    "120"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1680,
+   "section": "Parted partners: the machine is scored (2027-01-01)",
+   "text": "- **Corrected after the first run:** a wrong sign in the scoring table gave 2.4142 for TURN. First output kept (`pair_output_first.txt`).",
+   "numbers": [
+    "2.4142"
    ],
    "status": []
   },
@@ -40512,6 +40599,15 @@
    "docstring": " overlap_check.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"the first three is 1, the second three is 2, and they overlap in every and all directions\". Threes: the three-step clo"
   },
   {
+   "file": "./05_exploratory/pair_test.py",
+   "lines": 74,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " pair_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"set it up and score the machine\". THE SCORE (Clauser, Horne, Shimony, Holt 1969). Two places share something prepared toge"
+  },
+  {
    "file": "./05_exploratory/partners_check.py",
    "lines": 37,
    "banner": false,
@@ -42791,7 +42887,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3346,
-  "scripts": 283
+  "doc_claims": 3354,
+  "scripts": 284
  }
 }
