@@ -3925,6 +3925,18 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1242,
+   "section": "The middle is the focus (2027-01-01)",
+   "text": "## The middle is the focus (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -40414,7 +40426,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3165,
+  "doc_claims": 3166,
   "scripts": 259
  }
 }

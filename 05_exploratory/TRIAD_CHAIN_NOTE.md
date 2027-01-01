@@ -1239,3 +1239,19 @@ The owner: "Every one can change to an inversion too by focusing on what somethi
 
 The last point is a place where 0 and 1 are not interchangeable, and it comes from the rule of difference itself, not from a choice of side.
 
+## The middle is the focus (2027-01-01)
+
+The owner, correcting the two sections on order: "It might be branches, and that was wrong, what's first is what comes last so 2,1,0 would be focusing on how they are different, 2,0,1 on how they are the same, because 0,1,2 is focusing on
+how 0 is 2 things and the middle becomes what focus is and the first and last is the process." **This replaces this side's reading "from the first two, expect the third"**; the counts in `05_exploratory/six_orders_check.py` and
+`05_exploratory/focus_check.py` stand.
+
+| focus (middle) | the two directions of the process | the owner's words |
+|---|---|---|
+| 1 | 0,1,2 and 2,1,0 | how they are different |
+| 0 | 1,0,2 and 2,0,1 | how they are the same |
+| 2 | 0,2,1 and 1,2,0 | not stated under this reading |
+
+- **It fits the arithmetic of difference:** there 0 *is* "no difference" (the same) and 1 *is* "a difference".
+- **"0 is 2 things":** 0 comes about in two ways, both are or both are not. (1 also comes about in two ways: the first is and the second is not, or the reverse.) So from the answer alone one cannot tell which; each answer has two branches behind it.
+- **Branches:** one and the two behind it is a fork, which is a three. Whether the owner means this is not settled.
+
