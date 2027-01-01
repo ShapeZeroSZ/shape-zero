@@ -1,0 +1,5 @@
+1. by routing alone, rules of three questions that can be built: 256 of 256
+2. 40 webs of 40 junctions, 2000 steps each: states used 6 of 6
+   can be run backward to the start exactly: 40 of 40
+   the same signal sent in again takes the same road: 0 of 40
+   two different pasts, then the same signal: it goes a different way: 40 of 40

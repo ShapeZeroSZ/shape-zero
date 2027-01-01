@@ -1320,3 +1320,16 @@ output beside it. Known algebra, checked, not a blind test. The rule in `runs_it
   suffice for universal quantum computing, with added operations; S3 is the smallest of them, and the 4-part keys are not among them. A preprint (arXiv 2601.20956, January 2026; abstract and extracts only seen) reports S3 on a trapped-ion
   machine. The link is through the six arrangements, which are an elementary object; it is not evidence for the construction.
 
+## Deciding where to send it (2027-01-01)
+
+The owner: "I think it would decide where to send it if that makes sense, imagine it to be a human mind." Script: `05_exploratory/routing_check.py`, output beside it. Known logic, checked, not a blind test.
+
+![routing](routing.png)
+
+- **Each arrangement of 0,1,2 is a junction of three roads**, and the six are all the ways there are to send three things on without losing one.
+- **Deciding where to send is enough:** with a signal choosing between two of the six (0,1,2 and 0,2,1), all 256 yes/no rules of three questions can be built. Known: this is the Fredkin gate. Plain 0s and 1s and re-use of a signal are
+  supplied from outside.
+- **A web that is changed by use** (40 junctions, one travelling signal that is itself an arrangement; the rule is this side's): all six states used; it runs backward to its start exactly, 40 of 40; two different pasts send the same later signal
+  different ways, 40 of 40. So it is state-dependent and context-aware in the plain sense of the words.
+- **It remembers but does not learn.** The same signal sent again never took the same road (0 of 40). Nothing strengthens with use and nothing counts as better or worse. Nothing here bears on awareness.
+

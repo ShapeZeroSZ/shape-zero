@@ -1068,7 +1068,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 67,
+   "line": 68,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1080,7 +1080,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 72,
+   "line": 73,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1091,7 +1091,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 78,
+   "line": 79,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1104,7 +1104,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 85,
+   "line": 86,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1116,7 +1116,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 87,
+   "line": 88,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -4154,6 +4154,60 @@
    "numbers": [
     "2601.20956",
     "2026"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1323,
+   "section": "Deciding where to send it (2027-01-01)",
+   "text": "## Deciding where to send it (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1330,
+   "section": "Deciding where to send it (2027-01-01)",
+   "text": "- **Deciding where to send is enough:** with a signal choosing between two of the six (0,1,2 and 0,2,1), all 256 yes/no rules of three questions can be built. Known: this is the Fredkin gate. Plain 0s and 1s and re-use o",
+   "numbers": [
+    "256"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1332,
+   "section": "Deciding where to send it (2027-01-01)",
+   "text": "- **A web that is changed by use** (40 junctions, one travelling signal that is itself an arrangement; the rule is this side's): all six states used; it runs backward to its start exactly, 40 of 40; two different pasts s",
+   "numbers": [
+    "40",
+    "40",
+    "40"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1333,
+   "section": "Deciding where to send it (2027-01-01)",
+   "text": "different ways, 40 of 40. So it is state-dependent and context-aware in the plain sense of the words.",
+   "numbers": [
+    "40"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1334,
+   "section": "Deciding where to send it (2027-01-01)",
+   "text": "- **It remembers but does not learn.** The same signal sent again never took the same road (0 of 40). Nothing strengthens with use and nothing counts as better or worse. Nothing here bears on awareness.",
+   "numbers": [
+    "40"
    ],
    "status": []
   },
@@ -38557,6 +38611,15 @@
    "docstring": " roots_geometry.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"They're 3 things and yet they're 1, so maybe I'm really looking for the square root of 3 but either way I wanted to v"
   },
   {
+   "file": "./05_exploratory/routing_check.py",
+   "lines": 74,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " routing_check.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"I think it would decide where to send it if that makes sense, imagine it to be a human mind\". An arrangement p of 0,1,"
+  },
+  {
    "file": "./05_exploratory/runs_itself_test.py",
    "lines": 72,
    "banner": false,
@@ -40674,7 +40737,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3184,
-  "scripts": 262
+  "doc_claims": 3189,
+  "scripts": 263
  }
 }
