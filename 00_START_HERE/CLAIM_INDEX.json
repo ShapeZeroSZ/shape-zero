@@ -1355,7 +1355,19 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 79,
+   "line": 73,
+   "section": "What stands",
+   "text": "| Run backward once, last to first, every working page is blank again and the kept answer stays; the pages can be used again | the owner's \"returns at the end\", matched on this side to a known method (Bennett 1973); pred",
+   "numbers": [
+    "1973"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 80,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1367,7 +1379,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 84,
+   "line": 85,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1378,7 +1390,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 90,
+   "line": 91,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1391,7 +1403,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 94,
+   "line": 95,
    "section": "What is open",
    "text": "- One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it. A three-step clock run on the whole always holds something still: one key, or one whole three. With one key held, ",
    "numbers": [
@@ -1403,7 +1415,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 97,
+   "line": 98,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1415,7 +1427,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 99,
+   "line": 100,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -4953,6 +4965,92 @@
    "numbers": [
     "12",
     "12"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1473,
+   "section": "Everything backward once (2027-01-01)",
+   "text": "## Everything backward once (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1475,
+   "section": "Everything backward once (2027-01-01)",
+   "text": "The owner: \"run everything backward once and see if the pages clear.\" Script, with predictions committed first (7af0a45): `05_exploratory/return_test.py`, output beside it. The method is known (Bennett 1973).",
+   "numbers": [
+    "1973"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1479,
+   "section": "Everything backward once (2027-01-01)",
+   "text": "| after the work | 3,538 of 13,200 pages written, the rest blank | none made |",
+   "numbers": [
+    "538",
+    "13",
+    "200"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1480,
+   "section": "Everything backward once (2027-01-01)",
+   "text": "| **RETURN** | 0 pages left written; the kept answer still right; 422,520 workers sent, all home | hit |",
+   "numbers": [
+    "422",
+    "520"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1481,
+   "section": "Everything backward once (2027-01-01)",
+   "text": "| **AGAIN**, ten different starts on the same pages | right and clear, 10 of 10 | hit |",
+   "numbers": [
+    "10",
+    "10"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1482,
+   "section": "Everything backward once (2027-01-01)",
+   "text": "| **ORDER**, first written undone first | 1,789 pages not blank | hit (does not clear) |",
+   "numbers": [
+    "789"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1483,
+   "section": "Everything backward once (2027-01-01)",
+   "text": "| **TOUCHED**, one page altered before the return, 20 tries | 2 to 4 pages not blank, all else clear | hit (at most 4) |",
+   "numbers": [
+    "20"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1485,
+   "section": "Everything backward once (2027-01-01)",
+   "text": "- **Blank pages are no longer used up by the working, only by what is kept:** 120 for each answer.",
+   "numbers": [
+    "120"
    ],
    "status": []
   },
@@ -39453,6 +39551,15 @@
    "docstring": " reactive_check.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"I don't think it stops, maybe it does with the inversion but I'd guess it's a reactive computer ... a context aware s"
   },
   {
+   "file": "./05_exploratory/return_test.py",
+   "lines": 66,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " return_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"run everything backward once and see if the pages clear\". The machine of select_test.py (the six only; written pages pic"
+  },
+  {
    "file": "./05_exploratory/room_check.py",
    "lines": 66,
    "banner": false,
@@ -41660,7 +41767,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3258,
-  "scripts": 274
+  "doc_claims": 3267,
+  "scripts": 275
  }
 }

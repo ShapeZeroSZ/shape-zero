@@ -1470,3 +1470,21 @@ A worker waits on one of three roads, the 0 on the other two. A written page is 
 
 **Kept as the owner's imagery, not as evidence:** the helper, the one who goes out once and returns, the twelve. Checked facts beside it: two interlocked triangles have 12 corner points (6 tips, 6 crossings); the icosahedron, whose turnings are the sixty of the previous section, has 12 corners round a centre that no turning moves. This side went looking for these after the image was given.
 
+## Everything backward once (2027-01-01)
+
+The owner: "run everything backward once and see if the pages clear." Script, with predictions committed first (7af0a45): `05_exploratory/return_test.py`, output beside it. The method is known (Bennett 1973).
+
+| | result | prediction |
+|---|---|---|
+| after the work | 3,538 of 13,200 pages written, the rest blank | none made |
+| **RETURN** | 0 pages left written; the kept answer still right; 422,520 workers sent, all home | hit |
+| **AGAIN**, ten different starts on the same pages | right and clear, 10 of 10 | hit |
+| **ORDER**, first written undone first | 1,789 pages not blank | hit (does not clear) |
+| **TOUCHED**, one page altered before the return, 20 tries | 2 to 4 pages not blank, all else clear | hit (at most 4) |
+
+- **Blank pages are no longer used up by the working, only by what is kept:** 120 for each answer.
+- **The return must go last to first.** Backward here means the same workers, in the opposite order, each turning the other way.
+- **Still from outside:** the timetable, including when to turn round.
+
+The owner on method: "I bring religion in because if it's true as it says, the math will work." Recorded as the owner's reason. This side's reservation: the mathematics holds whether or not the reading given to it does, so a hit here does not count for the reading, and a miss would not count against it.
+
