@@ -4070,6 +4070,94 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1301,
+   "section": "A reactive computer (2027-01-01)",
+   "text": "## A reactive computer (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1310,
+   "section": "A reactive computer (2027-01-01)",
+   "text": "| 20 random starts, 1000 steps | SIX | KEYS (4 parts) |",
+   "numbers": [
+    "20",
+    "1000"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1312,
+   "section": "A reactive computer (2027-01-01)",
+   "text": "| number of pieces kept | 20 of 20 | 20 of 20 |",
+   "numbers": [
+    "20",
+    "20",
+    "20",
+    "20"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1313,
+   "section": "A reactive computer (2027-01-01)",
+   "text": "| runs backward to its start exactly | 20 of 20 | 20 of 20 |",
+   "numbers": [
+    "20",
+    "20",
+    "20",
+    "20"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1314,
+   "section": "A reactive computer (2027-01-01)",
+   "text": "| meetings that change a piece | 73% | 49%, and only its direction |",
+   "numbers": [
+    "73",
+    "49"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1319,
+   "section": "A reactive computer (2027-01-01)",
+   "text": "- **Known neighbour:** passing with this kind of turn is how *non-Abelian anyons* of the group of six arrangements (S3) behave. Mochon (Phys. Rev. A 69, 032306, 2004; arXiv quant-ph/0306063) shows groups that are solvabl",
+   "numbers": [
+    "69",
+    "032306",
+    "2004",
+    "0306063"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1320,
+   "section": "A reactive computer (2027-01-01)",
+   "text": "suffice for universal quantum computing, with added operations; S3 is the smallest of them, and the 4-part keys are not among them. A preprint (arXiv 2601.20956, January 2026; abstract and extracts only seen) reports S3 ",
+   "numbers": [
+    "2601.20956",
+    "2026"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -38433,6 +38521,15 @@
    "docstring": " overlap_check.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"the first three is 1, the second three is 2, and they overlap in every and all directions\". Threes: the three-step clo"
   },
   {
+   "file": "./05_exploratory/reactive_check.py",
+   "lines": 59,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " reactive_check.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"I don't think it stops, maybe it does with the inversion but I'd guess it's a reactive computer ... a context aware s"
+  },
+  {
    "file": "./05_exploratory/room_check.py",
    "lines": 66,
    "banner": false,
@@ -40577,7 +40674,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3177,
-  "scripts": 261
+  "doc_claims": 3184,
+  "scripts": 262
  }
 }

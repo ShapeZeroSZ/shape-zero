@@ -1,0 +1,6 @@
+SIX   20 starts, 1000 steps: number of pieces kept 20 of 20; runs backward to its start exactly 20 of 20; meetings that changed a piece: 73%
+      kinds a piece stays within, whatever it meets: [2, 3]
+      reactions to reactions, results that are not quiet at depth 1 to 6: [2, 2, 2, 2, 2, 2]
+KEYS  20 starts, 1000 steps: number of pieces kept 20 of 20; runs backward to its start exactly 20 of 20; meetings that changed a piece: 49%
+      kinds a piece stays within, whatever it meets: [1, 2, 2, 2]
+      reactions to reactions, results that are not quiet at depth 1 to 6: [1, 0, 0, 0, 0, 0]

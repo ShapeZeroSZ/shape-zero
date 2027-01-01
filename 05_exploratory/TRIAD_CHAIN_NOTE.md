@@ -1298,3 +1298,25 @@ The owner: "All six matter as they all are perspectives." Predictions, result an
 
 With the six arrangements as states and each pair of neighbours making the next, it keeps going from every start and all six matter (hits). It is less ordered than marked (miss) and makes no lasting pieces (miss), so it does not compute unaided.
 
+## A reactive computer (2027-01-01)
+
+The owner: "I don't think it stops, maybe it does with the inversion but I'd guess it's a reactive computer if that makes any sense. I imagined it as a context aware state dependent system." Script: `05_exploratory/reactive_check.py`,
+output beside it. Known algebra, checked, not a blind test. The rule in `runs_itself_test.py` ignored a place's own state, which this asks for.
+
+![reactive](reactive.png)
+
+**Rule (this side's choice):** pieces move; when two meet they pass, and the one from the left becomes (the other's inversion) then itself then (the other). The inversion is what gives an edge: a quiet place turns nothing and is not turned.
+
+| 20 random starts, 1000 steps | SIX | KEYS (4 parts) |
+|---|---|---|
+| number of pieces kept | 20 of 20 | 20 of 20 |
+| runs backward to its start exactly | 20 of 20 | 20 of 20 |
+| meetings that change a piece | 73% | 49%, and only its direction |
+| reactions to reactions stay alive (depth 1 to 6) | 2 each time, for ever | 1, then nothing |
+
+- **The lasting pieces missed before are here**, and a piece stays within its kind (the three swaps, or the two rotations) while which one it is changes with what it meets.
+- **Not shown:** that this row of pieces computes everything by itself. In this rule the piece from the right never changes, and all move at one speed.
+- **Known neighbour:** passing with this kind of turn is how *non-Abelian anyons* of the group of six arrangements (S3) behave. Mochon (Phys. Rev. A 69, 032306, 2004; arXiv quant-ph/0306063) shows groups that are solvable but not nilpotent
+  suffice for universal quantum computing, with added operations; S3 is the smallest of them, and the 4-part keys are not among them. A preprint (arXiv 2601.20956, January 2026; abstract and extracts only seen) reports S3 on a trapped-ion
+  machine. The link is through the six arrangements, which are an elementary object; it is not evidence for the construction.
+
