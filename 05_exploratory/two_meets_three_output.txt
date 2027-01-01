@@ -1,0 +1,6 @@
+doubling, plain                    sizes multiply exactly, worst miss 4e-16;  independent turnings that keep it: 14
+A: 3 x 3 tables                    sizes multiply exactly, worst miss 7e-16;  independent turnings that keep it: 8
+clock holding one key: three steps bring all back True; keeps every product True; holds still 1 of 7;  turnings of the doubling numbers that keep it: 8
+   B: doubling + inversion + this clock: sizes multiply, worst miss 7e-16;  independent turnings that keep it: 14
+clock holding a whole three: three steps bring all back True; keeps every product True; holds still 3 of 7;  turnings of the doubling numbers that keep it: 4
+   B: doubling + inversion + this clock: sizes multiply, worst miss 6e-16;  independent turnings that keep it: 8

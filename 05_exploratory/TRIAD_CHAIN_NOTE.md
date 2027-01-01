@@ -1370,3 +1370,23 @@ is enough. It causes both the order and the noise and it should compute them bot
 
 Asked for by the owner. Proof, credit and machine check: `ROOT_TWO_PROOF.md`, `05_exploratory/root_two_proof.py`. The stretch past 8 is exactly √2 for each doubling, at every size. It was already known (Biss, Christensen, Dugger, Isaksen, 2009).
 
+## Where √2 meets √3 (2027-01-01)
+
+The owner: "It might need the square of 2 equals the square of 3", then: "Root I'm sorry, square root." Script: `05_exploratory/two_meets_three.py`, output beside it. Known algebra (Okubo 1978; Petersson; Elduque), checked.
+
+As numbers √2 is not √3, and 2² is not 3². What does meet is the two *systems*, at 8 = 2 × 2 × 2 = 3 × 3 − 1:
+
+| eight, made by | sizes multiply exactly | independent turnings that keep it |
+|---|---|---|
+| doubling three times | yes | 14 |
+| 3 × 3 tables with the plain part taken out (Okubo's product, which has √3 in it) | yes | 8 |
+| the doubling eight + the inversion + a three-step clock holding one key | yes | 14 |
+| the doubling eight + the inversion + a three-step clock holding a whole three | yes | **8** |
+
+- **The last line is the second line in other clothes.** Checked here: same size rule, same number of turnings. That they are the same system is a known theorem, not proved here.
+- **The ingredients are the owner's:** doubling, inversion, a three-step clock in every combination. That a clock should be run on the whole at once was not said by the owner and is added here.
+- **This side's first try (holding one key) did not match,** and is kept in the table.
+- **On the open question of the held direction:** a three-step clock of the whole always holds something still, one key or one three. Holding one key leaves 8 of the 14 turnings, the symmetry physics uses for colour (su(3), known). Which key is not picked.
+
+It is a fact about these numbers and not evidence about the world.
+
