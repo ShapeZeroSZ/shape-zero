@@ -1255,3 +1255,17 @@ how 0 is 2 things and the middle becomes what focus is and the first and last is
 - **"0 is 2 things":** 0 comes about in two ways, both are or both are not. (1 also comes about in two ways: the first is and the second is not, or the reverse.) So from the answer alone one cannot tell which; each answer has two branches behind it.
 - **Branches:** one and the two behind it is a fork, which is a three. Whether the owner means this is not settled.
 
+**Put more simply by the owner (2027-01-01).** Each order is a question with its answer in the middle: how is the first the last?
+
+| order | question | answer, in the owner's words |
+|---|---|---|
+| 0,1,2 | how 0 is 2 | "the answer is that 0 is 1" |
+| 2,1,0 | how 2 is 0 | "they don't go together and I'm looking at how they differ" |
+| 1,0,2 | how 1 is 2 | "1 is 0 (a 1 all alone with nothing else)" |
+| 2,0,1 | how 2 is 1 | "0 is 1 (zero is something as a reference or absence even if it's nothing)" |
+| 0,2,1 | how 0 is 1 | not given; by the pattern, 2, the difference |
+| 1,2,0 | how 1 is 0 | not given; by the pattern, 2, the difference |
+
+**What the algebra says.** With 0, 1, 2 as the three keys of a clock, the middle one is exactly what carries the first to the last, in all six orders (up to direction; `05_exploratory/six_orders_check.py` has the directions). With 0, 1, 2
+taken as plain numbers this is not so. By the pattern of the others the answer to 2,0,1 would be "2 is 0"; the owner says "0 is 1", so either the pattern is not meant strictly or that one is different.
+
