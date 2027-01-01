@@ -2013,3 +2013,43 @@ The owner, after the check-in:
   J1 comes first: the construction's tables against the model's, at 2, 4, 8 and 16 parts. Nothing runs until its predictions are committed.
 - **Model documents:** none changed. A pointer to this folder in the start-here directory map waits for the owner's word, as the check-in said.
 - **The folder's front page:** `README.md`.
+
+## J1: the same tower, table against table (2027-01-01)
+
+Asked "Want me to start the connecting tests with J1 (your tables against the model's), add the one-line pointer to this folder in the start-here directory
+map, and open a pull request to bring this branch into main?", the owner said: "Yes please". Predictions were committed before any run (01d6feb). Script
+`same_tower_check.py`, output `same_tower_check_output.txt`.
+
+**What was compared.** The construction's multiplication (`triad_chain_checks.py`, the rule every script here uses) against the model's own tables, read and
+not changed:
+- the D4 rung's quaternions (`04_scripts/rungs/z1_d4_rung.py`);
+- the D8 analysis's octonions (`04_scripts/session/d8_passivity_targets.py`);
+- the D16 spectrum's 16-part algebra, with its 2-, 4- and 8-part levels (`04_scripts/session/d16_spectrum_v2.py`).
+
+A relabelling sends each unit to plus or minus another. It works if every product goes to the same product.
+
+| | predicted | found |
+|---|---|---|
+| 2 parts, against the model's cd(1) | identical as written; 2 relabellings work | the same. **Hit** |
+| 4 parts, against the D4 rung | identical as written (i, j, k with ij = k); 24 work, by the search and of all 48 | the same; identical to cd(2) too. **Hit** |
+| 8 parts, against the D8 analysis | not identical as written; 1344 work, by the search and of all 645,120: 168 orders that keep the lines, 8 signs each | the same; identical to cd(3). **Hit** |
+| 16 parts, against the D16 spectrum's cd(4) | identical as written; 2688 work | the same. **Hit** |
+| the model's own tables | the D4 rung's = cd(2); the D8 analysis's joined to cd(3) by 1344 | the same. **Hit** |
+| controls: one sign turned; a pair turned; the doubling without the mirror, at 4, 8 and 16 parts | none work | none; without the mirror, 4 parts is commutative. **Hit** |
+
+- **All hit.** They were worked out on paper from known results, so the hits check the code and the bookkeeping, not nature.
+- **The dictionary** from the construction's labels to the D8 analysis's: e1 → e1, e2 → e2, e3 → e4, e4 → e3, e5 → e7, e6 → e5, e7 → −e6.
+  - It carries the construction's 7 lines onto the D8 analysis's 7 lines, orientation included.
+  - It is one of the 1344 that work; any of them would do.
+- **What it means.** The construction's doubling and the model's ladder are one tower at 2, 4, 8 and 16 parts:
+  - the model's D16 code is the construction's rule, term for term, with the units in the same order;
+  - the D4 rung's quaternions are the construction's, as written;
+  - the D8 analysis uses other labels for the same octonions, and the dictionary above joins them.
+- **Without the mirror,** the conjugation in the doubling, the tower is not the model's: at 4 parts it is already commutative.
+- **Known.** The counts are known automorphism counts:
+  - 24 for the quaternion group;
+  - 1344 for an octonion table (the 480 tables are one family under relabelling);
+  - 2688 for the 16-part algebra, from its automorphisms G2 × S3 (R. B. Brown 1967, as this side recalls it; not re-read for this test).
+- **What J1 does not do.** It joins tables, not physics. It is the ground for J2 to J7, which read one side in the other's labels.
+- **The pointer.** At the same word, one row was added to the directory map in `00_START_HERE/README.md` §4, pointing here as the base, not yet joined.
+  It is the first change to a model document in this phase, and the only one.

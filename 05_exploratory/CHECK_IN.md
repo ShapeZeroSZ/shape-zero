@@ -85,6 +85,7 @@ The full list is the table "What stands" in `THE_CONSTRUCTION.md`.
 - **Before d371e50 nothing was committed first.** The first day's note says so in its header, and the expected answers of `crossover_test.py` were written in the script but not committed separately.
 - **Added 2027-01-01, after this check-in.** Two more tests had their predictions committed first: 878b9f8, the D8 rung's second generator (14 of 14 hit),
   and d553222, the bound reached in Wu and Duan's own box (all hit; `FOUR_DOUBLE_WHEELS_HANDOFF.md` §5). `record_check.py` now counts 25.
+- **Added 2027-01-01.** And 01d6feb, J1 of `JOINING.md`: the construction's tables against the model's (all hit). `record_check.py` counts 26.
 
 ## Corrections kept in place
 
@@ -117,6 +118,8 @@ The full list is the table "What stands" in `THE_CONSTRUCTION.md`.
 ## The repository
 
 - **This folder is not linked from anywhere.** It is named nowhere outside itself except in the claim index, which picks up every document. The start-here documents do not mention it, and adding a pointer would change model documents, so it waits for the owner.
+  - Added 2027-01-01: the owner said yes ("Yes please"). The pointer is now a row in the directory map of `00_START_HERE/README.md` §4, and
+    `record_check.py` reports that file as changed outside this folder.
 - **Main is behind.** Before this check-in's own commit, this branch held 151 commits that main does not have, and main does not have this folder.
   - 11 of the 151 are model work from 2026-10-02 to 2026-11-13, among them Phase 2.1 answered by target (`04_scripts/session/d8_passivity_targets.py`) and the u(3) benchmark read at t = 300.
   - Main's last commit is from 2026-10-01.

@@ -1113,7 +1113,18 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 112,
+   "line": 88,
+   "section": "The 23 tests with predictions committed first",
+   "text": "- **Added 2027-01-01.** And 01d6feb, J1 of `JOINING.md`: the construction's tables against the model's (all hit). `record_check.py` counts 26.",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 113,
    "section": "What this check does not cover",
    "text": "- One place says a bound was \"shown here to be reached\": Wu and Duan (2008) proved the bound for several machines asked at once and left open whether it can be reached.",
    "numbers": [
@@ -1126,7 +1137,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 113,
+   "line": 114,
    "section": "What this check does not cover",
    "text": "- Two web searches on 2027-01-01 found no later paper settling it, either way. It is not claimed as new until the literature has been properly checked.",
    "numbers": [
@@ -1138,7 +1149,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 114,
+   "line": 115,
    "section": "What this check does not cover",
    "text": "- Added 2027-01-01: a third search, an extended one, found nothing either. `bound_reached_check.py` then checked the construction in Wu and Duan's own",
    "numbers": [
@@ -1150,7 +1161,19 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 120,
+   "line": 121,
+   "section": "The repository",
+   "text": "- Added 2027-01-01: the owner said yes (\"Yes please\"). The pointer is now a row in the directory map of `00_START_HERE/README.md` \u00a74, and",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 123,
    "section": "The repository",
    "text": "- **Main is behind.** Before this check-in's own commit, this branch held 151 commits that main does not have, and main does not have this folder.",
    "numbers": [
@@ -1160,7 +1183,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 121,
+   "line": 124,
    "section": "The repository",
    "text": "- 11 of the 151 are model work from 2026-10-02 to 2026-11-13, among them Phase 2.1 answered by target (`04_scripts/session/d8_passivity_targets.py`) and the u(3) benchmark read at t = 300.",
    "numbers": [
@@ -1179,7 +1202,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 122,
+   "line": 125,
    "section": "The repository",
    "text": "- Main's last commit is from 2026-10-01.",
    "numbers": [
@@ -1190,7 +1213,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 127,
+   "line": 130,
    "section": "Turning it toward the repository (proposed, not run)",
    "text": "The owner (2027-01-01): \"Let's turn it towards the repo for testing. Finding hidden things quickly isn't my goal.\"",
    "numbers": [
@@ -2179,6 +2202,20 @@
    "file": "./05_exploratory/JOINING.md",
    "line": 36,
    "section": "Where they already meet (tested)",
+   "text": "| the construction's tables at 2, 4, 8 and 16 parts (added 2027-01-01) | the model's tables as coded: the D4 rung, the D8 analysis, the D16 spectrum | `same_tower_check.py` (J1), predictions first (01d6feb) | **one tower",
+   "numbers": [
+    "16",
+    "2027",
+    "01",
+    "01",
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 37,
+   "section": "Where they already meet (tested)",
    "text": "| one key held, and moves by two other keys | the model's J-compatible turnings at D8, u(4) | `two_key_moves_check.py`, with the model's `04_scripts/session/d8_passivity_targets.py` | the same 16-dimensional space. Known",
    "numbers": [
     "16"
@@ -2189,7 +2226,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 37,
+   "line": 38,
    "section": "Where they already meet (tested)",
    "text": "| a J that holds no single key | the open question: can J-compatibility be derived, or weakened to admit the D8 rung's second generator? | `second_generator_test.py`, predictions first | 14 of 14 hit: such a J admits bot",
    "numbers": [
@@ -2202,7 +2239,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 49,
+   "line": 50,
    "section": "Ready to write",
    "text": "- *Claim.* The construction's algebras at 2, 4, 8 and 16 parts are the model's \u2102, \u210d, octonions and D16, as the model codes them:",
    "numbers": [
@@ -2212,7 +2249,18 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 61,
+   "line": 60,
+   "section": "Ready to write",
+   "text": "- *Result, 2027-01-01.* Run: all predictions hit. See the table \"Where they already meet\" above and `TRIAD_CHAIN_NOTE.md`, \"J1: the same tower, table",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 64,
    "section": "Ready to write",
    "text": "- *Claim.* The owner predicted \u221a2 for each doubling past 8. It was proved (`ROOT_TWO_PROOF.md`; known, Biss, Christensen, Dugger and Isaksen 2009). That",
    "numbers": [
@@ -2224,7 +2272,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 62,
+   "line": 65,
    "section": "Ready to write",
    "text": "\u221a2 is the ceiling of the model's D16 distortion: \u03c3_max sampled 1.128 to 1.411 (`03_current/C1S2.md` \u00a75b; `03_current/LADDER_TWO.md` \u00a74).",
    "numbers": [
@@ -2237,7 +2285,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 68,
+   "line": 71,
    "section": "Ready to write",
    "text": "- \u03c3_max = \u221a2 to 1e-12 at the extremal elements, and no start goes above it.",
    "numbers": [
@@ -2247,7 +2295,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 69,
+   "line": 72,
    "section": "Ready to write",
    "text": "- The model's sampled 1.411 lies below \u221a2.",
    "numbers": [
@@ -2259,7 +2307,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 71,
+   "line": 74,
    "section": "Ready to write",
    "text": "identity there (`03_current/INPUT_LEDGER.md` \u00a75), with \u03c3\u00b2 from 0.086 to 1.914 on the orbit directions in its sample.",
    "numbers": [
@@ -2270,7 +2318,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 96,
+   "line": 99,
    "section": "Ready to write",
    "text": "D4 rung: orthogonal \u03c0/2 pulses, whose ordering splitting converges to exactly 90\u00b0 (89.9992\u00b0 at \u03ba = 0.1; `01_source/shape_zero_zero_ladder.md`;",
    "numbers": [
@@ -2281,7 +2329,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 101,
+   "line": 104,
    "section": "Ready to write",
    "text": "- A before B against B before A: 90\u00b0 apart, as the rung.",
    "numbers": [
@@ -2291,7 +2339,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 112,
+   "line": 115,
    "section": "Need one definition first",
    "text": "plane (C10). There are 48 proper role colourings, 3 to 1 onto the 16 valid orientations of 128 (`00_START_HERE/PROVENANCE.md` \u00a76aa, classical). The",
    "numbers": [
@@ -2303,7 +2351,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 117,
+   "line": 120,
    "section": "Need one definition first",
    "text": "- *Pass.* The 48 come out 3 to 1 onto the 16.",
    "numbers": [
@@ -2315,7 +2363,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 127,
+   "line": 130,
    "section": "Need one definition first",
    "text": "- *Pass.* At least 99 in a hundred of its energy in the marked part.",
    "numbers": [
@@ -2327,11 +2375,34 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 139,
+   "line": 142,
    "section": "Need one definition first",
    "text": "- *Known.* The mathematics is known (Gleason 1957 for three or more parts). Whether the model meets its conditions is not.",
    "numbers": [
     "1957"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 167,
+   "section": "Order and rules",
+   "text": "- **Added 2027-01-01.** J1 has been run: all hit. Next, as planned: J2, J4 and J5.",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 174,
+   "section": "Order and rules",
+   "text": "- Added 2027-01-01: one exception, at the owner's word (\"Yes please\"): a row in the directory map of `00_START_HERE/README.md` \u00a74 that points to",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
    ],
    "status": []
   },
@@ -8911,6 +8982,136 @@
    "text": "J1 comes first: the construction's tables against the model's, at 2, 4, 8 and 16 parts. Nothing runs until its predictions are committed.",
    "numbers": [
     "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2017,
+   "section": "J1: the same tower, table against table (2027-01-01)",
+   "text": "## J1: the same tower, table against table (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2027,
+   "section": "J1: the same tower, table against table (2027-01-01)",
+   "text": "- the D16 spectrum's 16-part algebra, with its 2-, 4- and 8-part levels (`04_scripts/session/d16_spectrum_v2.py`).",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2034,
+   "section": "J1: the same tower, table against table (2027-01-01)",
+   "text": "| 4 parts, against the D4 rung | identical as written (i, j, k with ij = k); 24 work, by the search and of all 48 | the same; identical to cd(2) too. **Hit** |",
+   "numbers": [
+    "24",
+    "48"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2035,
+   "section": "J1: the same tower, table against table (2027-01-01)",
+   "text": "| 8 parts, against the D8 analysis | not identical as written; 1344 work, by the search and of all 645,120: 168 orders that keep the lines, 8 signs each | the same; identical to cd(3). **Hit** |",
+   "numbers": [
+    "1344",
+    "645",
+    "120",
+    "168"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2036,
+   "section": "J1: the same tower, table against table (2027-01-01)",
+   "text": "| 16 parts, against the D16 spectrum's cd(4) | identical as written; 2688 work | the same. **Hit** |",
+   "numbers": [
+    "16",
+    "2688"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2037,
+   "section": "J1: the same tower, table against table (2027-01-01)",
+   "text": "| the model's own tables | the D4 rung's = cd(2); the D8 analysis's joined to cd(3) by 1344 | the same. **Hit** |",
+   "numbers": [
+    "1344"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2038,
+   "section": "J1: the same tower, table against table (2027-01-01)",
+   "text": "| controls: one sign turned; a pair turned; the doubling without the mirror, at 4, 8 and 16 parts | none work | none; without the mirror, 4 parts is commutative. **Hit** |",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2043,
+   "section": "J1: the same tower, table against table (2027-01-01)",
+   "text": "- It is one of the 1344 that work; any of them would do.",
+   "numbers": [
+    "1344"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2044,
+   "section": "J1: the same tower, table against table (2027-01-01)",
+   "text": "- **What it means.** The construction's doubling and the model's ladder are one tower at 2, 4, 8 and 16 parts:",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2050,
+   "section": "J1: the same tower, table against table (2027-01-01)",
+   "text": "- 24 for the quaternion group;",
+   "numbers": [
+    "24"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2051,
+   "section": "J1: the same tower, table against table (2027-01-01)",
+   "text": "- 1344 for an octonion table (the 480 tables are one family under relabelling);",
+   "numbers": [
+    "1344",
+    "480"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2052,
+   "section": "J1: the same tower, table against table (2027-01-01)",
+   "text": "- 2688 for the 16-part algebra, from its automorphisms G2 \u00d7 S3 (R. B. Brown 1967, as this side recalls it; not re-read for this test).",
+   "numbers": [
+    "2688",
+    "16",
+    "1967"
    ],
    "status": []
   },
@@ -32120,7 +32321,19 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 118,
+   "line": 109,
+   "section": "4. Directory map",
+   "text": "| `05_exploratory/` | **the base**, the owner's word for the foundation of the model: 0, 1 and 2, the construction and the machine. **Not yet joined**: no model result depends on it. (Not the \"base\" of \u00a79, the arena unde",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./00_START_HERE/README.md",
+   "line": 119,
    "section": "5. What is established",
    "text": "**false** in two dimensions. H\u00e9non\u2013Heiles at E = 0.155 gives spectral",
    "numbers": [
@@ -32130,7 +32343,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 119,
+   "line": 120,
    "section": "5. What is established",
    "text": "concentration 0.41 with 196 peaks at one section point and 0.998 with 7 peaks",
    "numbers": [
@@ -32142,7 +32355,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 126,
+   "line": 127,
    "section": "5. What is established",
    "text": "degrees of freedom (q \u2265 3). [2026-11-12: status made explicit, matching",
    "numbers": [
@@ -32156,7 +32369,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 129,
+   "line": 130,
    "section": "5. What is established",
    "text": "(measured growth ratio 1.618), and Greene residues fall **403,000\u00d7** from",
    "numbers": [
@@ -32168,7 +32381,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 130,
+   "line": 131,
    "section": "5. What is established",
    "text": "q = 2 to q = 21 \u2014 faster than exponential. Calibrated: K_c descends to 1.035",
    "numbers": [
@@ -32179,7 +32392,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 137,
+   "line": 138,
    "section": "5. What is established",
    "text": "= dim \u2102P\u00b2; residuals 10\u207b\u00b9\u2075. [**Corrected 2026-11-12:** formerly labelled \"colour and isospin are transverse halves\". The particle labels are withdrawn. In the Standard Model, weak isospin SU(2) is not a subgroup of colou",
    "numbers": [
@@ -32194,7 +32407,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 142,
+   "line": 143,
    "section": "5. What is established",
    "text": "block. u(3) is dynamically measured: ordering splitting 65.12\u00b0 against 64.97\u00b0",
    "numbers": [
@@ -32205,7 +32418,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 143,
+   "line": 144,
    "section": "5. What is established",
    "text": "predicted, Abelian control 0.0169\u00b0. [**CORRECTED 2026-11-12:** read at t = 180, before the packet had cleared the second segment; at t = 300 the script gives splitting **65.11\u00b0** (65.1124\u00b0) against 64.9712\u00b0 predicted, Ab",
    "numbers": [
@@ -32224,7 +32437,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 149,
+   "line": 150,
    "section": "6. What is superseded \u2014 READ BEFORE TRUSTING ANY DOCUMENT",
    "text": "| `02_synthesis/C1S_SYNTHESIS.md` **\u00a714** | titled *\"the ladder cannot be Lorentzian\"* \u2014 **overturned** by `03_current/C1S2.md` \u00a71 |",
    "numbers": [
@@ -32234,7 +32447,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 162,
+   "line": 163,
    "section": "7. Prior literature \u2014 attribution",
    "text": "| Der = g\u2082 at every Cayley\u2013Dickson level | Schafer 1954 |",
    "numbers": [
@@ -32244,7 +32457,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 163,
+   "line": 164,
    "section": "7. Prior literature \u2014 attribution",
    "text": "| fourfold eigenspace multiplicity, [4,8,4] | Biss\u2013Christensen\u2013Dugger\u2013Isaksen 2009 |",
    "numbers": [
@@ -32254,7 +32467,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 164,
+   "line": 165,
    "section": "7. Prior literature \u2014 attribution",
    "text": "| sedenion zero-divisor condition | Moreno 1998 |",
    "numbers": [
@@ -32264,7 +32477,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 166,
+   "line": 167,
    "section": "7. Prior literature \u2014 attribution",
    "text": "| det L_x closed form | Koebisu, arXiv:2512.13002 |",
    "numbers": [
@@ -32274,7 +32487,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 167,
+   "line": 168,
    "section": "7. Prior literature \u2014 attribution",
    "text": "| sin\u00b2\u03b8_W = 3/8 | Georgi\u2013Glashow 1974 (tree-level GUT value) |",
    "numbers": [
@@ -32285,7 +32498,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 168,
+   "line": 169,
    "section": "7. Prior literature \u2014 attribution",
    "text": "| octonions \u2192 su(3), Standard Model algebra dimensions | G\u00fcnaydin\u2013G\u00fcrsey 1973; Dixon; Furey |",
    "numbers": [
@@ -32295,7 +32508,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 180,
+   "line": 181,
    "section": "8. Process rules, learned the hard way",
    "text": "the FFT-peak frequency estimator at 0.4985 relative error.",
    "numbers": [
@@ -32305,7 +32518,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 196,
+   "line": 197,
    "section": "9. What is open",
    "text": "[**ANSWERED \u2014 status corrected 2026-11-13.** Phase 2.1 is answered, and the answer",
    "numbers": [
@@ -32316,7 +32529,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 201,
+   "line": 202,
    "section": "9. What is open",
    "text": "| u(n) at the D8 node size, u(4) | **met**, only with J-compatibility imposed (passivity alone gives all symmetric 8\u00d78 matrices, dimension 36; with J, 16) |",
    "numbers": [
@@ -32329,7 +32542,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 202,
+   "line": 203,
    "section": "9. What is open",
    "text": "| u(1) \u2295 u(3) after selecting a unit | **met** (dimension 10 = 1 + 9) |",
    "numbers": [
@@ -32339,7 +32552,7 @@
   },
   {
    "file": "./00_START_HERE/README.md",
-   "line": 218,
+   "line": 219,
    "section": "10. What is closed, negatively",
    "text": "- **Nekhoroshev** \u2014 practically inaccessible. A GPU run of ~4,455 s per family",
    "numbers": [
@@ -43627,6 +43840,15 @@
    "docstring": " runs_itself_test.py -- EXPLORATORY, not part of the model. Does the system run by itself, each answer choosing the next? Marks: RUNS_ITSELF_PREDICTIONS.md, committed before any run. The owner (2027-0"
   },
   {
+   "file": "./05_exploratory/same_tower_check.py",
+   "lines": 169,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 4,
+   "docstring": " same_tower_check.py -- part of the base, not yet joined to the model. J1 of JOINING.md: the same tower, table against table. Asked \"Want me to start the connecting tests with J1 (your tables against "
+  },
+  {
    "file": "./05_exploratory/scale_check.py",
    "lines": 73,
    "banner": false,
@@ -45870,7 +46092,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3590,
-  "scripts": 302
+  "doc_claims": 3609,
+  "scripts": 303
  }
 }

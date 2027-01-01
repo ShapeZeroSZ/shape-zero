@@ -33,6 +33,7 @@ otherwise.
 | the construction | the model | test | result |
 |---|---|---|---|
 | doubling by the rule (p + qℓ)(r + sℓ) = (pr − s\*q) + (sp + qr\*)ℓ | the ladder's rungs D1, D2, D4, D8, and D16 where composition fails | same rule, written separately on each side | the same tower in outline; not yet checked table against table (J1) |
+| the construction's tables at 2, 4, 8 and 16 parts (added 2027-01-01) | the model's tables as coded: the D4 rung, the D8 analysis, the D16 spectrum | `same_tower_check.py` (J1), predictions first (01d6feb) | **one tower.** Identical as written at 2, 4 and 16 parts. At 8 parts the D8 analysis uses other labels: e1 → e1, e2 → e2, e3 → e4, e4 → e3, e5 → e7, e6 → e5, e7 → −e6. All predictions hit. Known algebra |
 | one key held, and moves by two other keys | the model's J-compatible turnings at D8, u(4) | `two_key_moves_check.py`, with the model's `04_scripts/session/d8_passivity_targets.py` | the same 16-dimensional space. Known algebra |
 | a J that holds no single key | the open question: can J-compatibility be derived, or weakened to admit the D8 rung's second generator? | `second_generator_test.py`, predictions first | 14 of 14 hit: such a J admits both generators, the price being u(2) in place of su(3). Reported, **not written into the model**; it waits for the owner's word |
 
@@ -56,6 +57,8 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - *Known.* Yes: different conventions for the doubling are expected to give the same algebras. J1 comes first because every other join reads one side in
   the other's labels.
 - *Cost.* Small: one script, seconds to run.
+- *Result, 2027-01-01.* Run: all predictions hit. See the table "Where they already meet" above and `TRIAD_CHAIN_NOTE.md`, "J1: the same tower, table
+  against table".
 
 **J2. The √2 for each doubling is the model's D16 stretch.**
 - *Claim.* The owner predicted √2 for each doubling past 8. It was proved (`ROOT_TWO_PROOF.md`; known, Biss, Christensen, Dugger and Isaksen 2009). That
@@ -161,11 +164,14 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 
 ## Order and rules
 
+- **Added 2027-01-01.** J1 has been run: all hit. Next, as planned: J2, J4 and J5.
 - **Order.** J1 first, since the other joins read across it. Then J2, J4 and J5, each small and fully specified. Then J3, J6 and J7, once their definitions
   are settled; J3's needs the owner. J8 and J9 wait for an idea that can fail.
 - **Each test, as before.** Predictions and misses committed first. Run. Then record hits and misses in `TRIAD_CHAIN_NOTE.md`, with the owner's words where
   given.
 - **Model documents.** Untouched until a join passes, the result is reported, and the owner says so. A failed join is recorded as a failure and not
   reworded.
+  - Added 2027-01-01: one exception, at the owner's word ("Yes please"): a row in the directory map of `00_START_HERE/README.md` §4 that points to
+    this folder as the base, not yet joined.
 - **What is not a join.** The readings in words, the religious and astronomical sources of ideas, and the search results of the four double wheels. Those
   results are about the machine (`FOUR_DOUBLE_WHEELS_HANDOFF.md`); they bear on the model only through J5 and J6.

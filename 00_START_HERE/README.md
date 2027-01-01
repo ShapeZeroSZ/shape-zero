@@ -106,6 +106,7 @@ its predecessor, the reason, and the catch.
 | `04_scripts/session/` | scripts produced in the most recent work, all sound |
 | `04_scripts/superseded/` | scripts kept for the record, each banner-marked with why |
 | `04_scripts/c1s/` | the C1S supplemental package (42 scripts) |
+| `05_exploratory/` | **the base**, the owner's word for the foundation of the model: 0, 1 and 2, the construction and the machine. **Not yet joined**: no model result depends on it. (Not the "base" of §9, the arena under the fibre.) Start at `05_exploratory/README.md`; the tests that would join it are in `05_exploratory/JOINING.md`. [added 2027-01-01, at the owner's word] |
 
 ## 5. What is established
 

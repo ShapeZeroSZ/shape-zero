@@ -1,0 +1,14 @@
+2 PARTS   the construction and the model's cd(1): identical as written True; relabellings that work 2
+4 PARTS   the construction and the D4 rung (z1_d4_rung.py): identical as written True; relabellings that work 24 by the search, 24 of all 48 tried; the construction and cd(2): identical as written True
+8 PARTS   the construction and the D8 analysis (d8_passivity_targets.py): identical as written False; relabellings that work 1344 by the search (generators e1, e2, e4), 1344 of all 645,120 tried (168 orders that keep the products' places, each with 8 choices of sign)
+          one of them, onto the D8 analysis's labels: e1 -> +e1, e2 -> +e2, e3 -> +e4, e4 -> +e3, e5 -> +e7, e6 -> +e5, e7 -> -e6
+          the 7 lines here (1, 2, 3), (1, 4, 5), (1, 7, 6), (2, 4, 6), (2, 5, 7), (3, 4, 7), (3, 6, 5) go onto (1, 2, 4), (1, 3, 7), (1, 5, 6), (2, 3, 5), (2, 6, 7), (3, 4, 6), (4, 5, 7); the D8 analysis's own lines (1, 2, 4), (1, 3, 7), (1, 5, 6), (2, 3, 5), (2, 6, 7), (3, 4, 6), (4, 5, 7); the same, with their orientation: True
+          the construction and cd(3): identical as written True
+16 PARTS  the construction and the model's cd(4) (d16_spectrum_v2.py): identical as written True; relabellings that work 2688 by the search
+MODEL     the D4 rung and cd(2): identical as written True; the D8 analysis and cd(3): identical as written False, relabellings that work 1344
+CONTROLS  one sign turned (e1 e2 only), onto the D8 analysis: 0 by the search, 0 of 645,120 tried; e1 e2 and e2 e1 both turned: 0, 0
+          without the mirror, onto the D4 rung's, the D8 analysis's and cd(4): 0, 0, 0 by the search, 0 of 645,120 tried at 8 parts; at 4 parts e1 e2 = e2 e1: True
+
+real	0m7.622s
+user	0m7.534s
+sys	0m0.029s
