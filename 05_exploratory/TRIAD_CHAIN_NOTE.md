@@ -1488,3 +1488,27 @@ The owner: "run everything backward once and see if the pages clear." Script, wi
 
 The owner on method: "I bring religion in because if it's true as it says, the math will work." Recorded as the owner's reason. This side's reservation: the mathematics holds whether or not the reading given to it does, so a hit here does not count for the reading, and a miss would not count against it.
 
+## Keeping time with the three-step clock (2027-01-01)
+
+The owner: "try the three-step clock and see if they keep time". Script, with predictions committed first (86cb443): `05_exploratory/keep_time_test.py`, output beside it. A three-step clock for machines with no common beat is known (Nakamura 1974 and others).
+
+![keep time](keep_time.png)
+
+Places wake in random order. Each sees only its two neighbours, and waits if one of them is a step behind. Nobody calls the beat or the turning round; a place turns when its own pile of pages is full.
+
+| clock | kept pages right, of 120 | pages left marked, of 13,200 | prediction |
+|---|---|---|---|
+| **three steps**, 20 random orders | **120 each time** | **0 each time** | hit |
+| two steps, wait when different | none: stands still after about 50 of 26,400 steps | 29 to 36 | hit |
+| two steps, do not wait | 56 to 71 (about chance) | 5,116 to 5,786 | hit |
+| no clock | 56 to 68 (about chance) | 5,185 to 5,623 | hit |
+| three steps, one clock knocked once | 103 to 120 | 95 to 122 | none made |
+
+- **Why three:** a neighbour can be behind, level or ahead. Two steps cannot tell behind from ahead.
+- **No common "now":** neighbours were never more than one step apart, but places far from each other were up to 20 steps apart, and the answer is the same.
+- **Knocked:** mostly finishes, with some wrong pages and a trail of marks. It does not repair itself.
+
+**Still from outside:** the order of the 16 workers within one job; the comparing and waiting are done by the program, not by the six; waking is by chance.
+
+**The owner on cause and effect:** "cause only matters when effect is understood beforehand and when cause is before effect then the effect is not predictable". Kept as said. What the machine shows beside it: each place only has to come after its neighbours' last step, and there is no one order for the whole. In it every effect is settled by its causes, so unpredictable here could only mean that there is no general short cut to the answer, which is believed for rule 110 and not shown here. Some effects (eclipses) are predictable from earlier causes.
+

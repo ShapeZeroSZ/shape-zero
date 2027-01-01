@@ -1367,7 +1367,19 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 80,
+   "line": 74,
+   "section": "What stands",
+   "text": "| A three-step clock in each place keeps the whole machine in time with no common beat; two steps or none fail; the order of workers within one job is still set from outside | the owner's three-step clock; predicted, the",
+   "numbers": [
+    "1974"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 81,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1379,7 +1391,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 85,
+   "line": 86,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1390,7 +1402,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 91,
+   "line": 92,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1403,7 +1415,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 95,
+   "line": 96,
    "section": "What is open",
    "text": "- One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it. A three-step clock run on the whole always holds something still: one key, or one whole three. With one key held, ",
    "numbers": [
@@ -1415,7 +1427,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 98,
+   "line": 99,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1427,7 +1439,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 100,
+   "line": 101,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -5051,6 +5063,136 @@
    "text": "- **Blank pages are no longer used up by the working, only by what is kept:** 120 for each answer.",
    "numbers": [
     "120"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1491,
+   "section": "Keeping time with the three-step clock (2027-01-01)",
+   "text": "## Keeping time with the three-step clock (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1493,
+   "section": "Keeping time with the three-step clock (2027-01-01)",
+   "text": "The owner: \"try the three-step clock and see if they keep time\". Script, with predictions committed first (86cb443): `05_exploratory/keep_time_test.py`, output beside it. A three-step clock for machines with no common be",
+   "numbers": [
+    "1974"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1499,
+   "section": "Keeping time with the three-step clock (2027-01-01)",
+   "text": "| clock | kept pages right, of 120 | pages left marked, of 13,200 | prediction |",
+   "numbers": [
+    "120",
+    "13",
+    "200"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1501,
+   "section": "Keeping time with the three-step clock (2027-01-01)",
+   "text": "| **three steps**, 20 random orders | **120 each time** | **0 each time** | hit |",
+   "numbers": [
+    "20",
+    "120"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1502,
+   "section": "Keeping time with the three-step clock (2027-01-01)",
+   "text": "| two steps, wait when different | none: stands still after about 50 of 26,400 steps | 29 to 36 | hit |",
+   "numbers": [
+    "50",
+    "26",
+    "400",
+    "29",
+    "36"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1503,
+   "section": "Keeping time with the three-step clock (2027-01-01)",
+   "text": "| two steps, do not wait | 56 to 71 (about chance) | 5,116 to 5,786 | hit |",
+   "numbers": [
+    "56",
+    "71",
+    "116",
+    "786"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1504,
+   "section": "Keeping time with the three-step clock (2027-01-01)",
+   "text": "| no clock | 56 to 68 (about chance) | 5,185 to 5,623 | hit |",
+   "numbers": [
+    "56",
+    "68",
+    "185",
+    "623"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1505,
+   "section": "Keeping time with the three-step clock (2027-01-01)",
+   "text": "| three steps, one clock knocked once | 103 to 120 | 95 to 122 | none made |",
+   "numbers": [
+    "103",
+    "120",
+    "95",
+    "122"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1508,
+   "section": "Keeping time with the three-step clock (2027-01-01)",
+   "text": "- **No common \"now\":** neighbours were never more than one step apart, but places far from each other were up to 20 steps apart, and the answer is the same.",
+   "numbers": [
+    "20"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1511,
+   "section": "Keeping time with the three-step clock (2027-01-01)",
+   "text": "**Still from outside:** the order of the 16 workers within one job; the comparing and waiting are done by the program, not by the six; waking is by chance.",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1513,
+   "section": "Keeping time with the three-step clock (2027-01-01)",
+   "text": "**The owner on cause and effect:** \"cause only matters when effect is understood beforehand and when cause is before effect then the effect is not predictable\". Kept as said. What the machine shows beside it: each place ",
+   "numbers": [
+    "110"
    ],
    "status": []
   },
@@ -39506,6 +39648,15 @@
    "docstring": " keep_folding_test.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"keep going, keep folding\". crossover_test.py carried on to 64 and 128 parts, same settling (added by hand), even r"
   },
   {
+   "file": "./05_exploratory/keep_time_test.py",
+   "lines": 62,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " keep_time_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"try the three-step clock and see if they keep time\". The machine of return_test.py, without its timetable. 120 places"
+  },
+  {
    "file": "./05_exploratory/missing_steps_check.py",
    "lines": 60,
    "banner": false,
@@ -41767,7 +41918,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3267,
-  "scripts": 275
+  "doc_claims": 3279,
+  "scripts": 276
  }
 }

@@ -71,6 +71,7 @@ It then is the system of 3 × 3 tables. It gains *three alike* and "through anot
 | Unchanging workers can write answers that are themselves read as the next question, without end: not with arrangements of three or four things; with the 60 even arrangements of five, yes | the owner's "the ones that do the work are consistent"; worked out on paper, then predicted and checked (the reason is known) | `workers_write_test.py` |
 | With written pages selecting which worker goes (a worker, or the 0), the six arrangements are enough, and every worker comes home unchanged; the timetable is still set from outside | the owner's "it selects writers for it"; predicted, then checked | `select_test.py` |
 | Run backward once, last to first, every working page is blank again and the kept answer stays; the pages can be used again | the owner's "returns at the end", matched on this side to a known method (Bennett 1973); predicted, then checked | `return_test.py` |
+| A three-step clock in each place keeps the whole machine in time with no common beat; two steps or none fail; the order of workers within one job is still set from outside | the owner's three-step clock; predicted, then checked; known method (Nakamura 1974) | `keep_time_test.py` |
 
 All scripts are in this folder; `construction_picture.py` draws the picture.
 
