@@ -1399,3 +1399,17 @@ It is a fact about these numbers and not evidence about the world.
 
 The last two columns already come from the two inversions alone; the clock is what makes it the 3 × 3 system. Known algebra. The cost is the plain 1: no element leaves the others as they are.
 
+## The row computes by itself (2027-01-01)
+
+The owner: "our computer was closer because we're back into speculation." Script, with predictions committed first (c531e8e): `05_exploratory/row_computes_test.py`, output beside it. This settles the point left open in "A reactive computer".
+
+![row computes](row_computes.png)
+
+- **SIX: hit.** All 256 yes/no rules of three inputs, right on every input, by letting a row of pieces go under the unchanged moving rule and reading whether one piece has changed. Longest row: 26 pieces. Adding three digits, sum and carry, right.
+- **KEYS: hit.** 16 different rules met, the ones made of differences only. Departure from the plan: rows of 4 and 5 pieces were sampled (1,500 each), not all tried.
+- The four-input example came out right, but it turned out to be a plain "and", so it tests nothing more.
+- **Why it works:** a, b, a, b in a row leaves a mark only if both are there. In SIX that mark can be used again in the same way, without end. In KEYS the mark is only a direction, and the trail ends.
+
+**Limits.** The starting row is laid out by someone: the question is the arrangement of the pieces. An input must be laid down several times, and rows grow quickly as inputs are added. A row answers one question and is done; it has not been shown to run an open-ended program.
+The method is close to known ones (programs over groups, Barrington 1989).
+

@@ -1334,7 +1334,18 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 76,
+   "line": 70,
+   "section": "What stands",
+   "text": "| A row of the six arrangements, moving and turning one another, computes every yes/no rule of three inputs with nothing touched after the start; the 4-part keys manage 16 of 256 | the owner's \"reactive computer\"; worked",
+   "numbers": [
+    "16",
+    "256"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 77,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1346,7 +1357,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 81,
+   "line": 82,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1357,7 +1368,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 87,
+   "line": 88,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1370,7 +1381,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 91,
+   "line": 92,
    "section": "What is open",
    "text": "- One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it. A three-step clock run on the whole always holds something still: one key, or one whole three. With one key held, ",
    "numbers": [
@@ -1382,7 +1393,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 94,
+   "line": 95,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1394,7 +1405,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 96,
+   "line": 97,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -4685,6 +4696,52 @@
    "status": [
     "OPEN"
    ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1402,
+   "section": "The row computes by itself (2027-01-01)",
+   "text": "## The row computes by itself (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1408,
+   "section": "The row computes by itself (2027-01-01)",
+   "text": "- **SIX: hit.** All 256 yes/no rules of three inputs, right on every input, by letting a row of pieces go under the unchanged moving rule and reading whether one piece has changed. Longest row: 26 pieces. Adding three di",
+   "numbers": [
+    "256",
+    "26"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1409,
+   "section": "The row computes by itself (2027-01-01)",
+   "text": "- **KEYS: hit.** 16 different rules met, the ones made of differences only. Departure from the plan: rows of 4 and 5 pieces were sampled (1,500 each), not all tried.",
+   "numbers": [
+    "16",
+    "500"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1414,
+   "section": "The row computes by itself (2027-01-01)",
+   "text": "The method is close to known ones (programs over groups, Barrington 1989).",
+   "numbers": [
+    "1989"
+   ],
+   "status": []
   },
   {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
@@ -39219,6 +39276,15 @@
    "docstring": " routing_check.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"I think it would decide where to send it if that makes sense, imagine it to be a human mind\". An arrangement p of 0,1,"
   },
   {
+   "file": "./05_exploratory/row_computes_test.py",
+   "lines": 77,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " row_computes_test.py -- EXPLORATORY, not part of the model. The open point of reactive_check.py: does the row of pieces compute by itself? The moving rule is taken unchanged from reactive_check.step."
+  },
+  {
    "file": "./05_exploratory/runs_itself_test.py",
    "lines": 72,
    "banner": false,
@@ -41354,7 +41420,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3235,
-  "scripts": 270
+  "doc_claims": 3240,
+  "scripts": 271
  }
 }
