@@ -1431,3 +1431,27 @@ The owner: "feed each answer back in and see if it keeps going." Script, with pr
 - **What the helper does:** it *copies* an answer, to the three places that ask about it next. The passing rule never makes a copy: pieces are only kept and turned. So copying is the missing part.
 - Departure: "in turns" switches sides every two steps, not every other step as the heading of the script says.
 
+## Workers that write and stay the same (2027-01-01)
+
+The owner: "I think they write, and there ends up being a buffer of sorts between it and what's written. Like a permanent 'kingdom of heaven' where the ones that order it and do the work are consistent and not the king and queen itself." Script, with predictions committed first (365026f): `05_exploratory/workers_write_test.py`, output beside it.
+
+Read on this side as three layers: the rule | workers (fixed pieces) | pages (pieces that get written on). A written page must itself be readable as the next question, with nobody translating it.
+
+| arrangements | can write "both" so that it can be read again in the same script | in any script |
+|---|---|---|
+| six, of 3 things | no | no |
+| 12, of 4 things (even) | no | no |
+| 24, of 4 things | no | 12 of 19 choices, each time in a different script |
+| **60, of 5 things (even)** | **yes** | yes |
+
+- **All predictions hit.** With the sixty, the field rule 110 ran on pages alone: 80 places, 70 rounds, all right, 50,400 pages written.
+- **That workers are unchanged is part of the moving rule,** not a separate measurement: what is passed is never altered, only the one passing.
+- **Why five** (proof sketch). Let c be the difference between written and blank, and A everything built from c and its turnings. Apart from order-differences within A, each input adds its own share independently, and "both" is not such a sum. So c must itself be made of order-differences, and A wholly of them. The smallest such family is the 60 (known; the same reason appears in Barrington 1989).
+- **Link, known:** the 60 are the turnings of the icosahedron, whose proportions are the golden ratio. Not predicted here, and not evidence of anything about the world.
+
+**Two corrections to what this side said before.**
+1. "Writing an answer onto a 0" cannot happen under this rule: a true 0 stays 0 whatever passes. A blank page has to be a piece.
+2. In "Feeding each answer back in" the helper was said only to copy. It also **translated** each answer (changed / the same) into (a piece is there / the place is quiet). For the six that translation is necessary, as the table shows.
+
+**Still not shown.** The order in which pages pass is set from outside, and every answer uses a new blank page.
+

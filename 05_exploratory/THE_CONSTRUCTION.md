@@ -68,6 +68,7 @@ It then is the system of 3 × 3 tables. It gains *three alike* and "through anot
 | From a single 0, "the whole, then its inversion" gives a sequence that is wholly ordered read straight, and passes as noise read at the square places | the owner's claim that 0 causes both; known theorem, checked | `zero_alone_test.py` |
 | At 8 parts doubling meets threes: the same eight, used with the inversion and a three-step clock of the whole that holds one three still, is the system of 3 × 3 tables (√3) | the owner's "√2 equals √3", read this way; known, checked | `two_meets_three.py` |
 | A row of the six arrangements, moving and turning one another, computes every yes/no rule of three inputs with nothing touched after the start; the 4-part keys manage 16 of 256 | the owner's "reactive computer"; worked out on paper, then predicted and checked | `row_computes_test.py` |
+| Unchanging workers can write answers that are themselves read as the next question, without end: not with arrangements of three or four things; with the 60 even arrangements of five, yes | the owner's "the ones that do the work are consistent"; worked out on paper, then predicted and checked (the reason is known) | `workers_write_test.py` |
 
 All scripts are in this folder; `construction_picture.py` draws the picture.
 
