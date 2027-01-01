@@ -79,6 +79,7 @@ It then is the system of 3 × 3 tables. It gains *three alike* and "through anot
 | One wheel of 36 workers, always in the same order, does all 256 rules of three inputs within two turns; a job is only which of them are marked to act; without workers sent by "no", half the rules are out of reach | the owner's lead from the 36 decans; predicted, then checked, with one miss | `wheel_test.py` |
 | On the wheel of 36, if every character faces its negative straight across, a single turn does all 256 rules, for every one of the 46,080 such wheels; next to each other, only 60% of wheels manage it | the owner's "opposite is the negative"; predicted better, then every case tried | `opposite_test.py` |
 | A character and its shadow make one: exactly one of the two is awake for any page. With side workers mixing 2/3 and 1/3 the wheel still computes exactly if it settles after every worker, and less surely the longer it waits; best with the shadow opposite | the owner's mixing and shadow, the shares chosen on this side; predicted, then checked, with one miss | `smooth_test.py` |
+| The parts run together as one machine: wheel of 36, shadows across, mixing and settling, selecting, three-step clock, healing, and the return; 20 different jobs right and every page blank after, 20 of 20; an altered page is not mended | the owner's ingredients, the joining done on this side; predicted, then checked, with one miss | `whole_machine_test.py` |
 
 All scripts are in this folder; `construction_picture.py` draws the picture.
 

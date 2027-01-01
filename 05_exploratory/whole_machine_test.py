@@ -13,6 +13,8 @@ PREDICTIONS, committed before any run.
   KNOCKS   a knock of a clock, hand or note every 10,000 wakings: at least 18 of 20.    Every 1,000 wakings: at most 10 of 20 (two hits on one place before it can mend).
   PAGE     one page altered during the work, which nothing here protects: 0 of 20 both right and clear.
 Still from outside: waking (chance), the comparing and waiting, the marks.
+Corrected after the first run: inside this script a rule's digits are read from no-no-no up, the reverse of the usual numbering; printed numbers are now the usual ones,
+and the picture is the usual rule 110 (118 in here). Nothing else changed.
 usage: python3 whole_machine_test.py [picture.png]
 """
 import sys
@@ -66,7 +68,7 @@ def truth(rule, b):
 
 
 def run(a):
-    seed, rate, hurt, shots = a; r = np.random.default_rng(seed); rule = 110 if shots else int(r.integers(256)); b = [int(i == W // 2) for i in range(W)] if shots else [int(v) for v in r.integers(0, 2, W)]; m = marks(rule)
+    seed, rate, hurt, shots = a; r = np.random.default_rng(seed); rule = 118 if shots else int(r.integers(256)); b = [int(i == W // 2) for i in range(W)] if shots else [int(v) for v in r.integers(0, 2, W)]; m = marks(rule)
     H = [[YES if v else NO] + [NO] * T for v in b]; n = [0] * W; say = [[(0, 0)] * 3 for _ in range(W)]; kept = [None] * W; k = idle = knocks = mended = jobs = 0; pics = []; at = int(r.integers(200_000, 900_000)) if hurt else -1
     wake = []
     while idle < 60 * W and k < 12_000_000:
@@ -103,7 +105,7 @@ def run(a):
 def main():
     both = lambda R: sum(x[0] and x[1] for x in R)
     with Pool(4) as p:
-        R = p.map(run, [(s, 0, 0, ()) for s in range(20)], chunksize=1); print("JOBS: right and clear %d of 20; rules: %s; wakings in a run about %d" % (both(R), sorted(x[2] for x in R), np.mean([x[5] for x in R])), flush=True)
+        R = p.map(run, [(s, 0, 0, ()) for s in range(20)], chunksize=1); print("JOBS: right and clear %d of 20; rules: %s; wakings in a run about %d" % (both(R), sorted(int(format(x[2], '08b')[::-1], 2) for x in R), np.mean([x[5] for x in R])), flush=True)
         for rate in (1e-4, 1e-3): R = p.map(run, [(100 + s, rate, 0, ()) for s in range(20)], chunksize=1); print("KNOCKS, one in %5d: right and clear %d of 20; knocks in a run about %d, mended about %d" % (1 / rate, both(R), np.median([x[3] for x in R]), np.median([x[4] for x in R])), flush=True)
         R = p.map(run, [(200 + s, 0, 1, ()) for s in range(20)], chunksize=1); print("PAGE: right and clear %d of 20; answer right %d, pages clear %d" % (both(R), sum(x[0] for x in R), sum(x[1] for x in R)))
 

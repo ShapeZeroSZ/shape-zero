@@ -1637,3 +1637,23 @@ Rules found, of 256, average over 8 wheels, 200,000 mark lists each (so "at leas
 - **SHADOW: hit,** and clearer once near ties are left out: the opposite wheel does better at every settling.
 - **Reading:** a smooth wheel computes, if it settles often. The longer it goes without settling, the less certain its answers.
 
+## The whole machine (2027-01-01)
+
+The owner: "yes, put the wheel into the whole machine". Script, with predictions committed first (3578122): `05_exploratory/whole_machine_test.py`, outputs beside it.
+
+![whole machine](whole_machine.png)
+
+Running at once: 120 places in a ring (a ring so that every place has two witnesses; this side's choice), waking at random, one worker moved per waking; the wheel of 36 with each shadow straight across, mixing at the sides, settling after each worker; pages used as junctions sending a worker or the 0; the three-step clock; healing by three witnesses, now of clock and wheel hand; the kept copy and the return. A job is 36 marks.
+
+| test | right and clear | prediction |
+|---|---|---|
+| 20 different rules, 20 random starts | **20 of 20** | hit |
+| a knock every 10,000 wakings (about 112 a run) | 19 of 20 | hit (at least 18) |
+| a knock every 1,000 wakings (about 1,133 a run) | 12 of 20 | **MISS**, it did better (at most 10) |
+| one page altered during the work | 0 of 20 (answer still right in 16) | hit |
+
+- **Corrected after the first run:** rule numbers were read back to front, so the first picture showed rule 118 and not 110. Results unchanged; first output kept.
+- **Not protected:** the pages themselves. One altered page always leaves marks behind.
+- **Still from outside:** waking, which is chance; the comparing, waiting and mending, and moving the wheel hand, done by the program; and the marks, that is, which job to do.
+- **What it is:** a small general computer whose every change of a page is one of the six arrangements. That its parts, each known, can run together from the owner's ingredients is what is shown. It is not evidence that the world is made this way.
+
