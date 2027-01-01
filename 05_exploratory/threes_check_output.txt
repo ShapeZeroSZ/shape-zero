@@ -1,0 +1,9 @@
+doublings  parts  pairs  with nothing in common   made of three exact copies of the one before, and one empty quarter
+     1        2       4            3 = 3^1  True
+     2        4      16            9 = 3^2  True
+     3        8      64           27 = 3^3  True
+     4       16     256           81 = 3^4  True
+     5       32    1024          243 = 3^5  True
+     6       64    4096          729 = 3^6  True
+     7      128   16384         2187 = 3^7  True
+     8      256   65536         6561 = 3^8  True

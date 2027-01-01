@@ -1214,3 +1214,17 @@ reading, "a three can be treated as a one", is this side's.
 
 This is the edge at 8 once more, in a form that says what is special about it: the level where the parts and the groups of parts are the same pattern. It is not independent evidence.
 
+## Threes all the way down (2027-01-01)
+
+The owner: "0 is a three, 1 is a three, 2 is a three even inside the 0,1,2, which threes are threes are threes are threes." Script: `05_exploratory/threes_check.py`, output beside it. Known (the Sierpinski triangle), counted.
+
+![threes](threes.png)
+
+- **The nest of threes is already in the doubling.** Take every pair of is / isn't labels and keep the pairs with nothing in common. Each doubling gives three exact copies of the one before and one empty quarter: 3, 9, 27, ... 6,561
+  after eight. Nothing was added to make it. Choosing "nothing in common" as what to mark is this side's, and so is which corner is called 0, 1 or 2.
+- **Each doubling gives a deeper level of threes.** Doubling (2, 4, 8) and threes (3, 9, 27) are one step counted two ways.
+- **The filled share is three quarters of the last each time, so it goes to 0 while the number of pieces has no end.**
+- **Different from "a three is a one" above:** that holds only at 8 and closes on itself; this nest goes on for ever and has no special level.
+
+**Cost.** A figure that is the same at every size has no size of its own, and if every part is a three there is no first part. Nature does have sizes and, so far as is known, parts that are not made of parts.
+

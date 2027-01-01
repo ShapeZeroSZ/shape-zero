@@ -3869,6 +3869,39 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1217,
+   "section": "Threes all the way down (2027-01-01)",
+   "text": "## Threes all the way down (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1223,
+   "section": "Threes all the way down (2027-01-01)",
+   "text": "- **The nest of threes is already in the doubling.** Take every pair of is / isn't labels and keep the pairs with nothing in common. Each doubling gives three exact copies of the one before and one empty quarter: 3, 9, 2",
+   "numbers": [
+    "27",
+    "561"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1225,
+   "section": "Threes all the way down (2027-01-01)",
+   "text": "- **Each doubling gives a deeper level of threes.** Doubling (2, 4, 8) and threes (3, 9, 27) are one step counted two ways.",
+   "numbers": [
+    "27"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -38349,6 +38382,15 @@
    "docstring": " texture_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"The middle is every two spheres touching in all of the doubling until it's a full 3d sphere. So space inside ends up b"
   },
   {
+   "file": "./05_exploratory/threes_check.py",
+   "lines": 36,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " threes_check.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"0 is a three, 1 is a three, 2 is a three even inside the 0,1,2, which threes are threes are threes are threes\". Is a ne"
+  },
+  {
    "file": "./05_exploratory/through_itself_check.py",
    "lines": 38,
    "banner": false,
@@ -40340,7 +40382,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3160,
-  "scripts": 257
+  "doc_claims": 3163,
+  "scripts": 258
  }
 }
