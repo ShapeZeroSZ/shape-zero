@@ -10,6 +10,7 @@ record_check.py -- EXPLORATORY. The check-in's second tool: checks the written r
             commit if the commit wrote or changed its docstring; usage lines are not predictions
   OUTSIDE   the commits of this phase changed nothing outside this folder except the claim index
   FOLDER    what the folder holds;  BRANCH  how far this branch is from main, if main is known here
+Added 2027-01-01: a commit whose message reads "predictions for <script>, committed before any run" counts too (d553222 was written so, and was missed).
 usage: python3 record_check.py
 """
 import ast, re, subprocess
@@ -42,7 +43,7 @@ def main():
     print("PICTURES  %d shown; missing: %s" % (len(pics), ", ".join(gone) or "none"))
     named = {m for t in (texts[p.name] for p in mds) for m in re.findall(r"`(?:05_exploratory/)?([A-Za-z0-9_]+\.py)`", t)}; gone = sorted(s for s in named if not (HERE / s).exists())
     print("SCRIPTS   %d named; missing: %s" % (len(named), ", ".join(gone) or "none"))
-    pre = [l.split("\t", 1) for l in git("log", "--reverse", "--format=%h\t%s", FIRST + "^..HEAD", "--", "05_exploratory").splitlines() if re.search(r"(predictions|expectations) committed", l)]
+    pre = [l.split("\t", 1) for l in git("log", "--reverse", "--format=%h\t%s", FIRST + "^..HEAD", "--", "05_exploratory").splitlines() if re.search(r"(predictions|expectations)( for \S+,)? committed", l)]
     changed = 0; held = 0
     for h, subject in pre:
         files = [l.split("\t") for l in git("show", "--name-status", "--format=", h).splitlines() if l.startswith(("A", "M")) and "\t05_exploratory/" in "\t" + l.split("\t")[-1]]

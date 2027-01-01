@@ -1,0 +1,171 @@
+# Joining the base to the model: the tests
+
+> **Status: not yet joined.** The folder's purpose is the base of the model. Until the tests below are run, any link between this folder and the model is
+> speculation, in the owner's word. Written 2027-01-01. The plan is this side's; the owner has not yet approved it.
+
+## In the owner's words
+
+- 2026-12-30: "I'm working on the primal." "The base is the primal. I decided to work from my thoughts on the origin up."
+- 2026-12-31: "|2⟩ = ( |0⟩ + e^(iφ) |1⟩ ) / √2 — That is what I suspect the base to be."
+- 2027-01-01: "yes, set it up and score the machine. It's also what our model is missing."
+- 2027-01-01, after the check-in:
+  - "The machine work was for the base of the model. I meant for that work to be committed"
+  - "The whole idea is the same as what the model is and I have just been working on the base."
+  - "I probably meant ok that it could be labeled as not part of it but I meant that as not actually joined with it yet because it was still being worked on but it's purpose was always there"
+  - "The work to actually connect them needs to be done. It's all speculation until that testing is worked out."
+
+**What "not part of the model" meant.** This side first used the words, on 2026-12-31, when it offered to add the work "clearly marked as not part of the model".
+The owner meant them as "not yet joined". The purpose was always the base. The check-in (`CHECK_IN.md`) wrote of the folder as if it stood apart. That was this
+side's reading, and it is corrected here.
+
+## One word, two meanings
+
+| | "the base" in the owner's sense | "the base" in the model's documents |
+|---|---|---|
+| what | the foundation, "from my thoughts on the origin up": 0, 1 and 2 (what is, what isn't, the difference), the construction, the machine | the arena under the fibre: the spacetime the lattice stands for (`03_current/C1S2.md` §1; `00_START_HERE/MODEL_SPEC.md` §4) |
+| status | built and checked in this folder; not yet joined | open: "Does a base exist? … the largest open question in the program" (`00_START_HERE/README.md` §9) |
+
+Whether the first gives the second is one of the questions below (J9). It is not assumed. In this folder "base" means the owner's sense unless it says
+otherwise.
+
+## Where they already meet (tested)
+
+| the construction | the model | test | result |
+|---|---|---|---|
+| doubling by the rule (p + qℓ)(r + sℓ) = (pr − s\*q) + (sp + qr\*)ℓ | the ladder's rungs D1, D2, D4, D8, and D16 where composition fails | same rule, written separately on each side | the same tower in outline; not yet checked table against table (J1) |
+| one key held, and moves by two other keys | the model's J-compatible turnings at D8, u(4) | `two_key_moves_check.py`, with the model's `04_scripts/session/d8_passivity_targets.py` | the same 16-dimensional space. Known algebra |
+| a J that holds no single key | the open question: can J-compatibility be derived, or weakened to admit the D8 rung's second generator? | `second_generator_test.py`, predictions first | 14 of 14 hit: such a J admits both generators, the price being u(2) in place of su(3). Reported, **not written into the model**; it waits for the owner's word |
+
+## The joins still to test
+
+Each join will be one script. Its predictions, with what would count as a miss, go in its docstring and are committed before any run, as for every test in
+this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only after a report and the owner's word.
+
+"Known" below means the mathematics is known. A pass would then check the bridge between the two bodies of code and text, not nature.
+
+### Ready to write
+
+**J1. The same tower, table against table.**
+- *Claim.* The construction's algebras at 2, 4, 8 and 16 parts are the model's ℂ, ℍ, octonions and D16, as the model codes them:
+  - the quaternion generators of `04_scripts/rungs/z1_d4_rung.py`;
+  - the octonions of `04_scripts/session/d8_passivity_targets.py`;
+  - the D16 of `04_scripts/session/d16_spectrum_v2.py`.
+- *Test.* For each size, look for a relabelling of the basis units, with signs, that turns the construction's multiplication table into the model's.
+- *Pass.* One is found at every size, and all products agree exactly (the tables are whole numbers).
+- *Fail.* None exists at some size. Then look for any isomorphism, not only a relabelling, and report which.
+- *Known.* Yes: different conventions for the doubling are expected to give the same algebras. J1 comes first because every other join reads one side in
+  the other's labels.
+- *Cost.* Small: one script, seconds to run.
+
+**J2. The √2 for each doubling is the model's D16 stretch.**
+- *Claim.* The owner predicted √2 for each doubling past 8. It was proved (`ROOT_TWO_PROOF.md`; known, Biss, Christensen, Dugger and Isaksen 2009). That
+  √2 is the ceiling of the model's D16 distortion: σ_max sampled 1.128 to 1.411 (`03_current/C1S2.md` §5b; `03_current/LADDER_TWO.md` §4).
+- *Test.* In the model's own D16 multiplication, with the labels from J1:
+  - take the extremal elements of the proof's Part 2 and find their stretch;
+  - climb σ_max over the sphere from many random starts;
+  - at the extremal elements, split the stretch between the model's invariant gradient span and its orbit directions.
+- *Pass.*
+  - σ_max = √2 to 1e-12 at the extremal elements, and no start goes above it.
+  - The model's sampled 1.411 lies below √2.
+  - The stretch √2 lies wholly along the orbit directions, while the invariant span stays exactly unstretched. The model's theorem is that L_aᵀL_a is the
+    identity there (`03_current/INPUT_LEDGER.md` §5), with σ² from 0.086 to 1.914 on the orbit directions in its sample.
+- *Fail.*
+  - Any stretch above √2: the two D16s are not the same algebra, so back to J1.
+  - Any stretch of the invariant span at those elements: the theorem would fail off the model's sample.
+- *Known.* The ceiling is known. Where the ceiling lies relative to the model's split is not known to this side.
+- *Cost.* Small.
+
+**J4. Running backward is the model with its keys reversed.**
+- *Claim.* The construction "can run forward and backwards through itself", and the machine runs backward by reversing every step. In the model, the terms
+  that turn with the velocity are these (`04_scripts/session/model.py`):
+  - the held key, κ𝕁v;
+  - the scalar gauge term, −βc(v₊ − v₋);
+  - the gauge links, c(W v₊ − W v₋).
+  Running the model backward should need exactly those reversed: κ → −κ, β → −β, W → −W. That is a reversed key.
+- *Test.* Run a packet forward for a time T. Reverse every velocity and flip those three signs, then run for T again.
+- *Pass.*
+  - The packet returns to its start, with an error that shrinks as the fourth power of the step (the model's RK4).
+  - Reversing the velocities without flipping the signs does not return it.
+  - The pinned asymmetry Δω = −2cβ sin k changes sign with β.
+- *Fail.* A return without the flips, or no return with them.
+- *Known.* Yes: it is how a magnetic field behaves when time is reversed. A pass says the construction's "backward" is the model's reversed key.
+- *Cost.* Small to moderate: it uses the model's own code unchanged.
+
+**J5. The crossed wheel is the model's D4 rung.**
+- *Claim.* The double wheel's inner turns are A, a quarter turn about one axis, and B, a quarter turn about the axis at right angles. They are the model's
+  D4 rung: orthogonal π/2 pulses, whose ordering splitting converges to exactly 90° (89.9992° at κ = 0.1; `01_source/shape_zero_zero_ladder.md`;
+  `04_scripts/rungs/z1_d4_rung.py`).
+- *Test.* Drive the model's D4 node with the wheel's sequence, A, B, A back, B back, twice over, as pulses. Compare the final spinor with the machine's
+  matrices.
+- *Pass.*
+  - A before B against B before A: 90° apart, as the rung.
+  - The full sequence reproduces the machine's result within the rung's own finite-κ deviation, and the deviation shrinks toward soft pulses.
+- *Fail.* A difference that does not shrink, or an order of turns that the rung cannot make.
+- *Known.* Yes, on both sides separately. A pass says the owner's inner wheel and the model's D4 rung are one thing, written twice.
+- *Cost.* Small.
+
+### Need one definition first
+
+**J3. The owner's three and the model's three roles.**
+- *Claim.* The machine is built from the six arrangements of 0, 1 and 2: what is, what isn't, and the difference. The model has three roles, observer,
+  observed and observation (`03_current/PREMISE_LEDGER.md` P7). They give n = 3 (C11), and with a role colouring the triads are forced to be the Fano
+  plane (C10). There are 48 proper role colourings, 3 to 1 onto the 16 valid orientations of 128 (`00_START_HERE/PROVENANCE.md` §6aa, classical). The
+  pairing of the owner's three with the model's roles is this side's, and untested.
+- *Definition needed.* What the owner's three is at 8 parts: a line of the Fano plane (three keys that close under multiplication) with 0, 1 and 2 as its
+  roles, or something else. The owner's answer comes first.
+- *Test, once defined.* Map the six arrangements onto the role colourings.
+- *Pass.* The 48 come out 3 to 1 onto the 16.
+- *Fail.* Any other count.
+- *Cost.* Small.
+
+**J6. The model's lattice carries one try.**
+- *Claim.* The double wheel finds one place in four in one try, for sure (`one_try_test.py`). The model's node at D8 is four complex parts (n = 4), and
+  its gauge links turn a passing packet by an element of U(4). So the lattice should carry the same try: one link segment as the look (a sign on one part),
+  one as the turn back about the even spread.
+- *Definition needed.* How the look is made from the model's own terms. A link set by hand would test the links, not the look.
+- *Test, once defined.* Start a small packet (amplitude 1e-3) in the even spread over the four parts and pass it through the two segments.
+- *Pass.* At least 99 in a hundred of its energy in the marked part.
+- *Fail.* Below that, because of dispersion, the held key's splitting, or non-linearity.
+- *Known.* The search is known; whether the model's links carry it cleanly is not.
+- *Cost.* Moderate. The model's gates cover node sizes 1 to 3, so n = 4 would be new there.
+
+**J7. The square rule and the model's triad.**
+- *Claim.* The square rule here comes from a whole split in three, given that chance goes by amount alone (`SQUARE_RULE.md`). With a split in two, rules other
+  than the square pass the same conditions, for instance 3t² − 2t³. The model does not derive the Born rule (open thread B-4, `03_current/C1S2.md`), and its n = 3 comes from three roles (P7).
+- *Definition needed.* What "chance by amount" is in the model, for instance each colour's share of a packet's energy at n = 3.
+- *Test, once defined.* Check that share against the conditions `SQUARE_RULE.md` uses: it depends on amount alone, and it adds over splits.
+- *Pass.* The conditions hold, so the square follows inside the model at n = 3 and not at n = 2.
+- *Fail.* A condition fails, for instance through the held key's cross terms.
+- *Known.* The mathematics is known (Gleason 1957 for three or more parts). Whether the model meets its conditions is not.
+- *Cost.* Moderate; mostly thought.
+
+### Open: no test yet
+
+**J8. Why J, and which key is held.**
+- *Where it stands.*
+  - The model takes J-compatibility as a premise (`00_START_HERE/README.md` §9).
+  - The construction's three-step clock always holds something still (`two_meets_three.py`).
+  - `CHECK_IN.md` proposes a test: do the couplings that keep step with a clock holding one key form exactly the model's classes?
+  - `second_generator_test.py` then showed that a J holding no single key also works, at a price.
+- *What is needed.* A way to decide between a held key and none, from the construction. Until then the clock test would move the premise, not remove it.
+
+**J9. Does the owner's base give the model's base?**
+- *Where it stands.*
+  - The model: persistence applied to the base selects one direction of time (`04_scripts/session/base_lorentzian_forced.py`).
+  - Three directions of space are "noted once and left unbuilt" (`01_source/shape_zero_zero_ladder.md`).
+  - The construction reaches a solid sphere by flipping the full circle sideways, and runs forward and backward through itself.
+- *A reading, this side's, not tested.* The flip gives three directions, as the three imaginary keys of the quaternions. Running both ways gives one time.
+  Together that is the model's one time and three space.
+- *What is needed.* A mechanism that places nodes side by side from the algebra, not only inside one node. Nothing here yet does that. This is the model's
+  largest open question, and no result here bears on it.
+
+## Order and rules
+
+- **Order.** J1 first, since the other joins read across it. Then J2, J4 and J5, each small and fully specified. Then J3, J6 and J7, once their definitions
+  are settled; J3's needs the owner. J8 and J9 wait for an idea that can fail.
+- **Each test, as before.** Predictions and misses committed first. Run. Then record hits and misses in `TRIAD_CHAIN_NOTE.md`, with the owner's words where
+  given.
+- **Model documents.** Untouched until a join passes, the result is reported, and the owner says so. A failed join is recorded as a failure and not
+  reworded.
+- **What is not a join.** The readings in words, the religious and astronomical sources of ideas, and the search results of the four double wheels. Those
+  results are about the machine (`FOUR_DOUBLE_WHEELS_HANDOFF.md`); they bear on the model only through J5 and J6.

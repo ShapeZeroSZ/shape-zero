@@ -3,6 +3,9 @@
 > **NOT PART OF THE MODEL.** Nothing here is a premise, result or prediction of Shape Zero, and no
 > other document in this repository depends on it. No predictions were committed before these checks.
 > The checks are run; the reading of them as physics has not been audited.
+>
+> **Added 2027-01-01: "not part of the model" means not yet joined.** The purpose of this work is the base of the model, in the owner's words. See the
+> last section, "What this is for: the base of the model", and `JOINING.md`.
 
 *2026-12-31. The starting equation, "copy", "mirror", "one sphere of spheres" and the stop are the
 owner's. The answers marked (triad log) came from a separate session working on the owner's triad log
@@ -1952,3 +1955,61 @@ The owner: "Let's turn it towards the repo for testing. Finding hidden things qu
 
 **Also:** the check-in said the second half of the open question had "nothing new to test". That holds when J holds one key; this test is about a J that holds none. A line added to `CHECK_IN.md` says so.
 
+
+## The four double wheels, written up for a cross-check (2027-01-01)
+
+The owner: "Additionally I'd like a write up on the four double wheel machine to hand off for cross checking". Then, on being shown `four_at_once.png`:
+"There was the smooth one that got 100% in four turns 100 out of 100 tries. The one in the image you are showing was the run before it."
+
+- **The write-up:** `FOUR_DOUBLE_WHEELS_HANDOFF.md`, self-contained, with questions for whoever checks it.
+- **Its picture**, `four_double_wheels.png` (`four_double_wheels_picture.py`), is `four_at_once.png` with one change, as the owner said: the wheels taking
+  turns are shown with the smooth turn, 100 in a hundred after four tries. `four_at_once.png` is kept as it was.
+  - The 100 is the chance computed from the machine's amplitudes, for each of the 32 hiding places, short of sure by 1.1e-15 (rounding).
+  - No sampled runs were made with the smooth turn.
+- **All five scripts it cites**, run again with `rerun_all.py`: `RERUN  5 printouts: same 5`.
+
+**A new check for the hand-off: the bound reached in Wu and Duan's own box.** In "Four double wheels side by side", the bound was reached with an "ask nothing"
+slot. Wu and Duan's box has none. `bound_reached_check.py`, coded separately, with its predictions committed before any run (d553222), works in their box:
+- for even p, the question that tells nothing is item 0 asked p times;
+- for odd p, a random item asked once and item 0 the rest, which tells one item apart.
+
+| | predicted | found |
+|---|---|---|
+| FORMULA: exact fractions, N = 4 to 60 | reached at the least p and at one more | 57 of 57, and 57 of 57. **Hit** |
+| VECTORS: start states built as vectors, at eight (N, p) from (4, 1) to (20, 8) | length 1; Gram matrix the identity within 1e-12 | largest error 5e-15. **Hit** |
+| BELOW: (12, 4) and (32, 4) | alike 1/33, best 99.78; alike 17/31, best 61.40 | the same. **Hit** |
+| SURE: the most drawers 1 to 14 at once make sure | 4, 6, 9, 11, 13, 16, 18, 20, 22, 25, 27, 29, 31, 33 | the same. **Hit** |
+
+- **All hit.** They were worked out on paper first, so the hits check the sums and the code.
+- **For every N from 4 up, on paper:**
+  - the p that are enough run from (N − √N)/2 to (N + √N)/2, a stretch √N ≥ 2 long, so it holds the least p and the next;
+  - at either, some mixture gives the chance 1/2 exactly;
+  - a larger p is reached from one of them by asking item 0 twice over in the extra registers.
+- **The literature.** A third search, an extended one on 2027-01-01, found no paper settling whether the bound can be reached. Not claimed as new.
+- **The record tool** missed d553222 as a pre-registration, because of how its message was worded. Fixed, with a line added to the tool's docstring;
+  `record_check.py` now counts 25.
+
+## What this is for: the base of the model (2027-01-01)
+
+The owner, after the check-in:
+- "The machine work was for the base of the model. I meant for that work to be committed"
+- "The whole idea is the same as what the model is and I have just been working on the base."
+- "I probably meant ok that it could be labeled as not part of it but I meant that as not actually joined with it yet because it was still being worked on but it's purpose was always there"
+- "The work to actually connect them needs to be done. It's all speculation until that testing is worked out."
+
+- **The purpose.** From the start this work has been the base of the model, in the owner's sense: the foundation, "from my thoughts on the origin up"
+  (2026-12-30). Also 2026-12-31: "|2⟩ = ( |0⟩ + e^(iφ) |1⟩ ) / √2 — That is what I suspect the base to be." And 2027-01-01, of the machine: "It's also what
+  our model is missing."
+- **The label.** "Not part of the model" was this side's phrase, first offered on 2026-12-31. The owner took it as "not yet joined". Lines saying so were
+  added under the headers of this note, `THE_CONSTRUCTION.md` and `CHECK_IN.md`; nothing was deleted.
+- **This side's misreading.** The check-in wrote of the folder as standing apart from the model. Recorded in `CHECK_IN.md`.
+- **Two meanings of "base".**
+  - The owner's: the foundation.
+  - The model's documents: the arena under the fibre, whose existence is the model's largest open question (`00_START_HERE/README.md` §9).
+  - Whether the first gives the second is a question (J9 in `JOINING.md`), not an assumption.
+- **The joining.** `JOINING.md` lists:
+  - what already meets the model: one key held is J; the second generator, 14 of 14;
+  - nine joins still to test, each with what would count as a pass and a fail.
+  J1 comes first: the construction's tables against the model's, at 2, 4, 8 and 16 parts. Nothing runs until its predictions are committed.
+- **Model documents:** none changed. A pointer to this folder in the start-here directory map waits for the owner's word, as the check-in said.
+- **The folder's front page:** `README.md`.

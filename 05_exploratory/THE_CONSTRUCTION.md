@@ -4,6 +4,10 @@
 > failures are in `TRIAD_CHAIN_NOTE.md`.
 >
 > **Check-in (2027-01-01):** `CHECK_IN.md`, with every saved printout run again, the written record checked against git, and where this meets the model's open questions.
+>
+> **Added 2027-01-01, after the check-in: "not part of the model" means not yet joined.** The owner: "I meant that as not actually joined with it yet because
+> it was still being worked on but it's purpose was always there." The purpose is the base of the model. How the joining will be tested: `JOINING.md`. The
+> folder's front page: `README.md`.
 
 ![the construction](construction.png)
 

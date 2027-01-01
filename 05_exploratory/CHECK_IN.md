@@ -3,6 +3,12 @@
 > **NOT PART OF THE MODEL.** Exploratory. Asked for by the owner (2027-01-01): "I should probably have you write it up and commit it to the repo. We kept solid records
 > until now so a check in is in order." Tools: `rerun_all.py` (printout `rerun_all_output.txt`) and `record_check.py` (printout `record_check_output.txt`), both new,
 > and the repository's own checker, `00_START_HERE/check_consistency.py`.
+>
+> **Added 2027-01-01, after this check-in's commit (acd216d).** The owner: "The machine work was for the base of the model. I meant for that work to be
+> committed." And: "I probably meant ok that it could be labeled as not part of it but I meant that as not actually joined with it yet because it was still
+> being worked on but it's purpose was always there." **This check-in read the folder as standing apart from the model** ("nothing here is part of the
+> model", below). That was this side's misreading. The label means not yet joined; the purpose was always the base of the model. The tests that would
+> join them: `JOINING.md`. `record_check_output.txt` is kept as printed for this check-in; `record_check.py` gives the present state.
 
 ## What this folder is
 
@@ -77,6 +83,8 @@ The full list is the table "What stands" in `THE_CONSTRUCTION.md`.
 - **Misses.** 8 of the 23 had at least one miss (counted by hand from the sections). Each is recorded where it happened; none was removed.
 - **Many predictions were worked out on paper from known results.** Those hits check the sums and the code, not nature.
 - **Before d371e50 nothing was committed first.** The first day's note says so in its header, and the expected answers of `crossover_test.py` were written in the script but not committed separately.
+- **Added 2027-01-01, after this check-in.** Two more tests had their predictions committed first: 878b9f8, the D8 rung's second generator (14 of 14 hit),
+  and d553222, the bound reached in Wu and Duan's own box (all hit; `FOUR_DOUBLE_WHEELS_HANDOFF.md` §5). `record_check.py` now counts 25.
 
 ## Corrections kept in place
 
@@ -103,6 +111,8 @@ The full list is the table "What stands" in `THE_CONSTRUCTION.md`.
   - Known results are credited where used.
   - One place says a bound was "shown here to be reached": Wu and Duan (2008) proved the bound for several machines asked at once and left open whether it can be reached.
   - Two web searches on 2027-01-01 found no later paper settling it, either way. It is not claimed as new until the literature has been properly checked.
+  - Added 2027-01-01: a third search, an extended one, found nothing either. `bound_reached_check.py` then checked the construction in Wu and Duan's own
+    box, which has no "ask nothing" slot: reached there too (`FOUR_DOUBLE_WHEELS_HANDOFF.md` §5). Still not claimed as new.
 
 ## The repository
 
