@@ -1682,3 +1682,21 @@ Two partners are prepared together, parted, and each is freely asked one of two 
 
 **On the model.** The owner is right that it is missing there: open thread B-4 in `01_source/shape_zero_open_threads.md` lists the Born rule and entanglement as not derived, and `03_current/C1S2.md` says they "remain untouched". This section does not close B-4, since it assumes the first and puts in the second. No model document was changed.
 
+## The square rule, and Ezekiel's wheel (2027-01-01)
+
+Expectations for both were committed first (518cdd7) and both came out as expected.
+
+**The square.** Proof and limits: `05_exploratory/SQUARE_RULE.md`, `square_rule_check.py`. If the chance of an answer depends only on its amount, chances add to 1, and the whole can be split in three, the chance must be the size squared. With splits in two only, it need not be. Known in a stronger form (Gleason 1957).
+
+**The wheel.** The owner: "Does the weird wheel in Ezekiel help at all? It sounds like four arrangements of our wheel ... But I don't know if it would remain practical as a computer or make sense for our base." Ezekiel 1:16-17 has a wheel in the middle of a wheel, going any of four ways without turning. Read on this side as two wheels crossing at right angles, each going both ways. Script: `05_exploratory/crossed_wheels_check.py`.
+
+| a page with the turn in it can reach | one wheel | two crossed |
+|---|---|---|
+| turning smoothly | a circle; some directions 88 degrees away | the whole sphere |
+| clicking by quarter turns | 4 positions | 24 positions, 6 directions |
+| clicking by eighth turns | 8 positions | no end found: over 64,000, within 2.3 degrees of every direction |
+
+- **For the base:** it is the owner's own step, fill the circle, flip sideways, fill the sphere.
+- **For the computer:** practical. Turns about two crossed directions, together with one page selecting the change of another, are known to be enough for every quantum computation (Barenco and others 1995). Not built here.
+- The four faces, man, lion, ox and eagle, have been matched by some to Aquarius, Leo, Taurus and Scorpio (https://www.thecollector.com/four-living-creatures-bible/), a quarter of the zodiac apart. Kept as the source of the idea, not as evidence.
+

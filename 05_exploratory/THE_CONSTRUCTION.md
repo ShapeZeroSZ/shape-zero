@@ -81,6 +81,8 @@ It then is the system of 3 × 3 tables. It gains *three alike* and "through anot
 | A character and its shadow make one: exactly one of the two is awake for any page. With side workers mixing 2/3 and 1/3 the wheel still computes exactly if it settles after every worker, and less surely the longer it waits; best with the shadow opposite | the owner's mixing and shadow, the shares chosen on this side; predicted, then checked, with one miss | `smooth_test.py` |
 | The parts run together as one machine: wheel of 36, shadows across, mixing and settling, selecting, three-step clock, healing, and the return; 20 different jobs right and every page blank after, 20 of 20; an altered page is not mended | the owner's ingredients, the joining done on this side; predicted, then checked, with one miss | `whole_machine_test.py` |
 | Two parted partners: the machine as it is scores 2, the most for any ordinary machine; with the equation's turn in the mixing, 2√2, the most for quantum physics. Settling by the square of the size, and the pair being one thing, are put in, not derived | asked by the owner; predicted, then checked; known physics | `pair_test.py` |
+| If the chance of an answer depends only on its amount and the whole can be split in three, the chance must be the size squared; splits in two do not force it | asked by the owner, proved on this side; known in a stronger form (Gleason) | `SQUARE_RULE.md`, `square_rule_check.py` |
+| One wheel reaches a circle; two crossed at right angles reach the whole sphere, smoothly or by eighth turns | the owner's lead from Ezekiel, read on this side; known geometry, checked | `crossed_wheels_check.py` |
 
 All scripts are in this folder; `construction_picture.py` draws the picture.
 
