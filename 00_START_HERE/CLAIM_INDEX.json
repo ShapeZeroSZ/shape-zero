@@ -3949,6 +3949,18 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1272,
+   "section": "The middle is the focus (2027-01-01)",
+   "text": "**Settled by the owner (2027-01-01)** for the one that did not fit: \"how 2 is 1 and the answer is that 2 is 0. So if 2 is 0 there is no separation so that's likeness.\" (Typed as 0,1,2; taken here as 2,0,1, the order that",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -40438,7 +40450,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3167,
+  "doc_claims": 3168,
   "scripts": 259
  }
 }

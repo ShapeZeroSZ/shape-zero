@@ -1269,3 +1269,6 @@ how 0 is 2 things and the middle becomes what focus is and the first and last is
 **What the algebra says.** With 0, 1, 2 as the three keys of a clock, the middle one is exactly what carries the first to the last, in all six orders (up to direction; `05_exploratory/six_orders_check.py` has the directions). With 0, 1, 2
 taken as plain numbers this is not so. By the pattern of the others the answer to 2,0,1 would be "2 is 0"; the owner says "0 is 1", so either the pattern is not meant strictly or that one is different.
 
+**Settled by the owner (2027-01-01)** for the one that did not fit: "how 2 is 1 and the answer is that 2 is 0. So if 2 is 0 there is no separation so that's likeness." (Typed as 0,1,2; taken here as 2,0,1, the order that asks it.) The pattern
+now holds for the four orders given. It agrees with the arithmetic of difference, where 0 is "no difference". The owner likens it to Zen and to a marriage; that is meaning, not evidence.
+
