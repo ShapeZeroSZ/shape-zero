@@ -907,6 +907,58 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/RUNS_ITSELF_PREDICTIONS.md",
+   "line": 29,
+   "section": "Result (added after the run; predictions above unchanged, commit 649e1f2)",
+   "text": "| Keeps going | **hit**: 0 of 180 go out, 0 stuck or repeating | **hit**: 0 and 0 of 448 |",
+   "numbers": [
+    "180",
+    "448"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/RUNS_ITSELF_PREDICTIONS.md",
+   "line": 30,
+   "section": "Result (added after the run; predictions above unchanged, commit 649e1f2)",
+   "text": "| All six matter | **hit**: all six used; direction changes what comes up later in 104 of 105 pairs | fails: 0 of 256 (as expected) |",
+   "numbers": [
+    "104",
+    "105",
+    "256"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/RUNS_ITSELF_PREDICTIONS.md",
+   "line": 31,
+   "section": "Result (added after the run; predictions above unchanged, commit 649e1f2)",
+   "text": "| Not noise | **MISS**: median 0.83, mark 0.5. Not pure noise either: no start above 0.84 | hit: 0.19 |",
+   "numbers": [
+    "0.83",
+    "0.84",
+    "0.19"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/RUNS_ITSELF_PREDICTIONS.md",
+   "line": 32,
+   "section": "Result (added after the run; predictions above unchanged, commit 649e1f2)",
+   "text": "| Makes lasting pieces | **MISS**: 0 of 180 | **MISS**: 0 of 448 |",
+   "numbers": [
+    "180",
+    "448"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
    "line": 8,
    "section": "The construction",
@@ -4002,6 +4054,18 @@
    "text": "- **Not at 2 parts:** 16 of 256. There the order never matters, and difference alone is not enough. So computing begins at the second doubling.",
    "numbers": [
     "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1293,
+   "section": "Running by itself (2027-01-01)",
+   "text": "## Running by itself (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
    ],
    "status": []
   },
@@ -40513,7 +40577,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3172,
+  "doc_claims": 3177,
   "scripts": 261
  }
 }

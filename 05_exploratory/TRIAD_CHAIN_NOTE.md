@@ -1290,3 +1290,11 @@ The owner: "this should also work as a computational system with the arrangement
 **Limits.** The wiring, the memory, and reading a result and striking the next key by it are supplied from outside; nothing here runs by itself. Very many systems can compute everything, so this does not single this one out, and it
 is no faster than an ordinary computer. The 0, 1, 2 arrangements enter only through difference and direction; a machine whose basic digit is the 2 itself has not been tried.
 
+## Running by itself (2027-01-01)
+
+The owner: "All six matter as they all are perspectives." Predictions, result and limits: `RUNS_ITSELF_PREDICTIONS.md`; script `05_exploratory/runs_itself_test.py`.
+
+![runs itself](runs_itself.png)
+
+With the six arrangements as states and each pair of neighbours making the next, it keeps going from every start and all six matter (hits). It is less ordered than marked (miss) and makes no lasting pieces (miss), so it does not compute unaided.
+
