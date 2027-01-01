@@ -16,3 +16,21 @@ test is whether the owner's story holds *there*, not that it holds for any noise
 | **Control** | when pieces do not care who is beside them: none in 8 |
 
 **This side's expectation:** all hit; "it shapes the noise" close to its mark. That partners prefer to be neighbours is put in.
+
+---
+
+# Result (added after the run; predictions above unchanged, commit aac0b3c)
+
+Output: `emerge_output.txt`; picture `emerge.png`. **Correction:** the first run (`emerge_output_first.txt`) reported the control as "emerged in 8 of 8". That was a bug: runs in which nothing took over were counted as emerged. Fixed and run again on
+the same random numbers; only that line changed, to 0 of 8.
+
+| mark | result | verdict |
+|---|---|---|
+| Chance makes one | 40 of 40; median wait 470 rounds (50 to 2600), growing 90; spread/mean 0.90 | **hit** |
+| It holds | size 2: 3 of 40 grow; size 4: 1; size 6: 26; sizes 8 and 10: 40 of 40 | **hit** |
+| It shapes the noise | 95% of what lands beside it fits (chance 20%), and lands there 9.8 times as often | **hit** |
+| Many times over | large field: median 7 at takeover; small field: one structure in only 9 of 40 | **MISS** (the large-field half is met, the small-field half is not) |
+| Control | 0 of 8 | **hit** |
+
+Known physics (nucleation: how frost, crystals and raindrops begin). That partners prefer to be neighbours is put in, and the settings were searched for.
+

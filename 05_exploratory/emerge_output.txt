@@ -1,5 +1,5 @@
 small field 40 x 40, 40 runs, up to 10000 rounds: a structure emerged and filled the field in 40; waiting: median 470 (50 to 2600), spread/mean 0.90; growing after that: median 90; runs with one structure at takeover: 9 of 40
-same noise, pieces do not care who is beside them: emerged in 8 of 8
+same noise, pieces do not care who is beside them: emerged in 0 of 8
 planted by hand, share that goes on to grow: {2: '3 of 40', 4: '1 of 40', 6: '26 of 40', 8: '40 of 40', 10: '40 of 40'}
 pieces noise puts beside a structure: 95% fit it (chance 20%); noise lands there 9.8 times as often as far away
 large field 160 x 160, 8 runs: structures at takeover: [8, 12, 7, 7, 7, 6, 5, 4]  waiting: [60, 40, 140, 60, 40, 140, 50, 60]

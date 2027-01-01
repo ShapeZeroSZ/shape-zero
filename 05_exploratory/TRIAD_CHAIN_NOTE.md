@@ -1356,3 +1356,13 @@ and its inversion: two arrangements that together make the quiet one.
 The owner: "And it is ruling over disorder"; "Maybe feed it noise?" Predictions, result and limits: `NOISE_PREDICTIONS.md`; script `05_exploratory/noise_test.py`. With no rule that partners stay, and every joining able to be undone, stirring takes the share in
 pairs from 20.8% to 99.7%, provided there is empty room for the flashes given off. This replaces the keeping-together rule of "Reliable partners". The direction comes from the room being empty at the start, which is assumed.
 
+## Out of noise, and out of 0 (2027-01-01)
+
+The owner: "Enough noise and random chance would cause a structure like ours to emerge which holds then begins to shape the noise around it. Either that or randomly it would already be there many times over." Then: "that's not the only road to it ... I think the 0
+is enough. It causes both the order and the noise and it should compute them both." Predictions, results and limits: `EMERGE_PREDICTIONS.md` (script `05_exploratory/emerge_test.py`) and `ZERO_ALONE_PREDICTIONS.md` (script `05_exploratory/zero_alone_test.py`).
+
+![emerge](emerge.png)
+
+- **Emerge, hold, shape:** all three steps happen, in a narrow range of settings. Both of the owner's alternatives occur: how many structures there are depends on how much room there is. One mark missed (a small field usually had more than one).
+- **From 0:** 0, 01, 0110, 01101001, ... the whole and its inversion. Ordered read straight, noise read at the squares, and that noise grows the structure as random numbers do. The rules are supplied; the chance is not.
+

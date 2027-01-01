@@ -59,6 +59,7 @@ The old self stays at full strength, 1, and the whole grows by √2 in size, twi
 | Only at 8 parts do the threes overlap in every direction (each two share exactly one key) and behave as ones themselves: 7 keys, 7 threes | the owner's words; known, counted | `overlap_check.py` |
 | From 4 parts on, *difference* and *does the order matter* are together enough to compute anything a computer can; at 2 parts they are not | the owner's proposal; known logic, checked | `compute_check.py` |
 | The six arrangements are six ways of sending three things on, and deciding where to send is enough by itself to compute anything | the owner's proposal; known logic, checked | `routing_check.py` |
+| From a single 0, "the whole, then its inversion" gives a sequence that is wholly ordered read straight, and passes as noise read at the square places | the owner's claim that 0 causes both; known theorem, checked | `zero_alone_test.py` |
 
 All scripts are in this folder; `construction_picture.py` draws the picture.
 

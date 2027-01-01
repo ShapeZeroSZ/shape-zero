@@ -957,6 +957,59 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/EMERGE_PREDICTIONS.md",
+   "line": 29,
+   "section": "Result (added after the run; predictions above unchanged, commit aac0b3c)",
+   "text": "| Chance makes one | 40 of 40; median wait 470 rounds (50 to 2600), growing 90; spread/mean 0.90 | **hit** |",
+   "numbers": [
+    "40",
+    "40",
+    "470",
+    "50",
+    "2600",
+    "90",
+    "0.90"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/EMERGE_PREDICTIONS.md",
+   "line": 30,
+   "section": "Result (added after the run; predictions above unchanged, commit aac0b3c)",
+   "text": "| It holds | size 2: 3 of 40 grow; size 4: 1; size 6: 26; sizes 8 and 10: 40 of 40 | **hit** |",
+   "numbers": [
+    "40",
+    "26",
+    "10",
+    "40",
+    "40"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/EMERGE_PREDICTIONS.md",
+   "line": 31,
+   "section": "Result (added after the run; predictions above unchanged, commit aac0b3c)",
+   "text": "| It shapes the noise | 95% of what lands beside it fits (chance 20%), and lands there 9.8 times as often | **hit** |",
+   "numbers": [
+    "95",
+    "20"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/EMERGE_PREDICTIONS.md",
+   "line": 32,
+   "section": "Result (added after the run; predictions above unchanged, commit aac0b3c)",
+   "text": "| Many times over | large field: median 7 at takeover; small field: one structure in only 9 of 40 | **MISS** (the large-field half is met, the small-field half is not) |",
+   "numbers": [
+    "40"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
    "file": "./05_exploratory/NOISE_PREDICTIONS.md",
    "line": 9,
    "section": "Feeding it noise: predictions, committed before any run",
@@ -1219,7 +1272,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 68,
+   "line": 69,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1231,7 +1284,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 73,
+   "line": 74,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1242,7 +1295,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 79,
+   "line": 80,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1255,7 +1308,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 86,
+   "line": 87,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1267,7 +1320,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 88,
+   "line": 89,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -4454,6 +4507,32 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1359,
+   "section": "Out of noise, and out of 0 (2027-01-01)",
+   "text": "## Out of noise, and out of 0 (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1367,
+   "section": "Out of noise, and out of 0 (2027-01-01)",
+   "text": "- **From 0:** 0, 01, 0110, 01101001, ... the whole and its inversion. Ordered read straight, noise read at the squares, and that noise grows the structure as random numbers do. The rules are supplied; the chance is not.",
+   "numbers": [
+    "01",
+    "0110",
+    "01101001"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -4530,6 +4609,49 @@
    ],
    "status": [
     "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/ZERO_ALONE_PREDICTIONS.md",
+   "line": 26,
+   "section": "Result (added after the run; predictions above unchanged, commit e03d727)",
+   "text": "| Noise | squeezes to 99.1%; all 256 patterns occur; rarest/commonest 0.84 (ordinary random numbers: 0.91) | **hit**, narrowly on the first |",
+   "numbers": [
+    "256",
+    "0.84",
+    "0.91"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/ZERO_ALONE_PREDICTIONS.md",
+   "line": 27,
+   "section": "Result (added after the run; predictions above unchanged, commit e03d727)",
+   "text": "| Computes both | 15 of 16 grow (random numbers: 16 of 16); median wait 785 against 665 | **hit** |",
+   "numbers": [
+    "15",
+    "16",
+    "16",
+    "16",
+    "785",
+    "665"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/ZERO_ALONE_PREDICTIONS.md",
+   "line": 29,
+   "section": "Result (added after the run; predictions above unchanged, commit e03d727)",
+   "text": "- Two marks were passed with little to spare, and the sequence at the squares has slightly more ones (0.5045) at this length than it has in the long run (0.5).",
+   "numbers": [
+    "0.5045"
+   ],
+   "status": [
+    "VERIFIED"
    ]
   },
   {
@@ -41051,7 +41173,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3213,
+  "doc_claims": 3222,
   "scripts": 267
  }
 }
