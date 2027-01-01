@@ -896,6 +896,273 @@
    ]
   },
   {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 1,
+   "section": "Check-in, 2027-01-01",
+   "text": "# Check-in, 2027-01-01",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 3,
+   "section": "Check-in, 2027-01-01",
+   "text": "> **NOT PART OF THE MODEL.** Exploratory. Asked for by the owner (2027-01-01): \"I should probably have you write it up and commit it to the repo. We kept solid records",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 9,
+   "section": "What this folder is",
+   "text": "From 2026-12-31 to 2027-01-01 the owner built a construction of their own and a machine out of their six arrangements of 0, 1 and 2.",
+   "numbers": [
+    "2026",
+    "12",
+    "31",
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 19,
+   "section": "The record, checked",
+   "text": "| every saved printout, run again in a throw-away copy of the folder | **78 of 78 the same, line for line**: the 77 of the tests and 1 written for this check-in (lines giving running time aside) | `rerun_all.py` |",
+   "numbers": [
+    "78",
+    "78",
+    "77"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 20,
+   "section": "The record, checked",
+   "text": "| commits named in the documents and script headers | 23, all exist | `record_check.py` |",
+   "numbers": [
+    "23"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 21,
+   "section": "The record, checked",
+   "text": "| pictures shown in the documents | 36, all exist | `record_check.py` |",
+   "numbers": [
+    "36"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 22,
+   "section": "The record, checked",
+   "text": "| scripts named in the documents | 84, all exist | `record_check.py` |",
+   "numbers": [
+    "84"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 23,
+   "section": "The record, checked",
+   "text": "| commits that committed predictions before a run | 23; **not one line of those predictions has changed since**; none of the 23 holds a result of the test it registers | `record_check.py` |",
+   "numbers": [
+    "23",
+    "23"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 24,
+   "section": "The record, checked",
+   "text": "| files outside this folder changed in this phase | **none**, in 140 commits (110 in this folder, 30 regenerating the claim index) | `record_check.py` |",
+   "numbers": [
+    "140",
+    "110",
+    "30"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 38,
+   "section": "What was found, in short",
+   "text": "- rows that compute by passing, workers that write, pages that select workers, running everything backward, a three-step clock, healing, one wheel of 36 with each negative opposite, smooth mixing, all in one machine;",
+   "numbers": [
+    "36"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 39,
+   "section": "What was found, in short",
+   "text": "- each part is a known method (Fredkin, Bennett 1973, Nakamura 1974, Barrington 1989, Cook 2004; credited where used);",
+   "numbers": [
+    "1973",
+    "1974",
+    "1989",
+    "2004"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 49,
+   "section": "The 23 tests with predictions committed first",
+   "text": "## The 23 tests with predictions committed first",
+   "numbers": [
+    "23"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 66,
+   "section": "The 23 tests with predictions committed first",
+   "text": "| f466091 | One wheel of 36 for every job | **miss**: without workers sent by \"no\", half the rules are out of reach |",
+   "numbers": [
+    "36"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 69,
+   "section": "The 23 tests with predictions committed first",
+   "text": "| 3578122 | The whole machine | **miss**, on the good side: with a knock every 1,000 wakings it did better than predicted |",
+   "numbers": [
+    "3578122",
+    "000"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 72,
+   "section": "The 23 tests with predictions committed first",
+   "text": "| ffc1db6 | The crossed wheel in the machine | **miss**: 18 of 20 runs unharmed by knocks, at least 19 predicted |",
+   "numbers": [
+    "18",
+    "20",
+    "19"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 77,
+   "section": "The 23 tests with predictions committed first",
+   "text": "- **Misses.** 8 of the 23 had at least one miss (counted by hand from the sections). Each is recorded where it happened; none was removed.",
+   "numbers": [
+    "23"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 104,
+   "section": "What this check does not cover",
+   "text": "- One place says a bound was \"shown here to be reached\": Wu and Duan (2008) proved the bound for several machines asked at once and left open whether it can be reached.",
+   "numbers": [
+    "2008"
+   ],
+   "status": [
+    "OPEN",
+    "PROVED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 105,
+   "section": "What this check does not cover",
+   "text": "- Two web searches on 2027-01-01 found no later paper settling it, either way. It is not claimed as new until the literature has been properly checked.",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 110,
+   "section": "The repository",
+   "text": "- **Main is behind.** Before this check-in's own commit, this branch held 151 commits that main does not have, and main does not have this folder.",
+   "numbers": [
+    "151"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 111,
+   "section": "The repository",
+   "text": "- 11 of the 151 are model work from 2026-10-02 to 2026-11-13, among them Phase 2.1 answered by target (`04_scripts/session/d8_passivity_targets.py`) and the u(3) benchmark read at t = 300.",
+   "numbers": [
+    "11",
+    "151",
+    "2026",
+    "10",
+    "02",
+    "2026",
+    "11",
+    "13"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 112,
+   "section": "The repository",
+   "text": "- Main's last commit is from 2026-10-01.",
+   "numbers": [
+    "2026",
+    "10"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 117,
+   "section": "Turning it toward the repository (proposed, not run)",
+   "text": "The owner (2027-01-01): \"Let's turn it towards the repo for testing. Finding hidden things quickly isn't my goal.\"",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/EMERGE_PREDICTIONS.md",
    "line": 5,
    "section": "A structure out of noise: predictions, committed before the measured run",
@@ -1237,7 +1504,21 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 8,
+   "line": 6,
+   "section": "The construction",
+   "text": "> **Check-in (2027-01-01):** `CHECK_IN.md`, with every saved printout run again, the written record checked against git, and where this meets the model's open questions.",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": [
+    "OPEN"
+   ]
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 10,
    "section": "The construction",
    "text": "**In the owner's words (2026-12-31): \"what is, what isn't, and the difference between them.\"**",
    "numbers": [
@@ -1249,7 +1530,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 27,
+   "line": 29,
    "section": "In order",
    "text": "**What it is for (the owner, 2026-12-31):** **\"It's doubling to stay what it is.\"**",
    "numbers": [
@@ -1261,7 +1542,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 29,
+   "line": 31,
    "section": "In order",
    "text": "**How it stays (the owner, 2026-12-31):** \"It can run forward and backwards through itself.\" And: \"it could go as far as it wants, it's a potential.\"",
    "numbers": [
@@ -1273,7 +1554,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 38,
+   "line": 40,
    "section": "As an equation",
    "text": "**Corrected by the owner (2026-12-31): \"The ghost can't be fainter otherwise there's no need to double. It ends.\"** So at the equal split the rule is, undivided,",
    "numbers": [
@@ -1285,7 +1566,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 44,
+   "line": 46,
    "section": "As an equation",
    "text": "**A variant (2027-01-01), proposed on this side when the owner asked how the equation would have to change for the \u221a2 and \u221a3 systems to be equal.** Building stays as it is. Combining two things becomes, at 8 parts,",
    "numbers": [
@@ -1297,7 +1578,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 57,
+   "line": 59,
    "section": "What stands",
    "text": "| A whole can run forward and back **through itself** and return exactly, at every size tried (to 64 parts) | the owner's words; known, checked | `through_itself_check.py` |",
    "numbers": [
@@ -1307,7 +1588,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 58,
+   "line": 60,
    "section": "What stands",
    "text": "| What a whole does **to something else**, its inversion undoes at 1, 2, 4, 8 parts and not at 16 | known, checked | `inversion_check.py` |",
    "numbers": [
@@ -1317,7 +1598,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 59,
+   "line": 61,
    "section": "What stands",
    "text": "| Past 8, the largest stretch is \u221a2 for each doubling | **the owner's prediction, then measured to 128 parts, now proved for every size** (`ROOT_TWO_PROOF.md`; known since 2009, Biss and others) | `root_two_check.py`, `r",
    "numbers": [
@@ -1330,7 +1611,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 61,
+   "line": 63,
    "section": "What stands",
    "text": "| The old self stays in the whole unturned and at full strength, and the whole grows \u221a2 each doubling (as shares of 1: the old self is \u221a2 less each time) | follows from the equation, checked to 128 parts | `full_ghost_ch",
    "numbers": [
@@ -1340,7 +1621,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 62,
+   "line": 64,
    "section": "What stands",
    "text": "| A three-step clock (x to y to z and back to x) runs in **every** combination at 4 and 8 parts, and only in some from 16 on | the owner's requirement; known, counted | `clock_check.py` |",
    "numbers": [
@@ -1350,7 +1631,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 63,
+   "line": 65,
    "section": "What stands",
    "text": "| Label each direction by is / isn't, one question for each doubling: two directions multiplied give the one where they differ, up to a sign | known, checked to 32 parts | `difference_check.py` |",
    "numbers": [
@@ -1360,7 +1641,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 70,
+   "line": 72,
    "section": "What stands",
    "text": "| A row of the six arrangements, moving and turning one another, computes every yes/no rule of three inputs with nothing touched after the start; the 4-part keys manage 16 of 256 | the owner's \"reactive computer\"; worked",
    "numbers": [
@@ -1371,7 +1652,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 71,
+   "line": 73,
    "section": "What stands",
    "text": "| Unchanging workers can write answers that are themselves read as the next question, without end: not with arrangements of three or four things; with the 60 even arrangements of five, yes | the owner's \"the ones that do",
    "numbers": [
@@ -1381,7 +1662,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 73,
+   "line": 75,
    "section": "What stands",
    "text": "| Run backward once, last to first, every working page is blank again and the kept answer stays; the pages can be used again | the owner's \"returns at the end\", matched on this side to a known method (Bennett 1973); pred",
    "numbers": [
@@ -1393,7 +1674,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 74,
+   "line": 76,
    "section": "What stands",
    "text": "| A three-step clock in each place keeps the whole machine in time with no common beat; two steps or none fail; the order of workers within one job is still set from outside | the owner's three-step clock; predicted, the",
    "numbers": [
@@ -1405,7 +1686,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 76,
+   "line": 78,
    "section": "What stands",
    "text": "| Any worker can be carried by a chain of three, and each of those again, with the same work at every size (built in, not arising by itself) | the owner's chains of workers; true by construction, checked to 3,888 | `heal",
    "numbers": [
@@ -1415,7 +1696,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 77,
+   "line": 79,
    "section": "What stands",
    "text": "| Three workers leaving every filled place, a mark met twice cancelling: the starting figure comes back whole as 3, 9, 27 copies, each point's origin intact; true of any starting figure, not only the twelve | the owner's",
    "numbers": [
@@ -1425,7 +1706,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 78,
+   "line": 80,
    "section": "What stands",
    "text": "| Twelve points with three workers each are 12 different characters and 36 different workers by relative position alone, once one tip is first; marking the middle does not do it | the owner's twelve characters; counted |",
    "numbers": [
@@ -1436,7 +1717,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 79,
+   "line": 81,
    "section": "What stands",
    "text": "| One wheel of 36 workers, always in the same order, does all 256 rules of three inputs within two turns; a job is only which of them are marked to act; without workers sent by \"no\", half the rules are out of reach | the",
    "numbers": [
@@ -1450,7 +1731,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 80,
+   "line": 82,
    "section": "What stands",
    "text": "| On the wheel of 36, if every character faces its negative straight across, a single turn does all 256 rules, for every one of the 46,080 such wheels; next to each other, only 60% of wheels manage it | the owner's \"oppo",
    "numbers": [
@@ -1464,7 +1745,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 81,
+   "line": 83,
    "section": "What stands",
    "text": "| A character and its shadow make one: exactly one of the two is awake for any page. With side workers mixing 2/3 and 1/3 the wheel still computes exactly if it settles after every worker, and less surely the longer it w",
    "numbers": [
@@ -1477,7 +1758,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 82,
+   "line": 84,
    "section": "What stands",
    "text": "| The parts run together as one machine: wheel of 36, shadows across, mixing and settling, selecting, three-step clock, healing, and the return; 20 different jobs right and every page blank after, 20 of 20; an altered pa",
    "numbers": [
@@ -1492,7 +1773,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 86,
+   "line": 88,
    "section": "What stands",
    "text": "| With the equation's turn built into the machine and settling only at the end, one thing hidden in 32 drawers is found in 8 looks with 99.92 in a hundred, for every place; an ordinary machine reaches at most 28.1. It fa",
    "numbers": [
@@ -1506,7 +1787,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 87,
+   "line": 89,
    "section": "What stands",
    "text": "| One wheel is the numbers of 2 parts, two crossed wheels those of 4 parts. In a game with two pairs prepared apart, two wheels reach 8.485; one wheel reaches the same only with one page shared by all, which nobody could",
    "numbers": [
@@ -1516,7 +1797,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 88,
+   "line": 90,
    "section": "What stands",
    "text": "| Something hidden in one of four places is found in one try, always; with 8, 16 and 32 places one try gives 78, 47 and 26 in a hundred. Four is the only case where it is certain | the owner's \"it should only take 1 try\"",
    "numbers": [
@@ -1532,7 +1813,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 89,
+   "line": 91,
    "section": "What stands",
    "text": "| A number of 8 parts with its newest key held is two partners held as one thing: four wheels, one partner turned by the keys of the whole, the other by those of its inversion. The plain number 1 is a perfectly joined pa",
    "numbers": [
@@ -1542,7 +1823,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 90,
+   "line": 92,
    "section": "What stands",
    "text": "| Four double wheels side by side, one try each, on 32 drawers: no machines trying at once can pass 61 in a hundred (the four read together: 58; apart: 37); four at once are sure only up to 11 drawers, and 32 need 14 sid",
    "numbers": [
@@ -1561,7 +1842,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 91,
+   "line": 93,
    "section": "What stands",
    "text": "| With the inner wheel turned smoothly, 158.41 degrees instead of whole clicks, four tries one after another find the thing hidden in 32 drawers always: 100 in a hundred, every drawer. Whole quarter or eighth clicks neve",
    "numbers": [
@@ -1577,7 +1858,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 98,
+   "line": 100,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1589,7 +1870,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 103,
+   "line": 105,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1600,7 +1881,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 109,
+   "line": 111,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1613,7 +1894,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 113,
+   "line": 115,
    "section": "What is open",
    "text": "- One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it. A three-step clock run on the whole always holds something still: one key, or one whole three. With one key held, ",
    "numbers": [
@@ -1628,7 +1909,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 116,
+   "line": 118,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1640,7 +1921,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 118,
+   "line": 120,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -7159,6 +7440,28 @@
    "text": "- Long's turn is known (2001); what is shown here is only that the owner's machine carries it.",
    "numbers": [
     "2001"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1885,
+   "section": "Check-in (2027-01-01)",
+   "text": "## Check-in (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1894,
+   "section": "Check-in (2027-01-01)",
+   "text": "- not one line of the 23 sets of committed predictions has changed;",
+   "numbers": [
+    "23"
    ],
    "status": []
   },
@@ -41767,6 +42070,24 @@
    "docstring": " reactive_check.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"I don't think it stops, maybe it does with the inversion but I'd guess it's a reactive computer ... a context aware s"
   },
   {
+   "file": "./05_exploratory/record_check.py",
+   "lines": 74,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " record_check.py -- EXPLORATORY. The check-in's second tool: checks the written record of this folder against git, without running anything.    CITED     every commit named in this folder's documents "
+  },
+  {
+   "file": "./05_exploratory/rerun_all.py",
+   "lines": 70,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " rerun_all.py -- EXPLORATORY. The check-in tool: runs every script in this folder that has a saved printout again, and compares the two.  Each script runs in a throw-away copy of this folder, beside l"
+  },
+  {
    "file": "./05_exploratory/return_test.py",
    "lines": 66,
    "banner": false,
@@ -42062,6 +42383,15 @@
    "fixes": [],
    "predictions": 0,
    "docstring": " two_figures_test.py -- EXPLORATORY, not part of the model. Two things set down at rest in this repository's grid of places: do they move toward each other, apart, or not at all? Marks: TWO_FIGURES_PR"
+  },
+  {
+   "file": "./05_exploratory/two_key_moves_check.py",
+   "lines": 20,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " two_key_moves_check.py -- EXPLORATORY, for CHECK_IN.md; not a test of the model and no prediction. Known algebra (Spin(6) = SU(4)), checked.  In four_wheels_test.py, with one key of the 8-part number"
   },
   {
    "file": "./05_exploratory/two_meets_three.py",
@@ -44064,7 +44394,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3443,
-  "scripts": 296
+  "doc_claims": 3468,
+  "scripts": 299
  }
 }

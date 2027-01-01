@@ -1881,3 +1881,19 @@ Long (2001, https://arxiv.org/abs/quant-ph/0106071) showed that if all the turns
   - Long's turn is known (2001); what is shown here is only that the owner's machine carries it.
   - The turn comes from the formula.
   - "Never sure with eighth clicks" was checked only for this way of searching, with each of the eight turns a whole number of clicks. Whether some other arrangement of eighth clicks and extra pages could be sure in four tries was not tested.
+
+## Check-in (2027-01-01)
+
+The owner: "Let's turn it towards the repo for testing. Finding hidden things quickly isn't my goal." Then: "I should probably have you write it up and commit it to the repo. We kept solid records until now so a check in is in order."
+
+Write-up: `CHECK_IN.md`. Tools: `rerun_all.py` and `record_check.py`, with their printouts beside them. Also `two_key_moves_check.py`.
+
+- **Every saved printout, run again:** all the same, line for line.
+- **The written record against git:**
+  - every commit, picture and script named exists;
+  - not one line of the 23 sets of committed predictions has changed;
+  - nothing outside this folder changed.
+- **Where this meets the model** (last section of `CHECK_IN.md`):
+  - one key held is the model's J at D8;
+  - the three-step clock is proposed as a test of whether J-compatibility can be derived. Not run.
+

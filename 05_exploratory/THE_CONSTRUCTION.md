@@ -2,6 +2,8 @@
 
 > **NOT PART OF THE MODEL.** Exploratory. The construction is the owner's; the mathematics in it is known. Working, checks and
 > failures are in `TRIAD_CHAIN_NOTE.md`.
+>
+> **Check-in (2027-01-01):** `CHECK_IN.md`, with every saved printout run again, the written record checked against git, and where this meets the model's open questions.
 
 ![the construction](construction.png)
 
