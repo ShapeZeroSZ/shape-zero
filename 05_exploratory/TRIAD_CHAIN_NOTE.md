@@ -1200,3 +1200,17 @@ Script: `05_exploratory/string_check.py`, output beside it. Known physics of a s
 **Differences and limits.** The string doubles *inwards*, into halves of a fixed line; the construction doubles *outwards*, into new directions. The string also has notes 3, 5, 6, 7, which doubling never
 reaches. How high the first note is depends on the string's length, tightness and weight, so there is still no size. None of this is evidence; it is a second, exact picture of the same move.
 
+## The threes overlap (2027-01-01)
+
+The owner, of the string: "No, wrong, because the first three is 1, the second three is 2, and they overlap in every and all directions." Script: `05_exploratory/overlap_check.py`, output beside it. Known (the Fano plane), counted. The
+reading, "a three can be treated as a one", is this side's.
+
+![overlap](overlap.png)
+
+- **Correction to "The string":** notes 3, 5, 6, 7 are not missed by the construction. From the doubled keys 1, 2, 4, taking differences gives all seven.
+- **They overlap in every direction at 8 parts, and only there** among the sizes counted: 21 of 21 pairs of threes share exactly one key. At 16, 315 of 595 pairs overlap; at 32, 3,255 of 11,935. At 4 there is only one three.
+- **A three is a one, at 8:** there are as many threes as keys (7 and 7), each key lies in three threes as each three holds three keys, and the threes, taken as ones, form threes in the same pattern. At 16 there
+  are 15 keys and 35 threes, so they cannot trade places.
+
+This is the edge at 8 once more, in a form that says what is special about it: the level where the parts and the groups of parts are the same pattern. It is not independent evidence.
+

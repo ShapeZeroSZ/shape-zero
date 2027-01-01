@@ -1005,7 +1005,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 65,
+   "line": 66,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1017,7 +1017,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 70,
+   "line": 71,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1028,7 +1028,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 76,
+   "line": 77,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1041,7 +1041,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 83,
+   "line": 84,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1053,7 +1053,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 85,
+   "line": 86,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -3815,6 +3815,56 @@
     "2027",
     "01",
     "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1203,
+   "section": "The threes overlap (2027-01-01)",
+   "text": "## The threes overlap (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1211,
+   "section": "The threes overlap (2027-01-01)",
+   "text": "- **They overlap in every direction at 8 parts, and only there** among the sizes counted: 21 of 21 pairs of threes share exactly one key. At 16, 315 of 595 pairs overlap; at 32, 3,255 of 11,935. At 4 there is only one th",
+   "numbers": [
+    "21",
+    "21",
+    "16",
+    "315",
+    "595",
+    "32",
+    "255",
+    "11"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1212,
+   "section": "The threes overlap (2027-01-01)",
+   "text": "- **A three is a one, at 8:** there are as many threes as keys (7 and 7), each key lies in three threes as each three holds three keys, and the threes, taken as ones, form threes in the same pattern. At 16 there",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1213,
+   "section": "The threes overlap (2027-01-01)",
+   "text": "are 15 keys and 35 threes, so they cannot trade places.",
+   "numbers": [
+    "15",
+    "35"
    ],
    "status": []
   },
@@ -38155,6 +38205,15 @@
    "docstring": " missing_steps_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"I might be skipping doubling ... or maybe not doing enough.\"   A  how many independent ways to move does each ve"
   },
   {
+   "file": "./05_exploratory/overlap_check.py",
+   "lines": 46,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " overlap_check.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"the first three is 1, the second three is 2, and they overlap in every and all directions\". Threes: the three-step clo"
+  },
+  {
    "file": "./05_exploratory/room_check.py",
    "lines": 66,
    "banner": false,
@@ -40281,7 +40340,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3156,
-  "scripts": 256
+  "doc_claims": 3160,
+  "scripts": 257
  }
 }
