@@ -27,6 +27,7 @@ PREDICTIONS, committed before any run of the test (the parts were first tried fo
      the clock          (nobody waits) under 50 on average; this side's guess
   KNOCKS   a knock of a clock, hand or note every 1,000 wakings: unharmed in at least 19 of 20.
 Added after the first run, which had 18 of 20 unharmed (a miss): `again`, 400 more runs with knocks, and a count of second knocks on a place not yet mended.
+Added for one_try_test.py: inner marks 2 and 3, a worker sent by the left page's no or yes, as on the outer wheel. Not used here; output unchanged.
 usage: python3 crossed_machine_test.py [picture.png | again]
 """
 import itertools
@@ -66,8 +67,8 @@ def program(h, rounds, undo=True, second=True):
     return p
 
 
-def turn(ways, size, p, wheel, way, shares):
-    col = ways[:, p]; no, yes = col == NO, col == YES; c, s = np.cos(np.pi / 4), way * np.sin(np.pi / 4)
+def turn(ways, size, p, wheel, way, shares, sent=True):
+    col = ways[:, p]; no, yes = (col == NO) & sent, (col == YES) & sent; c, s = np.cos(np.pi / 4), way * np.sin(np.pi / 4)
     if wheel == "B": return ways, size if shares else size * np.where(no, c - 1j * s, np.where(yes, c + 1j * s, 1))
     other = ways.copy(); other[no, p] = YES; other[yes, p] = NO; both = no | yes
     stay, go = (np.where(both, .5, 1), np.where(both, .5, 0)) if shares else (np.where(both, c, 1), np.where(no, s, np.where(yes, -s, 0)))
@@ -95,7 +96,7 @@ def run(prog, seed=0, rate=0., clock=True, shares=False, settle=False, top=3):
         if J:
             write, look, outer, back, inner = J; p = i * top + write
             if h < 8:
-                if inner and inner[h]: ways, size = turn(ways, size, p, *INNER[h], shares); most = max(most, len(size))
+                if inner and inner[h]: ways, size = turn(ways, size, p, *INNER[h], shares, inner[h] == 1 or ways[:, ((i - 1) % W) * top + look] == (NO if inner[h] == 2 else YES)); most = max(most, len(size))
             elif outer:
                 w = 43 - h if back else h - 8
                 if outer[w]: ways[:, p] = ACTS[back, w, ways[:, ((i + WH[w][2] - 1) % W) * top + look], ways[:, p]]
