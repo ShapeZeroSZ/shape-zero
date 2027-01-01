@@ -1455,3 +1455,18 @@ Read on this side as three layers: the rule | workers (fixed pieces) | pages (pi
 
 **Still not shown.** The order in which pages pass is set from outside, and every answer uses a new blank page.
 
+## Pages that pick the next worker (2027-01-01)
+
+The owner: "the computer doesn't do the writing, it selects writers for it"; and, offered as "only a lead": "The king is the 0 that the 12 cast their crown to ... the 0 is the one no one has ever seen. So not even the workers see the king." Script, with predictions committed first (ec00f52): `05_exploratory/select_test.py`, output beside it.
+
+A worker waits on one of three roads, the 0 on the other two. A written page is used as the junction. What comes out on the reading road, the worker or the 0, passes the blank page; then all go back through the same junction.
+
+- **ZERO: hit.** Passing the 0 changes none of the six, and none of the six changes the 0. (True by what the 0 is.) No piece can tell by passing whether the 0 was there.
+- **SELECT: hit.** Rule 110, 120 places, 110 rounds, the six only: 13,200 of 13,200 answers right; 211,200 workers sent, all home and unchanged.
+- **So the six suffice once written pages select the workers.** Passing alone was shown impossible for them (`workers_write_test.py`). Every selection is between a worker and the 0.
+- **The two roles of the six are both needed:** turning what passes, and sending on.
+
+**Still from outside:** the timetable (which page is used as junction when, and the going back), the laid-out workers, and a new blank page for each answer.
+
+**Kept as the owner's imagery, not as evidence:** the helper, the one who goes out once and returns, the twelve. Checked facts beside it: two interlocked triangles have 12 corner points (6 tips, 6 crossings); the icosahedron, whose turnings are the sixty of the previous section, has 12 corners round a centre that no turning moves. This side went looking for these after the image was given.
+
