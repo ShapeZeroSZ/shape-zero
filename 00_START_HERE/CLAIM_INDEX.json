@@ -896,6 +896,51 @@
    ]
   },
   {
+   "file": "./05_exploratory/NOISE_PREDICTIONS.md",
+   "line": 9,
+   "section": "Feeding it noise: predictions, committed before any run",
+   "text": "| **Noise helps** (the owner's suggestion) | with much room, 10% stirring settles at least twice the share that no stirring does |",
+   "numbers": [
+    "10"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/NOISE_PREDICTIONS.md",
+   "line": 10,
+   "section": "Feeding it noise: predictions, committed before any run",
+   "text": "| **Settles without the law** | with much room and 10% stirring, at least 90% in pairs |",
+   "numbers": [
+    "10",
+    "90"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/NOISE_PREDICTIONS.md",
+   "line": 11,
+   "section": "Feeding it noise: predictions, committed before any run",
+   "text": "| **Needs somewhere to send the disorder** | with room 1,000 the share is at least 20 points lower than with room 100,000 |",
+   "numbers": [
+    "000",
+    "20",
+    "100",
+    "000"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/NOISE_PREDICTIONS.md",
+   "line": 12,
+   "section": "Feeding it noise: predictions, committed before any run",
+   "text": "| **Too much noise breaks it** | with the room 95% filled with flashes, under 30% in pairs |",
+   "numbers": [
+    "95",
+    "30"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/RUNS_ITSELF_PREDICTIONS.md",
    "line": 10,
    "section": "Does it run by itself? Predictions, committed before any run",
@@ -38645,6 +38690,15 @@
    "docstring": " missing_steps_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"I might be skipping doubling ... or maybe not doing enough.\"   A  how many independent ways to move does each ve"
   },
   {
+   "file": "./05_exploratory/noise_test.py",
+   "lines": 42,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " noise_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"And it is ruling over disorder\" / \"Maybe feed it noise?\" Marks: NOISE_PREDICTIONS.md, committed before any run. No rule s"
+  },
+  {
    "file": "./05_exploratory/overlap_check.py",
    "lines": 46,
    "banner": false,
@@ -40825,7 +40879,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3196,
-  "scripts": 264
+  "doc_claims": 3200,
+  "scripts": 265
  }
 }
