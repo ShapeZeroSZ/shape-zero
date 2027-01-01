@@ -1351,3 +1351,8 @@ and its inversion: two arrangements that together make the quiet one.
 
 **Limits.** Proton and electron are not each other's inversion (the proton is some 1,836 times heavier, and is made of parts). "Wanting" is a figure of speech: nothing here prefers anything, and no energy has been defined. Why partners should keep together is open.
 
+## Ruling over disorder, fed by noise (2027-01-01)
+
+The owner: "And it is ruling over disorder"; "Maybe feed it noise?" Predictions, result and limits: `NOISE_PREDICTIONS.md`; script `05_exploratory/noise_test.py`. With no rule that partners stay, and every joining able to be undone, stirring takes the share in
+pairs from 20.8% to 99.7%, provided there is empty room for the flashes given off. This replaces the keeping-together rule of "Reliable partners". The direction comes from the room being empty at the start, which is assumed.
+
