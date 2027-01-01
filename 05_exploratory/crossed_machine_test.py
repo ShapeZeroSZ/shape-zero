@@ -26,7 +26,8 @@ PREDICTIONS, committed before any run of the test (the parts were first tried fo
      settling last      (each page settles as soon as a job on it is done) 3.1; in 640 tries between 8 and 35 found
      the clock          (nobody waits) under 50 on average; this side's guess
   KNOCKS   a knock of a clock, hand or note every 1,000 wakings: unharmed in at least 19 of 20.
-usage: python3 crossed_machine_test.py [picture.png]
+Added after the first run, which had 18 of 20 unharmed (a miss): `again`, 400 more runs with knocks, and a count of second knocks on a place not yet mended.
+usage: python3 crossed_machine_test.py [picture.png | again]
 """
 import itertools
 import sys
@@ -76,11 +77,11 @@ def turn(ways, size, p, wheel, way, shares):
 
 def run(prog, seed=0, rate=0., clock=True, shares=False, settle=False, top=3):
     r = np.random.default_rng(seed); ways = np.full((1, W * top), NO, np.int8); size = np.ones(1, complex); n = [0] * W; say = [[(0, 0)] * 3 for _ in range(W)]
-    k = idle = knocks = mended = 0; most = 1; wake = []; S = len(prog)
+    k = idle = knocks = mended = double = 0; most = 1; wake = []; S = len(prog)
     while idle < 40 * W and k < 3_000_000:
         if not wake: wake = r.integers(0, W, 20000).tolist(); hit = (r.random(20000) < rate).tolist()
         i = wake.pop(); k += 1
-        if hit.pop(): j, q = int(r.integers(W)), int(r.integers(3)); c, h = say[j][q]; say[j][q] = ((c + int(r.integers(1, 3))) % 3, h) if r.random() < .5 else (c, (h + int(r.integers(1, 44))) % 44); knocks += 1
+        if hit.pop(): j, q = int(r.integers(W)), int(r.integers(3)); double += not say[j][0] == say[j][1] == say[j][2]; c, h = say[j][q]; say[j][q] = ((c + int(r.integers(1, 3))) % 3, h) if r.random() < .5 else (c, (h + int(r.integers(1, 44))) % 44); knocks += 1
         v = say[i]
         if not v[0] == v[1] == v[2]:
             x = v[0] if v[0] in v[1:] else v[1] if v[1] == v[2] else None
@@ -105,7 +106,7 @@ def run(prog, seed=0, rate=0., clock=True, shares=False, settle=False, top=3):
                 amt = np.abs(size) ** 2; seen = ways[r.choice(len(amt), p=amt / amt.sum()), p]; keep = ways[:, p] == seen; ways, size = ways[keep], size[keep]; size = size / np.sqrt((np.abs(size) ** 2).sum())
         say[i] = [(c, h)] * 3
     amt = size.real if shares else np.abs(size) ** 2; items = ways[:, ::top] == YES; drawer = items @ (1 << np.arange(W)[::-1])
-    rest = np.delete(ways, np.arange(0, W * top, top), axis=1); return dict(chance=np.bincount(drawer, amt, N), blank=bool((rest == NO).all()), whole=float(amt.sum()), done=all(v == S for v in n), most=most, knocks=knocks, mended=mended, wakings=k, size=size, drawer=drawer)
+    rest = np.delete(ways, np.arange(0, W * top, top), axis=1); return dict(chance=np.bincount(drawer, amt, N), blank=bool((rest == NO).all()), whole=float(amt.sum()), done=all(v == S for v in n), most=most, knocks=knocks, mended=mended, double=double, wakings=k, size=size, drawer=drawer)
 
 
 def one(a):
@@ -115,7 +116,7 @@ def one(a):
     if kind == "settle": kw = dict(settle=True)
     if kind == "clock": kw = dict(clock=False)
     if kind == "knocks": kw = dict(rate=1e-3)
-    o = run(program(h, rounds, **p), seed, **kw); return float(o["chance"][x]), o["blank"], o["whole"], o["done"], o["most"], o["knocks"], o["mended"], o["wakings"], o["chance"]
+    o = run(program(h, rounds, **p), seed, **kw); return float(o["chance"][x]), o["blank"], o["whole"], o["done"], o["most"], o["knocks"], o["double"], o["wakings"], o["chance"]
 
 
 def main():
@@ -132,6 +133,13 @@ def main():
         R = pool.map(one, [("knocks", int(r.integers(N)), 4, 5000 + s) for s in range(20)], chunksize=1); print("KNOCKS: unharmed (finished, same chance, pages blank) %d of 20; knocks in a run %d to %d; wakings about %d" % (sum(x[3] and x[1] and abs(x[0] - paper(4)) < 1e-9 for x in R), min(x[5] for x in R), max(x[5] for x in R), np.mean([x[7] for x in R])))
 
 
+def again(count=400):
+    with Pool(4) as pool: R = pool.map(one, [("knocks", s % N, 4, 9000 + s) for s in range(count)], chunksize=5)
+    good = [x[3] and x[1] and abs(x[0] - np.sin(9 * np.arcsin(N ** -.5)) ** 2) < 1e-9 for x in R]
+    print("KNOCKS, %d more runs (added after the first run): unharmed %d; harmed %d, of which %d had a second knock on a place before the first was mended" % (count, sum(good), count - sum(good), sum(x[6] > 0 and not g for x, g in zip(R, good))))
+
+
 if __name__ == "__main__":
-    main()
-    if len(sys.argv) > 1: from crossed_machine_picture import draw; draw(sys.argv[1])
+    if "again" in sys.argv: again()
+    elif len(sys.argv) > 1: from crossed_machine_picture import draw; draw(sys.argv[1])
+    else: main()

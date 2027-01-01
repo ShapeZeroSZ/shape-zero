@@ -1700,3 +1700,64 @@ Expectations for both were committed first (518cdd7) and both came out as expect
 - **For the computer:** practical. Turns about two crossed directions, together with one page selecting the change of another, are known to be enough for every quantum computation (Barenco and others 1995). Not built here.
 - The four faces, man, lion, ox and eagle, have been matched by some to Aquarius, Leo, Taurus and Scorpio (https://www.thecollector.com/four-living-creatures-bible/), a quarter of the zodiac apart. Kept as the source of the idea, not as evidence.
 
+## The crossed wheel in the machine, and what the second wheel is for (2027-01-01)
+
+The owner: "yes, build the crossed wheel into the machine". Predictions for both scripts were committed before any run (ffc1db6).
+
+### The machine with a wheel in the middle of the wheel
+
+Script: `05_exploratory/crossed_machine_test.py`; picture: `crossed_machine_picture.py`. Five places in a ring, waking at random, with the wheel of 36, shadows straight across, roads, the three-step clock, healing by two against one, and the return, all as before. Added: an inner wheel of four workers, two turns crossing at right angles, each both ways, a quarter turn a click.
+
+![crossed machine](crossed_machine.png)
+
+**The job.** Something is hidden in one of 32 drawers. A look is one pass of the hidden workers, out or back, and tells only yes or no for a whole drawer.
+
+| looks | found, in a hundred (the same for all 32 places) | ordinary machine, at most |
+|---|---|---|
+| 2 | 25.83 | 9.4 |
+| 4 | 60.24 | 15.6 |
+| 6 | 89.69 | 21.9 |
+| **8** | **99.92** | **28.1** |
+| 10 | 85.96 | 34.4 |
+
+All five as predicted, and every working page blank again in every way. Settled 3,200 times after 8 looks, it named the right drawer 3,195 times.
+
+| after four rounds, with one part left out | found, in a hundred | prediction |
+|---|---|---|
+| **the second wheel** | **99.92, no change** | hit |
+| the minus (plain shares) | 3.12, a bare guess | hit |
+| the return | 16.39 | hit |
+| settling only at the end | 1.9 (12 of 640) | hit |
+| the clock | 3.5 on average | hit, but the guess was only "under 50" |
+| nothing left out, a knock every 1,000 wakings | 18 of 20 runs unharmed | **MISS**, at least 19 predicted |
+
+- **The miss.** Both harmed runs had a second knock on a place before the first was mended, which two against one cannot repair. 400 further runs, added afterwards: 398 unharmed, the other two harmed in the same way. A sum made afterwards gives 0.85 harmed runs in a hundred; 4 of 420 were.
+- **Known.** The method is Grover's (1996). Its shortest form needs one look a round; this machine needs two, because it must take back its notes.
+- **Nothing was saved here.** The program carries all 32 drawers itself. Fewer looks is a real saving only where nature holds the ways. The rules are those of quantum physics; the program imitates them, at a cost that doubles with each page.
+- **The look is a closed box.** The workers inside it know the place. Somebody allowed to see their half-finished checks could simply read it off.
+- **Left out:** the smooth mixing at the sides. It works only when settled after every worker, and this works only when settled at the end. Having both in one machine is open.
+- **Put in, not derived:** settling by the square, holding all pages as one thing, that exactly one thing is hidden, and when to stop.
+
+### What the second wheel is for
+
+Script: `05_exploratory/two_wheels_score.py`. The game is that of Renou and others (Nature 600, 625, 2021; https://arxiv.org/abs/2101.10873): two pairs of partners prepared apart, three players.
+
+| | score | prediction |
+|---|---|---|
+| ordinary machines | 6 | hit |
+| one wheel, one page each, best of 400 climbs | 6.8284 | hit (between 6 and 7.66) |
+| one wheel, any number of pages, the two pairs truly separate | at most 7.66 (their result, not checked here) | |
+| *measured in a laboratory* (https://arxiv.org/abs/2103.08123) | *8.09 +- 0.01* | |
+| **two crossed wheels** | **8.4853** | hit |
+| **one wheel, and one page that everybody's workers reach** | **8.4853** | hit |
+
+- **It is the owner's own second doubling.** A page with one wheel is a number of 2 parts. A page with two crossed wheels is a number of 4 parts, and a worker acts on it by the owner's multiplication: 1,000 of 1,000 random tries agree.
+- **Whether nature needs it is disputed.** The measured 8.09 rules out one wheel *if* pairs prepared apart are truly separate. Hoffreumon and Woods (https://arxiv.org/abs/2603.19208, https://arxiv.org/abs/2610.03644) show that one wheel matches everything if they only have to look separate. The last row is an example: both pairs touch the shared page.
+- **The shared page can never be read.** It says no after the first player's questions 1 and 2, and no only half the time after question 3. Anybody able to read it would know at once what was asked far away.
+- So there are two descriptions with the same results in this game: a second wheel in every page, or one wheel and a single page that all workers touch and nobody can read.
+
+### Corrections to what this side told the owner
+
+- *"The second wheel is the part we didn't have."* Not for computing. One wheel with selecting was already enough for everything a quantum computer can do (Shi, quant-ph/0205115; Aharonov, quant-ph/0301040), and the table above shows the second wheel changing nothing. What it adds is every direction, and truly separate pairs in the game.
+- *"If your wheel does it, the machine is truly quantum and not just a good imitation."* The rules are quantum. The program is still an imitation.
+- *"It has to settle often"* was right for the smooth wheel only. Here settling on the way ruins it.

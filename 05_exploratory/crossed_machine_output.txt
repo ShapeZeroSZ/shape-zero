@@ -1,0 +1,13 @@
+FOUND, 2 looks: 25.83 to 25.83 in a hundred over the 32 drawers (paper 25.83; ordinary at most 9.4); pages blank in every way: 32 of 32; amounts add to 1 within 6e-16; most ways at once 32
+FOUND, 4 looks: 60.24 to 60.24 in a hundred over the 32 drawers (paper 60.24; ordinary at most 15.6); pages blank in every way: 32 of 32; amounts add to 1 within 1e-15; most ways at once 32
+FOUND, 6 looks: 89.69 to 89.69 in a hundred over the 32 drawers (paper 89.69; ordinary at most 21.9); pages blank in every way: 32 of 32; amounts add to 1 within 1e-15; most ways at once 32
+FOUND, 8 looks: 99.92 to 99.92 in a hundred over the 32 drawers (paper 99.92; ordinary at most 28.1); pages blank in every way: 32 of 32; amounts add to 1 within 2e-15; most ways at once 32
+       settled at the end, 100 times for each drawer: found 3195 of 3,200
+FOUND, 10 looks: 85.96 to 85.96 in a hundred over the 32 drawers (paper 85.96; ordinary at most 34.4); pages blank in every way: 32 of 32; amounts add to 1 within 2e-15; most ways at once 32
+WITHOUT the second wheel : 99.92 to 99.92
+WITHOUT the minus        : 3.12 to 3.12
+WITHOUT the return       : 16.39 to 16.39
+WITHOUT settling last    : found 12 of 640 (1.9 in a hundred)
+WITHOUT the clock        : average 3.5, from 1.7 to 6.3
+KNOCKS: unharmed (finished, same chance, pages blank) 18 of 20; knocks in a run 7 to 21; wakings about 12392
+KNOCKS, 400 more runs (added after the first run): unharmed 398; harmed 2, of which 2 had a second knock on a place before the first was mended

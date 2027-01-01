@@ -1492,7 +1492,31 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 92,
+   "line": 86,
+   "section": "What stands",
+   "text": "| With the equation's turn built into the machine and settling only at the end, one thing hidden in 32 drawers is found in 8 looks with 99.92 in a hundred, for every place; an ordinary machine reaches at most 28.1. It fa",
+   "numbers": [
+    "32",
+    "99.92",
+    "1996"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 87,
+   "section": "What stands",
+   "text": "| One wheel is the numbers of 2 parts, two crossed wheels those of 4 parts. In a game with two pairs prepared apart, two wheels reach 8.485; one wheel reaches the same only with one page shared by all, which nobody could",
+   "numbers": [
+    "8.485"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/THE_CONSTRUCTION.md",
+   "line": 94,
    "section": "What is assumed",
    "text": "- ~~That a whole must go on adding its 2.~~ **No longer assumed (the owner, 2026-12-31):** \"it could go as far as it wants, it's a potential.\" Doubling is something a whole can do, not",
    "numbers": [
@@ -1504,7 +1528,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 97,
+   "line": 99,
    "section": "What is assumed",
    "text": "**The drawing and the equation:** as shapes they agree at every round compared (2, 6, 14, 30 ways to move). The equation also multiplies states,",
    "numbers": [
@@ -1515,7 +1539,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 103,
+   "line": 105,
    "section": "What failed or was withdrawn",
    "text": "- The numbers 72 and 240, ranked shares, \"acts like three\", and the match with von Neumann's numbers do not belong to this construction.",
    "numbers": [
@@ -1528,7 +1552,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 107,
+   "line": 109,
    "section": "What is open",
    "text": "- One direction of seven has to be held still to get colour and charges in thirds. Nothing here picks it. A three-step clock run on the whole always holds something still: one key, or one whole three. With one key held, ",
    "numbers": [
@@ -1540,7 +1564,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 110,
+   "line": 112,
    "section": "What is open",
    "text": "- **Time.** The owner (2026-12-31): 0,1,2 \"only happens sequentially which simply is an illusion of time, space and motion. The illusion is real because we live in it.\" So \"In order\" above is the order in which one",
    "numbers": [
@@ -1552,7 +1576,7 @@
   },
   {
    "file": "./05_exploratory/THE_CONSTRUCTION.md",
-   "line": 112,
+   "line": 114,
    "section": "What is open",
    "text": "- **What makes a potential actual.** If a whole may stop at any level, the construction does not say which level we are at, or why. *Proposed by the owner (2026-12-31):* \"all we need is something like the DNA of the worl",
    "numbers": [
@@ -6192,6 +6216,320 @@
    "text": "- **For the computer:** practical. Turns about two crossed directions, together with one page selecting the change of another, are known to be enough for every quantum computation (Barenco and others 1995). Not built her",
    "numbers": [
     "1995"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1703,
+   "section": "The crossed wheel in the machine, and what the second wheel is for (2027-01-01)",
+   "text": "## The crossed wheel in the machine, and what the second wheel is for (2027-01-01)",
+   "numbers": [
+    "2027",
+    "01",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1709,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "Script: `05_exploratory/crossed_machine_test.py`; picture: `crossed_machine_picture.py`. Five places in a ring, waking at random, with the wheel of 36, shadows straight across, roads, the three-step clock, healing by two",
+   "numbers": [
+    "36"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1713,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "**The job.** Something is hidden in one of 32 drawers. A look is one pass of the hidden workers, out or back, and tells only yes or no for a whole drawer.",
+   "numbers": [
+    "32"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1715,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "| looks | found, in a hundred (the same for all 32 places) | ordinary machine, at most |",
+   "numbers": [
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1717,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "| 2 | 25.83 | 9.4 |",
+   "numbers": [
+    "25.83"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1718,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "| 4 | 60.24 | 15.6 |",
+   "numbers": [
+    "60.24"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1719,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "| 6 | 89.69 | 21.9 |",
+   "numbers": [
+    "89.69"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1720,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "| **8** | **99.92** | **28.1** |",
+   "numbers": [
+    "99.92"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1721,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "| 10 | 85.96 | 34.4 |",
+   "numbers": [
+    "10",
+    "85.96"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1723,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "All five as predicted, and every working page blank again in every way. Settled 3,200 times after 8 looks, it named the right drawer 3,195 times.",
+   "numbers": [
+    "200",
+    "195"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1727,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "| **the second wheel** | **99.92, no change** | hit |",
+   "numbers": [
+    "99.92"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1728,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "| the minus (plain shares) | 3.12, a bare guess | hit |",
+   "numbers": [
+    "3.12"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1729,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "| the return | 16.39 | hit |",
+   "numbers": [
+    "16.39"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1730,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "| settling only at the end | 1.9 (12 of 640) | hit |",
+   "numbers": [
+    "12",
+    "640"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1731,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "| the clock | 3.5 on average | hit, but the guess was only \"under 50\" |",
+   "numbers": [
+    "50"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1732,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "| nothing left out, a knock every 1,000 wakings | 18 of 20 runs unharmed | **MISS**, at least 19 predicted |",
+   "numbers": [
+    "000",
+    "18",
+    "20",
+    "19"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1734,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "- **The miss.** Both harmed runs had a second knock on a place before the first was mended, which two against one cannot repair. 400 further runs, added afterwards: 398 unharmed, the other two harmed in the same way. A s",
+   "numbers": [
+    "400",
+    "398",
+    "0.85",
+    "420"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1735,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "- **Known.** The method is Grover's (1996). Its shortest form needs one look a round; this machine needs two, because it must take back its notes.",
+   "numbers": [
+    "1996"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1736,
+   "section": "The machine with a wheel in the middle of the wheel",
+   "text": "- **Nothing was saved here.** The program carries all 32 drawers itself. Fewer looks is a real saving only where nature holds the ways. The rules are those of quantum physics; the program imitates them, at a cost that do",
+   "numbers": [
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1743,
+   "section": "What the second wheel is for",
+   "text": "Script: `05_exploratory/two_wheels_score.py`. The game is that of Renou and others (Nature 600, 625, 2021; https://arxiv.org/abs/2101.10873): two pairs of partners prepared apart, three players.",
+   "numbers": [
+    "600",
+    "625",
+    "2021",
+    "2101.10873"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1748,
+   "section": "What the second wheel is for",
+   "text": "| one wheel, one page each, best of 400 climbs | 6.8284 | hit (between 6 and 7.66) |",
+   "numbers": [
+    "400",
+    "6.8284",
+    "7.66"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1749,
+   "section": "What the second wheel is for",
+   "text": "| one wheel, any number of pages, the two pairs truly separate | at most 7.66 (their result, not checked here) | |",
+   "numbers": [
+    "7.66"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1750,
+   "section": "What the second wheel is for",
+   "text": "| *measured in a laboratory* (https://arxiv.org/abs/2103.08123) | *8.09 +- 0.01* | |",
+   "numbers": [
+    "2103.08123",
+    "8.09",
+    "0.01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1751,
+   "section": "What the second wheel is for",
+   "text": "| **two crossed wheels** | **8.4853** | hit |",
+   "numbers": [
+    "8.4853"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1752,
+   "section": "What the second wheel is for",
+   "text": "| **one wheel, and one page that everybody's workers reach** | **8.4853** | hit |",
+   "numbers": [
+    "8.4853"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1754,
+   "section": "What the second wheel is for",
+   "text": "- **It is the owner's own second doubling.** A page with one wheel is a number of 2 parts. A page with two crossed wheels is a number of 4 parts, and a worker acts on it by the owner's multiplication: 1,000 of 1,000 rand",
+   "numbers": [
+    "000",
+    "000"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1755,
+   "section": "What the second wheel is for",
+   "text": "- **Whether nature needs it is disputed.** The measured 8.09 rules out one wheel *if* pairs prepared apart are truly separate. Hoffreumon and Woods (https://arxiv.org/abs/2603.19208, https://arxiv.org/abs/2610.03644) sho",
+   "numbers": [
+    "8.09",
+    "2603.19208",
+    "2610.03644"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 1761,
+   "section": "Corrections to what this side told the owner",
+   "text": "- *\"The second wheel is the part we didn't have.\"* Not for computing. One wheel with selecting was already enough for everything a quantum computer can do (Shi, quant-ph/0205115; Aharonov, quant-ph/0301040), and the tabl",
+   "numbers": [
+    "0205115",
+    "0301040"
    ],
    "status": []
   },
@@ -40512,6 +40850,24 @@
    "docstring": "construction_picture.py -- EXPLORATORY, not part of the model. The owner's construction in his order: at every level a line, then a cross, then doubling until full, then a flip. usage: python3 constru"
   },
   {
+   "file": "./05_exploratory/crossed_machine_picture.py",
+   "lines": 24,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": "crossed_machine_picture.py -- EXPLORATORY. Draws crossed_machine.png from runs of crossed_machine_test.py. usage: python3 crossed_machine_test.py picture.png"
+  },
+  {
+   "file": "./05_exploratory/crossed_machine_test.py",
+   "lines": 145,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " crossed_machine_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"yes, build the crossed wheel into the machine\".  THE MACHINE, as in whole_machine_test.py: places in a closed r"
+  },
+  {
    "file": "./05_exploratory/crossed_wheels_check.py",
    "lines": 37,
    "banner": false,
@@ -41023,6 +41379,15 @@
    "fixes": [],
    "predictions": 0,
    "docstring": " two_meets_three.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"It might need the square of 2 equals the square of 3\". 4 is not 9. Checked instead: 2^3 = 3^2 - 1. Eight by doubling"
+  },
+  {
+   "file": "./05_exploratory/two_wheels_score.py",
+   "lines": 103,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 0,
+   "docstring": " two_wheels_score.py -- EXPLORATORY, not part of the model. What is the second, crossed wheel for?  THE GAME (Renou and others, Nature 600, 625, 2021; arXiv 2101.10873). Two pairs of partners are prep"
   },
   {
    "file": "./05_exploratory/von_neumann_check.py",
@@ -43007,7 +43372,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3363,
-  "scripts": 286
+  "doc_claims": 3393,
+  "scripts": 289
  }
 }
