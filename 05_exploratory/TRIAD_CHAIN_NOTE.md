@@ -1183,3 +1183,20 @@ The owner: "The ghost can't be fainter otherwise there's no need to double. It e
 - **What it costs:** "the whole stays 1" no longer holds of the amount, only of each part. "It's doubling to stay what it is" is then true of the *old self*, which is kept exactly, and not of the total. Where the added amount comes from is
   not explained; in physics an amount that doubles from nothing is not allowed for anything conserved, such as energy.
 
+## The string (2027-01-01)
+
+The owner: "Each is another 1 in the 0,1,2 sequence (a new key on the piano or a set of keys being played together) it's basically another string note because the piano isn't the keys, it's the vibration of the strings."
+Script: `05_exploratory/string_check.py`, output beside it. Known physics of a string held at 0 and 1.
+
+![string](string.png)
+
+- **Doubling the note gives a whole and its inversion, joined at a still middle.** Each half is the whole note before at half the length; the right half is the left one turned end for end and upside down. So at 2, 4 and 8.
+- **From 2 on, the ups and downs add to 0** at every moment: a doubling of parts whose displacement totals nothing. **The energy does not total 0**; at equal swing it grows four times for each doubling.
+- **Each note is a wave running forward and back at once** ("through itself").
+- **Held at both ends, only whole notes fit.** This is how separate levels arise in physics from a continuous thing (atoms likewise), and it is something the construction lacked: here the two ends, 0 and 1, do the choosing.
+
+**"Each is another 1."** Calling each new whole 1 is dividing by its size, so the two forms in "The ghost is not fainter" are one rule seen from the part and from the whole.
+
+**Differences and limits.** The string doubles *inwards*, into halves of a fixed line; the construction doubles *outwards*, into new directions. The string also has notes 3, 5, 6, 7, which doubling never
+reaches. How high the first note is depends on the string's length, tightness and weight, so there is still no size. None of this is evidence; it is a second, exact picture of the same move.
+
