@@ -1228,3 +1228,14 @@ The owner: "0 is a three, 1 is a three, 2 is a three even inside the 0,1,2, whic
 
 **Cost.** A figure that is the same at every size has no size of its own, and if every part is a three there is no first part. Nature does have sizes and, so far as is known, parts that are not made of parts.
 
+## Switching focus (2027-01-01)
+
+The owner: "Every one can change to an inversion too by focusing on what something isn't 0 rather than what it is 1, or focusing on what they are together 0,2,1 or what they are apart 1,2,0." Script:
+`05_exploratory/focus_check.py`, output beside it. Known algebra, counted at 8 parts.
+
+- **Together and apart are one three read from its two ends:** 0,2,1 backwards is 1,2,0. All six orders of every three hold.
+- **Any one can be switched from what it is to what it isn't, if exactly one other is switched with it.** Two of the three: always still a three (1,344 of 1,344). One alone, or all three: never.
+- **On any question the three answer either all "isn't", or two "is" and one "isn't".** Never three "is", and never one alone. So each can be the odd one out, and is and isn't are not fully alike: all three can lack something, all three cannot have it.
+
+The last point is a place where 0 and 1 are not interchangeable, and it comes from the rule of difference itself, not from a choice of side.
+

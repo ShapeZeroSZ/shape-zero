@@ -1,0 +1,6 @@
+order does not matter: all six orders of every three still hold: True
+switch is / isn't in 1 of the three: still a three in 0 of 1344
+switch is / isn't in 2 of the three: still a three in 1344 of 1344
+switch is / isn't in 3 of the three: still a three in 0 of 448
+on any one question, the three can answer: [(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 0)]  (1 = is)
+0,2,1 read from the other end is (1, 2, 0)
