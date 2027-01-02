@@ -2259,3 +2259,42 @@ go on to J3". Predictions were committed before any run (ca81057). Script `three
   correspondence "plausibly forced by how proper role colourings are constructed". So a pass was expected. What is new is only the identification in the
   owner's terms, and the control that the 2 alone does not do it. As before, the hits check the structure and the bookkeeping, not nature.
 - **In this folder only,** at the owner's word under J2.
+
+## The owner names the three roles (2027-01-02; follows J3)
+
+The owner, on which of 0, 1 and 2 is which role: "0 is observer, 1 is observation, and 2 is observed. 0 sees it is something and is 1 and has seen that it
+is 2 things."
+
+- **It settles what J3 left open, and it is not what this side read.** This side had read 2, the difference, as observation. The owner makes 2 the
+  observed and 1 the observation. The owner's answer stands. This side's reading stays above as written, and in the committed predictions of
+  `three_roles_check.py`.
+- **No count changes.** Every pairing gives the same counts (J3).
+- **It is the owner's own row for 0,1,2** in "The middle is the focus": "0,1,2 is focusing on how 0 is 2 things and the middle becomes what focus is",
+  with the answer "0 is 1".
+  - With the roles named: the observer (0) is the observed, two things (2), by observation (1). So observation is the middle, "what focus is".
+  - It also fits "The sequence as an illusion": "neither exist 0 and they do exist 1 and there's a difference between them 2".
+- **The clocks see only the way round.** Turning all three names by a third sets the clocks the same (J3, P4).
+  - So the setting of the seven clocks cannot tell which key is the observer. It sees only the order the three go round in.
+  - The owner's order, observer → observation → observed, is the base's forward: the observer times the observation gives the observed.
+- **Against the model, it goes the other way round.**
+  - The model numbers its roles observer, observed, observation (`04_scripts/rungs/s3_roles.py`, `ROLES`).
+  - Its D8 script reads the role table "observer -> observed -> observation, i.e. ab = c around the cycle" (`04_scripts/rungs/z1_d8_attempt.py`, P5).
+  - The owner's order swaps observed and observation. Swapping two names runs every clock the other way (J3, P5: 48 of 48).
+  - So, with the roles matched by meaning, the base's forward is the model's reading run backwards. That holds on all seven clocks, for every one of the
+    48 role colourings. It is read off J3's printout, with no new run.
+- **Both ways round are good.** The model's D8 script tests both readings: "cyclic" (the model's order) and "anticyclic" (the owner's).
+  - It was run as it stands on 2027-01-02, after J3. This is post-hoc; it wrote no files. It printed:
+    `P5 role-orientation table (cyclic): max norm/alternativity violation = 0.000  (VALID octonion-type)`
+    `P5 role-orientation table (anticyclic): max norm/alternativity violation = 0.000  (VALID octonion-type)`
+  - So nothing fails. The two are the same algebra with every key reversed: the whole piano played backwards ("Played either way: the sign", above).
+  - But "forward" does not mean the same on both sides until one of the two readings is turned round. Which one, if either, is the owner's to decide when
+    the two are joined. Nothing is changed in the model.
+- **The model tells it differently.**
+  - The model's documents make observation the relation between the other two: "At n = 2 there is observer and observed with no observation — the
+    relation is unwitnessed ... The associator is the observation term" (`00_START_HERE/MODEL_SPEC.md` §3; also `03_current/INPUT_LEDGER.md` §2b2).
+  - The owner's answer puts the observed in that place. In the base, 2 is "the difference between them" ("The sequence as an illusion", above),
+    and the owner's 2 is the observed, "2 things", with observation in the middle.
+  - The numbers cannot decide this. In each clock every key is the product of the other two, and a third of a turn changes nothing (J3, P4). So it is a
+    difference of reading. It is reported here and not resolved.
+  - This side's earlier reading had followed the model's.
+- **In this folder only,** at the owner's word under J2.

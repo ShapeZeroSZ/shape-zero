@@ -2545,7 +2545,18 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 148,
+   "line": 141,
+   "section": "Need one definition first",
+   "text": "- *The owner's answer on the roles, 2027-01-02.* \"0 is observer, 1 is observation, and 2 is observed. 0 sees it is something and is 1 and",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 154,
    "section": "Need one definition first",
    "text": "- *Pass.* At least 99 in a hundred of its energy in the marked part.",
    "numbers": [
@@ -2557,7 +2568,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 160,
+   "line": 166,
    "section": "Need one definition first",
    "text": "- *Known.* The mathematics is known (Gleason 1957 for three or more parts). Whether the model meets its conditions is not.",
    "numbers": [
@@ -2567,7 +2578,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 185,
+   "line": 191,
    "section": "Order and rules",
    "text": "- **Added 2027-01-01.** J1 has been run: all hit. Next, as planned: J2, J4 and J5.",
    "numbers": [
@@ -2578,7 +2589,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 188,
+   "line": 194,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner has answered for J3 (above): the definition is this side's to propose. J2 is being run next.",
    "numbers": [
@@ -2589,7 +2600,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 189,
+   "line": 195,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** J2 has been run: all hit. Next, as planned: J4 and J5.",
    "numbers": [
@@ -2600,7 +2611,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 190,
+   "line": 196,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner: dimension, gravity and quantum elements are not in yet, \"and those matter and may change other results\" (under",
    "numbers": [
@@ -2611,7 +2622,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 192,
+   "line": 198,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** J4 has been run: all hit. Next, as planned: J5.",
    "numbers": [
@@ -2622,7 +2633,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 193,
+   "line": 199,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** J5 has been run: all hit. J1, J2, J4 and J5 are done. Next, as planned: J3, J6 and J7, once their definitions",
    "numbers": [
@@ -2633,7 +2644,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 195,
+   "line": 201,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner: \"Yes please, open the pull request and go on to J3\". J3 has been run, on this side's definition: all",
    "numbers": [
@@ -2646,7 +2657,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 201,
+   "line": 207,
    "section": "Order and rules",
    "text": "- Added 2027-01-01: one exception, at the owner's word (\"Yes please\"): a row in the directory map of `00_START_HERE/README.md` \u00a74 that points to",
    "numbers": [
@@ -10100,6 +10111,71 @@
     "16",
     "128",
     "480"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2263,
+   "section": "The owner names the three roles (2027-01-02; follows J3)",
+   "text": "## The owner names the three roles (2027-01-02; follows J3)",
+   "numbers": [
+    "2027",
+    "01",
+    "02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2282,
+   "section": "The owner names the three roles (2027-01-02; follows J3)",
+   "text": "- The owner's order swaps observed and observation. Swapping two names runs every clock the other way (J3, P5: 48 of 48).",
+   "numbers": [
+    "48",
+    "48"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2284,
+   "section": "The owner names the three roles (2027-01-02; follows J3)",
+   "text": "48 role colourings. It is read off J3's printout, with no new run.",
+   "numbers": [
+    "48"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2286,
+   "section": "The owner names the three roles (2027-01-02; follows J3)",
+   "text": "- It was run as it stands on 2027-01-02, after J3. This is post-hoc; it wrote no files. It printed:",
+   "numbers": [
+    "2027",
+    "01",
+    "02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2287,
+   "section": "The owner names the three roles (2027-01-02; follows J3)",
+   "text": "`P5 role-orientation table (cyclic): max norm/alternativity violation = 0.000  (VALID octonion-type)`",
+   "numbers": [
+    "0.000"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2288,
+   "section": "The owner names the three roles (2027-01-02; follows J3)",
+   "text": "`P5 role-orientation table (anticyclic): max norm/alternativity violation = 0.000  (VALID octonion-type)`",
+   "numbers": [
+    "0.000"
    ],
    "status": []
   },
@@ -47125,7 +47201,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3686,
+  "doc_claims": 3693,
   "scripts": 308
  }
 }

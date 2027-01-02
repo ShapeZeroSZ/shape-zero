@@ -138,6 +138,12 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - *Cost.* Small.
 - *Result, 2027-01-02.* Run, on this side's definition: all predictions hit. See the table "Where they already meet" above and
   `TRIAD_CHAIN_NOTE.md`, "J3: the owner's three and the model's three roles". Which of 0, 1 and 2 is which role is not settled by it.
+- *The owner's answer on the roles, 2027-01-02.* "0 is observer, 1 is observation, and 2 is observed. 0 sees it is something and is 1 and
+  has seen that it is 2 things." No count changes. With the roles matched by meaning, the base's forward runs every clock the other way from the
+  model's reading (observer -> observed -> observation, `04_scripts/rungs/z1_d8_attempt.py`). The model's own D8 script finds both ways good.
+  Which way is forward is the owner's to decide at the join. The model's documents make observation the relation between the other two. In
+  the base, 2 is the difference between the other two, and the owner's answer makes 2 the observed. See `TRIAD_CHAIN_NOTE.md`, "The owner
+  names the three roles".
 
 **J6. The model's lattice carries one try.**
 - *Claim.* The double wheel finds one place in four in one try, for sure (`one_try_test.py`). The model's node at D8 is four complex parts (n = 4), and
