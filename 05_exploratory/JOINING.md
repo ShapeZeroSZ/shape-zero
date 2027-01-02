@@ -36,6 +36,7 @@ otherwise.
 | the construction's tables at 2, 4, 8 and 16 parts (added 2027-01-01) | the model's tables as coded: the D4 rung, the D8 analysis, the D16 spectrum | `same_tower_check.py` (J1), predictions first (01d6feb) | **one tower.** Identical as written at 2, 4 and 16 parts. At 8 parts the D8 analysis uses other labels: e1 → e1, e2 → e2, e3 → e4, e4 → e3, e5 → e7, e6 → e5, e7 → −e6. All predictions hit. Known algebra |
 | the √2 for each doubling, the owner's prediction, proved (added 2027-01-02) | the D16 distortion σ_max(L_a), sampled 1.128 to 1.411 | `stretch_ceiling_check.py` (J2), predictions first (e7681bf) | **the ceiling.** σ_max² = 1 + 2t with t = \|Im p × Im q\|, at most ½, so σ_max is at most √2. √2 is reached only at the invariants (0, 0, ½, 0), the point the model calls the zero-divisor point. All predictions hit. Reported, **not written into the model** |
 | the machine runs backward by undoing every step (added 2027-01-02) | the model run backward: velocities reversed, and the keys κ, β and W reversed | `reversed_key_check.py` (J4), predictions first (7941cb3) | **backward is the reversed key.** With the keys reversed the packet returns to about 1e-7 at the model's step, the rest shrinking as the fifth power of the step; the motion reversed alone, or all keys but one, misses completely. Reported, **not written into the model** |
+| the crossed wheel's four turns, A, B, A back and B back (added 2027-01-02) | the model's D4 rung: pulses about R_j and R_i, the key forward or reversed | `crossed_rung_check.py` (J5), predictions first (f90c8aa) | **each turn is one pulse, exactly, at any key strength; "back" is the key reversed.** The whole inner wheel comes out exactly at κ = 2/√(16m² − 1), and elsewhere within the rung's finite-κ deviation, which shrinks as κ². The rung's own printout at κ = 0.3, 89.306671°, was predicted before it was seen. Reported, **not written into the model** |
 | one key held, and moves by two other keys | the model's J-compatible turnings at D8, u(4) | `two_key_moves_check.py`, with the model's `04_scripts/session/d8_passivity_targets.py` | the same 16-dimensional space. Known algebra |
 | a J that holds no single key | the open question: can J-compatibility be derived, or weakened to admit the D8 rung's second generator? | `second_generator_test.py`, predictions first | 14 of 14 hit: such a J admits both generators, the price being u(2) in place of su(3). Reported, **not written into the model**; it waits for the owner's word |
 
@@ -114,6 +115,9 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - *Fail.* A difference that does not shrink, or an order of turns that the rung cannot make.
 - *Known.* Yes, on both sides separately. A pass says the owner's inner wheel and the model's D4 rung are one thing, written twice.
 - *Cost.* Small.
+- *Result, 2027-01-02.* Run: all predictions hit. See the table "Where they already meet" above and `TRIAD_CHAIN_NOTE.md`, "J5: the
+  crossed wheel is the model's D4 rung". Both pass lines hold. A before B against B before A gives 89.310645° at κ = 0.3 and 90.000110° at 0.1.
+  The deviation shrinks as κ², and it is zero at κ = 2/√(16m² − 1).
 
 ### Need one definition first
 
@@ -183,6 +187,8 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - **Added 2027-01-02.** The owner: dimension, gravity and quantum elements are not in yet, "and those matter and may change other results" (under
   J2). So every join stays in this folder for now, whatever its result; none is written into the model.
 - **Added 2027-01-02.** J4 has been run: all hit. Next, as planned: J5.
+- **Added 2027-01-02.** J5 has been run: all hit. J1, J2, J4 and J5 are done. Next, as planned: J3, J6 and J7, once their definitions
+  are settled. J3's is this side's to propose, at the owner's answer above.
 - **Each test, as before.** Predictions and misses committed first. Run. Then record hits and misses in `TRIAD_CHAIN_NOTE.md`, with the owner's words where
   given.
 - **Model documents.** Untouched until a join passes, the result is reported, and the owner says so. A failed join is recorded as a failure and not

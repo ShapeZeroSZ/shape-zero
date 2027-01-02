@@ -55,7 +55,7 @@ PREDICTIONS, committed before any run. The guess is marked.
       leading term, by hand, gives 0.22).
   CONTROLS  Along one axis, A then A back and B then B back at kappa = 0.3: back to the start from all six starts, miss below 1e-9.
   A MISS: any of these not met; a difference from the machine that does not shrink with kappa; or a turn of the machine that the rung cannot make.
-usage: python3 crossed_rung_check.py        (about a minute and a half)
+usage: python3 crossed_rung_check.py        (about a minute)
 """
 import sys
 from pathlib import Path
