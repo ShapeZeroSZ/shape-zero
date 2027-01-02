@@ -2306,3 +2306,48 @@ is 2 things."
     "observe something" and "know it". That is the rule the 48 role colourings keep.
   - It fits the owner's equation |2⟩ = (|0⟩ + e^(iφ)|1⟩)/√2 (above), where 2 is 0 and 1 together: knowing it takes being a part of zero and observing
     something. That reading is this side's.
+
+## J7, first run: does anything in the model pick one of the three colours? (2027-01-02)
+
+The owner: "Yes please, go on to J7". Predictions were committed before any run (156067e). Script `who_picks_check.py`, output
+`who_picks_check_output.txt`. The definitions and the way of meeting are this side's.
+
+**The question.** `SQUARE_RULE.md` needs a chance that goes by amount alone, and a whole that splits in three. The model has the three: a node's three
+colours. It has no chance, and nothing was known to pick one colour of the three. So: does anything in the model pick, and if so, as often as the amount?
+
+**Found by reading the model, before the run.** Alone, nothing picks. The well at each node sees one size over all the colours together, so it treats every
+mix of colours alike, and each colour's amount stays fixed for ever. What is left is a meeting with another packet.
+
+**The way of meeting, this side's.** The observed is a lump that stands still, made of the three colours. Observers of one pure colour pass through it, one
+after another, in random order. That order is the chance, and it is put in by hand. One visit was measured in the lattice, and many visits were worked out
+from that table ("the map"). Four settings, (height of the lump, height of the observer): 1 (0.1, 0.1), 2 (0.2, 0.2), 3 (0.8, 0.2), 4 (0.8, 0.4).
+
+| | predicted | found |
+|---|---|---|
+| P1, alone | no colour's amount moves by more than 0.00001; its share of the energy and of the squared size moves by 0.001 to 0.05; at size 0.001 the three agree within 0.002 | below 0.00001; 0.0193 and 0.0185; 0.0004. **Hit** (not blind: see the script's header) |
+| P2, one visit | the observer's colour always gains; the others keep their proportions; an absent colour is not brought in; the lump stays one mix and keeps its charge | settings 1 to 3: **hit**. Setting 4: **missed**; 0.17 of an absent colour came in, and one mix held only 0.80 |
+| P3, the pull at half share | 0.061, 0.17, 0.21, 1.7; rising with the share at 1 and 2, flat at 3, falling at 4 | 0.100, 0.261, 0.251, 0.910: **missed** at 1, 2 and 4. Rising at 1 by too little, falling at 2, 3 and 4: **missed** at 1, 2 and 3 |
+| P4, the chance (the pass line) | not passed; from a share of 0.6 the chance is 0.81, 0.69, 0.61, 0.53 | not passed, as predicted. The numbers **missed** at all four: 0.65, 0.50, 0.42, 0.34 |
+| P5, the amount alone | a share of 0.4 has one chance against one other colour and another against two | so at all four, but the numbers **missed** at 1, 2 and 3 |
+| P6, two colours | setting 2 follows 3t² − 2t³ within 0.03 | 0.162 away. **Missed** |
+| P7, followed in the lattice, setting 4 | at least 75 of 96 settle; the first colour on top in 60 to 80 (by its share, 86 ± 3); the map names the same colour in at least 80 | 14 settled: **missed**. 64: hit. 68: **missed** |
+| P8, followed in the lattice, setting 2 | the map follows each share within 0.03 | 0.0097. **Hit**, but see the flaw |
+| controls | an even pull gives the share; random mixes do not settle; the model's own code and step agree; 40 later nothing moves by more than 0.003 | hit; 0 of 24, hit, though it says little where pure observers settled only 14 of 96; the same to four figures, hit; hit at 1 to 3, **missed** at 4 |
+
+- **Most of the numbers missed.** The simple theory of a meeting was wrong in the size of the pull by about half again, and it does not hold at all where the
+  observer is as strong as at setting 4.
+- **And the run has a flaw, this side's.** The lump was read too early.
+  - Part of each observer stays around the lump and leaks out over a few hundred units of time. The control looked only 40 later, and its tolerance was
+    too wide. The whole question turns on differences of about one thousandth per visit.
+  - The printout shows it. After 20 observers at setting 2 the lattice ends 0.022 above the map, which is as much as the map says the first colour loses.
+  - A look after the run (post-hoc) read the lump again after a rest of 300. The pull then rises with the share at settings 1 and 2, as first predicted,
+    and falls at setting 3. With that table the lattice and the map agree on the same 20 observers: 0.001 apart, give or take 0.003.
+  - **So the chances found at settings 1 to 3 are not to be used.** They stay here as the record of the run.
+- **What does stand.**
+  - Alone, nothing picks.
+  - In a meeting, each observer pulls the lump towards its own colour, at every share and every setting.
+  - At setting 4, in the lattice itself, a colour that began with nine tenths was on top in 64 lumps of 96 after 14 observers. Had visits left the shares
+    unchanged on average it would have been about 86. But at that setting the lumps are broken up, so it is not a clean case.
+- **A correction to what this side told the owner.** This side had said that a colour's share of the energy is its squared size by definition. That holds only
+  for small packets. In P1, at size 0.5, both moved by about 0.02 while the amount (the share of charge) did not move at all.
+- **Next:** the same question again, with the lump left to come to rest before it is read. Predictions first.
