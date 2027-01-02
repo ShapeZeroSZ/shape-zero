@@ -2776,7 +2776,32 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 233,
+   "line": 230,
+   "section": "Open: no test yet",
+   "text": "- *Added 2027-01-02.* The owner, asked whether to commit the predictions and run it: \"Yes\". The predictions, and the pass line in numbers, are in the header of",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 232,
+   "section": "Open: no test yet",
+   "text": "- *Added 2027-01-02, before the run.* The plan above had missed something. The model's well pushes every wave apart, in every direction offered, at a speed set by the wave's",
+   "numbers": [
+    "2027",
+    "01",
+    "02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 237,
    "section": "Order and rules",
    "text": "- **Added 2027-01-01.** J1 has been run: all hit. Next, as planned: J2, J4 and J5.",
    "numbers": [
@@ -2787,7 +2812,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 236,
+   "line": 240,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner has answered for J3 (above): the definition is this side's to propose. J2 is being run next.",
    "numbers": [
@@ -2798,7 +2823,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 237,
+   "line": 241,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** J2 has been run: all hit. Next, as planned: J4 and J5.",
    "numbers": [
@@ -2809,7 +2834,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 238,
+   "line": 242,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner: dimension, gravity and quantum elements are not in yet, \"and those matter and may change other results\" (under",
    "numbers": [
@@ -2820,7 +2845,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 240,
+   "line": 244,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** J4 has been run: all hit. Next, as planned: J5.",
    "numbers": [
@@ -2831,7 +2856,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 241,
+   "line": 245,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** J5 has been run: all hit. J1, J2, J4 and J5 are done. Next, as planned: J3, J6 and J7, once their definitions",
    "numbers": [
@@ -2842,7 +2867,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 243,
+   "line": 247,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner: \"Yes please, open the pull request and go on to J3\". J3 has been run, on this side's definition: all",
    "numbers": [
@@ -2855,7 +2880,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 245,
+   "line": 249,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner: \"Yes please, go on to J7\". J7 has been run, twice, on this side's definition: **it does not pass**. It is the first join",
    "numbers": [
@@ -2868,7 +2893,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 247,
+   "line": 251,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner: \"Yes please, go on to J6\". J6 has been run, on this side's definition: **it passes**, with four numbers missed beside the pass line.",
    "numbers": [
@@ -2881,7 +2906,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 249,
+   "line": 253,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner: \"Yes\", to looking for a testable idea for J9. One is proposed under J9. It has not been run, and waits for the owner's word.",
    "numbers": [
@@ -2893,6 +2918,17 @@
   {
    "file": "./05_exploratory/JOINING.md",
    "line": 254,
+   "section": "Order and rules",
+   "text": "- **Added 2027-01-02.** The owner: \"Yes\", to committing the predictions for J9 and running it. J9 is being run next.",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 259,
    "section": "Order and rules",
    "text": "- Added 2027-01-01: one exception, at the owner's word (\"Yes please\"): a row in the directory map of `00_START_HERE/README.md` \u00a74 that points to",
    "numbers": [
@@ -45724,6 +45760,15 @@
    "docstring": " heal_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"see if the neighbors can notice a knocked clock and fix it, also I think workers that do something would carry workers tha"
   },
   {
+   "file": "./05_exploratory/how_many_directions_check.py",
+   "lines": 261,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 10,
+   "docstring": " how_many_directions_check.py -- part of the base, not yet joined to the model. J9 of JOINING.md: does the owner's base give the model's space? Run at the owner's word (2027-01-02): \"Yes\", to committi"
+  },
+  {
    "file": "./05_exploratory/inversion_check.py",
    "lines": 39,
    "banner": false,
@@ -48228,7 +48273,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3769,
-  "scripts": 312
+  "doc_claims": 3772,
+  "scripts": 313
  }
 }

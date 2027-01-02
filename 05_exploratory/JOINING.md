@@ -227,6 +227,10 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
     (https://arxiv.org/abs/hep-th/9304070); D'Ariano and Perinotti, 2014 (https://arxiv.org/abs/1306.1934). The ten as four and six: Fronsdal (told by Vasiliev, https://arxiv.org/abs/0707.1085).
     Open is only whether this model does it by its own rules, with its held key as the reason.
   - *How sure.* The formulas for single waves have been worked through on paper, and they say it passes. The lattice has not been run.
+  - *Added 2027-01-02.* The owner, asked whether to commit the predictions and run it: "Yes". The predictions, and the pass line in numbers, are in the header of
+    `how_many_directions_check.py`, committed before the run.
+  - *Added 2027-01-02, before the run.* The plan above had missed something. The model's well pushes every wave apart, in every direction offered, at a speed set by the wave's
+    height and not by its length. So "the other six fade" can hold for faint waves only. The pass line is read for faint waves, and stronger ones are predicted not to fade (P8 there).
 
 ## Order and rules
 
@@ -247,6 +251,7 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - **Added 2027-01-02.** The owner: "Yes please, go on to J6". J6 has been run, on this side's definition: **it passes**, with four numbers missed beside the pass line.
   J1 to J7 have now all been run: six pass and J7 does not. What is left are J8 and J9, which wait for an idea that can fail.
 - **Added 2027-01-02.** The owner: "Yes", to looking for a testable idea for J9. One is proposed under J9. It has not been run, and waits for the owner's word.
+- **Added 2027-01-02.** The owner: "Yes", to committing the predictions for J9 and running it. J9 is being run next.
 - **Each test, as before.** Predictions and misses committed first. Run. Then record hits and misses in `TRIAD_CHAIN_NOTE.md`, with the owner's words where
   given.
 - **Model documents.** Untouched until a join passes, the result is reported, and the owner says so. A failed join is recorded as a failure and not
