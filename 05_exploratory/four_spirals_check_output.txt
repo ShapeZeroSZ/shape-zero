@@ -1,0 +1,7 @@
+on the upright; 'twice as far' is measured from the eyes, far off (200 -> 400)
+  page, two spirals    A push on what is carried: 1/8.00    B the run itself: 1/2.00    B at the head 1.075
+  page, four spirals   A push on what is carried: 1/8.00    B the run itself: 1/2.00    B at the head 1.842
+  space, two spirals   A push on what is carried: 1/32.00    B the run itself: 1/4.00    B at the head 0.592
+  space, four spirals  A push on what is carried: 1/32.00    B the run itself: 1/4.00    B at the head 1.183
+  space, two: unevenness going round the upright at distance 2: 16.9%
+  space, four: unevenness going round the upright at distance 2: 0.8%

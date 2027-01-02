@@ -1,0 +1,16 @@
+FORMULA  N from 4 to 60: reached at the least p for 57 of 57, and at one more for 57 of 57; least p for N = 6, 11, 12, 32: [2, 4, 5, 14]
+VECTORS  N =  4, p = 1: q = 1       least p 1; basis states used       4; length - 1 = 0e+00; largest |Gram - identity| = 0e+00
+VECTORS  N =  6, p = 2: q = 15/16   least p 2; basis states used      16; length - 1 = 0e+00; largest |Gram - identity| = 0e+00
+VECTORS  N =  9, p = 3: q = 1       least p 3; basis states used      93; length - 1 = -2e-16; largest |Gram - identity| = 2e-15
+VECTORS  N = 11, p = 4: q = 55/56   least p 4; basis states used     331; length - 1 = -1e-16; largest |Gram - identity| = 3e-15
+VECTORS  N = 13, p = 5: q = 27/28   least p 5; basis states used    1300; length - 1 = -3e-16; largest |Gram - identity| = 2e-15
+VECTORS  N = 16, p = 6: q = 1       least p 6; basis states used    8009; length - 1 = -2e-15; largest |Gram - identity| = 5e-15
+VECTORS  N = 18, p = 7: q = 119/120 least p 7; basis states used   31842; length - 1 = 6e-15; largest |Gram - identity| = 4e-15
+VECTORS  N = 20, p = 8: q = 95/96   least p 8; basis states used  125971; length - 1 = -2e-15; largest |Gram - identity| = 3e-15
+BELOW    N = 12, p = 4, every 4-set equally likely: pages alike 1/33 (exactly 1/33); best reading 99.78 in a hundred
+BELOW    N = 32, p = 4, every 4-set equally likely: pages alike 17/31 (exactly 17/31); best reading 61.40 in a hundred
+SURE     most places made sure by 1..14 at once: 4, 6, 9, 11, 13, 16, 18, 20, 22, 25, 27, 29, 31, 33; fewest for 32 places: 14
+
+real	0m0.643s
+user	0m0.525s
+sys	0m0.040s

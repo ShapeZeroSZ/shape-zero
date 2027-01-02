@@ -1,0 +1,47 @@
+# phi_gauge_u3_working.py, readout t = 300 (2026-11-12); the earlier t = 180 output is phi_gauge_u3_working_output.txt
+  CORRECTED CONTROL: same axis, DIFFERENT strengths, both orders
+      control angle     0.0001 deg   drift 4.97e-07  purity 0.9834
+
+  NON-COMMUTING: different axes, same strengths, both orders
+      ordering split   65.1124 deg   drift 4.97e-07  purity 0.9834
+      predicted        64.9712 deg
+
+==================================================================
+SIM vs INDEPENDENT PREDICTION
+==================================================================
+
+ABELIAN CONTROL (lam1 at two strengths, both orders)
+      energy drift          4.97e-07
+      sim vs pred (order 1)   0.2831 deg
+      sim vs pred (order 2)   0.2831 deg
+      run-vs-run splitting    0.0002 deg
+      PREDICTED splitting     0.0000 deg   <- theory says ~0 (commuting)
+      chirality purity      0.9834
+
+NON-COMMUTING (lam1 <-> lam2, equal strength)
+      energy drift          4.97e-07
+      sim vs pred (order 1)   0.5996 deg
+      sim vs pred (order 2)   0.5996 deg
+      measured splitting     65.1124 deg
+      predicted splitting    64.9712 deg
+      chirality purity      0.9834
+
+==================================================================
+SINGLE-SEGMENT FIDELITY  (the isolation test)
+==================================================================
+      energy drift          1.50e-07
+      sim vs pred (1 seg)   0.4945 deg
+      chirality purity      0.9834
+
+  SINGLE-SEGMENT PASSED. The two-segment residual (~0.5 deg) is not explained by readout timing: in gate 7 a similar residual survives a clearing readout. Its likely source is the single-wavenumber prediction, which accounts for the q = 3 gap (MODEL_SPEC 4d); untested for this script.
+
+  FLOOR: free case (no segment) sim vs initial state: 0.0000 deg
+         drift 1.50e-07  purity 0.9834
+
+# gap scan (same script, SEG_START = (60, 60 + gap); control = same axis 0.15/0.10 both orders)
+gap 20  t 180: control 0.0137 deg, ordering split 65.1166 deg
+gap 30  t 180: control 1.1372 deg, ordering split 66.6845 deg
+gap 40  t 180: control 36.2119 deg, ordering split 74.8496 deg
+gap 20  t 300: control 0.0001 deg, ordering split 65.1124 deg
+gap 30  t 300: control 0.0002 deg, ordering split 65.1125 deg
+gap 40  t 300: control 0.0004 deg, ordering split 65.1122 deg

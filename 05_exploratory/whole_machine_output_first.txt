@@ -1,0 +1,4 @@
+JOBS: right and clear 20 of 20; rules: [34, 38, 107, 113, 121, 137, 150, 156, 171, 184, 185, 189, 198, 207, 214, 217, 228, 229, 238, 241]; wakings in a run about 1147589
+KNOCKS, one in 10000: right and clear 19 of 20; knocks in a run about 112, mended about 112
+KNOCKS, one in  1000: right and clear 12 of 20; knocks in a run about 1133, mended about 1133
+PAGE: right and clear 0 of 20; answer right 16, pages clear 0

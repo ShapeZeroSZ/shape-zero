@@ -1,0 +1,13 @@
+parts   mirror x* is the inversion   touching points   inversion undoes: worst | x^-1 (x y) - y |
+    1   yes, to 0e+00                +1 and -1 only    0e+00
+    2   yes, to 3e-16                +1 and -1 only    4e-16
+    4   yes, to 4e-16                +1 and -1 only    4e-16
+    8   yes, to 4e-16                +1 and -1 only    4e-16
+   16   yes, to 4e-16                +1 and -1 only    8e-01   FAILS
+   32   yes, to 3e-16                +1 and -1 only    1e+00   FAILS
+4. average shares when each round blends the whole with its inversion, all parts laid evenly
+   round 1:  2 members, shares from 0.4993 to 0.5007; acts like 2.00
+   round 2:  4 members, shares from 0.2496 to 0.2504; acts like 4.00
+   round 3:  8 members, shares from 0.1246 to 0.1254; acts like 8.01
+   round 4: 16 members, shares from 0.0623 to 0.0627; acts like 15.97
+   round 5: 32 members, shares from 0.0311 to 0.0315; acts like 31.86

@@ -1,0 +1,4 @@
+SIX: rules of three inputs computed by the row alone, right on every input: 256 of 256; longest row 26 pieces
+     adding three digits, sum and carry: [True, True]
+     four inputs, 'is a times b at least 4?': right on 16 of 16, row of 4
+KEYS: different rules met among its rows: 16

@@ -106,6 +106,7 @@ its predecessor, the reason, and the catch.
 | `04_scripts/session/` | scripts produced in the most recent work, all sound |
 | `04_scripts/superseded/` | scripts kept for the record, each banner-marked with why |
 | `04_scripts/c1s/` | the C1S supplemental package (42 scripts) |
+| `05_exploratory/` | **the base**, the owner's word for the foundation of the model: 0, 1 and 2, the construction and the machine. **Not yet joined**: no model result depends on it. (Not the "base" of §9, the arena under the fibre.) Start at `05_exploratory/README.md`; the tests that would join it are in `05_exploratory/JOINING.md`. [added 2027-01-01, at the owner's word] |
 
 ## 5. What is established
 
@@ -119,9 +120,12 @@ Each of these is reproducible from a script in this archive.
   concentration 0.41 with 196 peaks at one section point and 0.998 with 7 peaks
   at another — regular and chaotic regions coexist at the same energy.
   (`session/d1_scope_limit.py`)
-- **q = 3** is the unique spatial dimension admitted by three intersecting
-  requirements: a centrifugal term must exist (q ≥ 2), it must beat the
-  attraction (q ≤ 3), and gravity must have local degrees of freedom (q ≥ 3).
+- **q = 3** — **forced conditionally, on a base existing, and using the premise
+  that gravity has local degrees of freedom** — is the unique spatial dimension
+  admitted by three intersecting requirements: a centrifugal term must exist
+  (q ≥ 2), it must beat the attraction (q ≤ 3), and gravity must have local
+  degrees of freedom (q ≥ 3). [2026-11-12: status made explicit, matching
+  PREMISE_LEDGER C5 and §9 below ("Does a base exist?").]
 - **A hierarchy mechanism exists at D1.** Convergent denominators grow as φⁿ
   (measured growth ratio 1.618), and Greene residues fall **403,000×** from
   q = 2 to q = 21 — faster than exponential. Calibrated: K_c descends to 1.035
@@ -129,14 +133,15 @@ Each of these is reproducible from a script in this archive.
 - **A zero-parameter bench prediction.** Δω = −2cβ sin(k)·[1 + κA²] with κ
   β-independent to four digits. Reference implementation:
   `session/pinned_asymmetry_reference.py`.
-- **Colour and isospin are transverse halves** of one symmetric-space split of
-  su(3), residuals 10⁻¹⁵.
+- **su(3) = u(2) ⊕ m, a symmetric-space split**: u(2) acts within one quaternion
+  subalgebra; m is not a subalgebra, moves between them, and [m, m] ⊆ u(2); dim m = 4
+  = dim ℂP²; residuals 10⁻¹⁵. [**Corrected 2026-11-12:** formerly labelled "colour and isospin are transverse halves". The particle labels are withdrawn. In the Standard Model, weak isospin SU(2) is not a subgroup of colour SU(3): the two are commuting factors. A u(2) inside su(3) is the flavour-isospin pattern. The label also conflicted with this repository's own result that u(2) and u(3) arise at different node sizes (n = 2 and n = 3). The mathematics is unchanged (PROVENANCE §6ab).]
 - **All three gauge factors from one theorem.** Passivity gives u(n) for a node
   of n dimers, dimension n², verified n = 1…5. U(1), SU(2), SU(3) at node sizes
   1, 2, 3. **n = 3 is the role triad** — blocks of a Steiner triple system have
   cardinality three because there are three roles, and the node carries one
   block. u(3) is dynamically measured: ordering splitting 65.12° against 64.97°
-  predicted, Abelian control 0.0169°.
+  predicted, Abelian control 0.0169°. [**CORRECTED 2026-11-12:** read at t = 180, before the packet had cleared the second segment; at t = 300 the script gives splitting **65.11°** (65.1124°) against 64.9712° predicted, Abelian control **0.0001°**, independent of the inter-segment gap (PROVENANCE §6z)]
 
 ## 6. What is superseded — READ BEFORE TRUSTING ANY DOCUMENT
 
@@ -187,8 +192,20 @@ document intended for other people.
 
 - **Does a base exist?** C1S2 §§1–3 are conditional on it. This is the largest
   open question in the program.
-- **Does passivity still force the right structure at D8?** Unverified, and it is
-  Phase 2.1 of the build checklist — the item most likely to fail.
+- ~~**Does passivity still force the right structure at D8?** Unverified, and it is
+  Phase 2.1 of the build checklist — the item most likely to fail.~~
+  [**ANSWERED — status corrected 2026-11-13.** Phase 2.1 is answered, and the answer
+  depends on the target:
+
+  | target | status |
+  |---|---|
+  | u(n) at the D8 node size, u(4) | **met**, only with J-compatibility imposed (passivity alone gives all symmetric 8×8 matrices, dimension 36; with J, 16) |
+  | u(1) ⊕ u(3) after selecting a unit | **met** (dimension 10 = 1 + 9) |
+  | the D8 rung's own two-generator flow, ψ̇ = ψa + bψ | **fails**: exact J-compatibility forbids the second generator, [R_a, L_b] = 0 only for b ∥ a |
+  | a G₂ action on the node | **fails**: u(4) ∩ g₂ = su(3), dimension 8 — passivity plus J contains only the su(3) part of G₂ (PROVENANCE §6ac) |
+
+  Sources: `MODEL_SPEC.md` §3, "Second route, agreeing", and §9, the row "the D8 two-generator flow is not realised in the lattice"; `04_scripts/session/d8_passivity_targets.py`.]
+- **Can J-compatibility be derived, or weakened to admit a second generator?** It is a premise (`ERRATUM_Theorem_6.1` point 3), and it is what excludes both the D8 two-generator flow and G₂ from the lattice. (This replaces Phase 2.1 as the open question.)
 - **Is the reduced Laplacian construction new?** Searched, not located, weak
   evidence either way.
 - **Three untested hierarchy mechanisms** — rarity weights, thermodynamic

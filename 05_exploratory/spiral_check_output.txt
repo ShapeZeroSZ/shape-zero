@@ -1,0 +1,7 @@
+rectangle 2.802517 by 1.732051, ratio 1.618033989; first square centred on the crossing, side sqrt(3) = 1.732051
+each next corner is a quarter turn on and 1/1.618 the size: third corner [-0.204441 -1.936492]  expected on the rectangle's floor [-0.204441 -1.936492] True
+the eye: [-0.387298 -1.161895] = sqrt(15)/10 x [-1. -3.] ; between the almond's lower tip -0.8660 and the foot -1.9365: True
+mirrored, the spiral has its eye at [ 0.387298 -1.161895] : two equal ones, left and right
+size left after n full turns inward: ['1.5e-01', '2.1e-02', '6.6e-05', '4.4e-09']  never 0: it has no start
+the first step, corner to corner, passes through the crossing: True; its length is sqrt(2) x sqrt(3) = 2.449490
+direction of travel against the line to the eye: 72.9676 degrees; a circle has exactly 90. Lean 17.0324 degrees

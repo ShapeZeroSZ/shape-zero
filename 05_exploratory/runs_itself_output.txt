@@ -1,0 +1,8 @@
+SIX   180 starts, 256 steps: went out 0; stuck or repeating 0; states used 6 of 6
+      order kept (1 = pure noise): median 0.83, lowest 0.16, highest 0.84; share above 0.9: 0%
+      starts whose edges spread at full speed for ever, so that nothing in them stays a separate piece: 180 of 180
+      does changing only the directions change which one comes up later: 104 of 105 pairs of starts
+KEYS  448 starts, 256 steps: went out 0; stuck or repeating 0; states used 8 of 8
+      order kept (1 = pure noise): median 0.19, lowest 0.18, highest 0.32; share above 0.9: 0%
+      starts whose edges spread at full speed for ever, so that nothing in them stays a separate piece: 448 of 448
+      does changing only the directions change which one comes up later: 0 of 256 pairs of starts

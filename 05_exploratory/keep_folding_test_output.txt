@@ -1,0 +1,8 @@
+ 16 parts: settled 60 of 60; share of size left in the 7s: median 0.73; on the circle (start, newest fold): median 0.27, chance level 0.12
+           60 states with share > 0.02: second 7-direction at most 9e-12, directions free {10: 60}; kept turns of the 7: 21, of the copies: 1, non-commuting part 0e+00
+ 32 parts: settled 60 of 60; share of size left in the 7s: median 0.58; on the circle (start, newest fold): median 0.36, chance level 0.06
+           59 states with share > 0.02: second 7-direction at most 5e-11, directions free {12: 59}; kept turns of the 7: 21, of the copies: 2, non-commuting part 2e-13
+ 64 parts: settled 120 of 120; share of size left in the 7s: median 0.13; on the circle (start, newest fold): median 0.85, chance level 0.03
+           85 states with share > 0.02: second 7-direction at most 4e-11, directions free {14: 85}; kept turns of the 7: 21, of the copies: 3, non-commuting part 3e-13
+128 parts: settled 150 of 150; share of size left in the 7s: median 0.00; on the circle (start, newest fold): median 1.00, chance level 0.02
+           43 states with share > 0.02: second 7-direction at most 9e-11, directions free {16: 43}; kept turns of the 7: 21, of the copies: 4, non-commuting part 1e-12

@@ -1,0 +1,5 @@
+after the work: pages written (not blank) 3538 of 13200; answer right True
+RETURN: pages not blank: 0; kept answer right: True; workers sent 422520, home 422520
+AGAIN: goes on the same pages, right and clear after: 10 of 10
+ORDER: pages not blank: 1789 of 13200
+TOUCHED: one page altered, 20 tries: pages not blank: [2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4]

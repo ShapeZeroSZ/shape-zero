@@ -1,0 +1,11 @@
+order   clock    expects   fits the cross (0, 1 opposite, 2 between)   fits the three equals
+0,1,2   forward  2                 True                                     True
+0,2,1   backward 1                False                                     True
+1,0,2   backward 2                 True                                     True
+1,2,0   forward  0                False                                     True
+2,0,1   forward  1                False                                     True
+2,1,0   backward 0                False                                     True
+the 2 with turn   0: swap 0 and 1 and its turn is 0
+the 2 with turn  90: swap 0 and 1 and its turn is -90
+the 2 with turn 180: swap 0 and 1 and its turn is -180
+the 2 with turn  40: swap 0 and 1 and its turn is -40

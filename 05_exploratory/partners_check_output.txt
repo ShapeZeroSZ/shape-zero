@@ -1,0 +1,5 @@
+the partners: [(1, np.int64(1)), (2, np.int64(2)), (3, np.int64(4)), (4, np.int64(3)), (5, np.int64(5))]  (numbers are the five arrangements other than 0,1,2; a number with itself is its own inversion)
+1. partners      stranger passes: still (or now) partners 100%;  one or both were changed  72%;  stranger left unchanged by the pair 100%   (25 cases)
+1. not partners  stranger passes: still (or now) partners   0%;  one or both were changed  96%;  stranger left unchanged by the pair  28%   (100 cases)
+2. kingdom of 1000, 400 rounds, partners keep together: False -> share settled in pairs at the end 0.0% (lowest 0.0%); a random meeting is between partners 20%
+2. kingdom of 1000, 400 rounds, partners keep together: True  -> share settled in pairs at the end 99.8% (lowest 99.8%); a random meeting is between partners 20%

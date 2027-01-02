@@ -1,0 +1,7 @@
+CITED     23 commits named; missing: none
+PICTURES  36 shown; missing: none
+SCRIPTS   84 named; missing: none
+KEPT      23 pre-registration commits; predictions changed afterwards in 0 file(s); results inside a pre-registration commit: 0
+OUTSIDE   140 commits since c9112b4 (110 touching this folder, 30 only the claim index); files changed outside this folder and the claim index: none
+FOLDER    85 scripts, 80 saved printouts (5 more kept from first runs, before a fix), 37 pictures, 10 documents
+BRANCH    151 commits not on main, 11 of them from before this phase (2026-10-02 to 2026-11-13); main does not have this folder; main's last commit: 2026-10-01 Record anomaly A: accounted for empirically, no free parameter; mechanism open 

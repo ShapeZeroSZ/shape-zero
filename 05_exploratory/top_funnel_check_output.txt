@@ -1,0 +1,12 @@
+1. shape: the arms part at height 0.6136, opening 121.4 degrees wide; the rim is at height 0.8707, 1.0100 to each side. Top of the cross: 0.8660
+2. across the mouth at the rim's height: sideways and downward speed, by distance from the upright
+   out    [0.   0.1  0.25 0.5  0.75 1.  ]
+   in     [-0.     0.03   0.075  0.141  0.192  0.227]
+   down   [0.472 0.47  0.461 0.43  0.385 0.334]
+3. on the upright, from the head up:
+   height         [ 0.6136  0.866   1.2     2.      4.      8.     20.     80.    ]
+   speed down     [0.564  0.4732 0.3878 0.2672 0.1469 0.076  0.0307 0.0077]
+   push down      [2.3737e-01 1.4507e-01 8.2550e-02 2.8370e-02 4.9600e-03 7.0000e-04
+ 5.0000e-05 0.0000e+00]
+   push, as a power of the distance from the eyes [-3.7  -3.7  -3.69 -3.63 -3.49 -3.32 -3.16 -3.05]   (gravity: -2)
+   far off, does it depend on the side you stand on? push at one distance, seven directions: [0.95 1.   1.03 1.04 1.03 1.   0.95]

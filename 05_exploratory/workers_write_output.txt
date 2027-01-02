@@ -1,0 +1,5 @@
+six (3 things)           blank/written pairs tried 3; can write 'both' in the same script: 0; in any script: 0
+twelve (4 things, even)  blank/written pairs tried 8; can write 'both' in the same script: 0; in any script: 0
+twenty-four (4 things)   blank/written pairs tried 19; can write 'both' in the same script: 0; in any script: 12
+sixty: blank (2, 0, 1, 3, 4), written (0, 1, 4, 2, 3); 'both' takes 16 passes
+sixty: field rule 110, 80 places, 70 rounds, pages only: all right True; pages written on: 50400

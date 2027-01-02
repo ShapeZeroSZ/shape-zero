@@ -1,0 +1,5 @@
+read straight            ones 0.5000;  squeezes to 0.6% of its size;  of the 256 patterns of eight, 22 occur, rarest to commonest 0.00
+read at the squares      ones 0.5045;  squeezes to 99.1% of its size;  of the 256 patterns of eight, 256 occur, rarest to commonest 0.84
+ordinary random numbers  ones 0.5005;  squeezes to 100.0% of its size;  of the 256 patterns of eight, 256 occur, rarest to commonest 0.91
+structure grows, fed by noise from the 0 alone  : 15 of 16, waiting: median 785
+structure grows, fed by ordinary random numbers : 16 of 16, waiting: median 665

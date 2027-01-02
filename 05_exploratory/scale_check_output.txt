@@ -1,0 +1,21 @@
+S1, S2. average share of each middle, newest first, and the step from one to the next
+   round  2: [0.4994 0.2505]  steps [1.99]
+   round  4: [0.4999 0.2504 0.1248]  steps [2.   2.01]
+   round  8: [0.5001 0.2502 0.1251 0.0623 0.0311 0.0156 0.0078]  steps [2.   2.   2.01 2.   2.   2.  ]
+   round 12: [0.5004 0.2497 0.1251 0.0624 0.0313 0.0156 0.0078 0.0039]  steps [2.   2.   2.   1.99 2.01 1.99 2.01]
+S3. density of the drawn texture by distance from the joining point (0 = the point, 1 = outer skin), average = 1
+   from-to:  0.10 0.20 0.30 0.40 0.48 0.52 0.60 0.70 0.80 0.90 1.00
+   round 2:  1.42 1.61 1.88 2.34 3.37 5.62 2.60 1.24 0.62 0.28 0.07   (points in the innermost part: 5692)
+   round 3:  0.46 1.17 2.73 3.34 2.96 2.66 2.33 1.78 0.88 0.19 0.02   (points in the innermost part: 1823)
+   round 4:  0.20 1.33 2.70 3.28 3.00 2.67 2.36 1.75 0.88 0.22 0.01   (points in the innermost part: 817)
+   round 5:  0.19 1.32 2.70 3.27 3.01 2.67 2.36 1.75 0.88 0.22 0.01   (points in the innermost part: 754)
+   round 6:  0.19 1.33 2.70 3.27 3.01 2.66 2.36 1.75 0.88 0.22 0.01   (points in the innermost part: 745)
+   round 7:  0.19 1.34 2.71 3.27 3.00 2.66 2.36 1.75 0.88 0.22 0.01   (points in the innermost part: 780)
+S4. chance that two independently built states are found the same; 1 / that = how many members it acts like
+   round  1: 0.4998 -> acts like 2.001 (exact 2.000); an evenly filled one: 2; by a different count (entropy): 2.00
+   round  2: 0.3752 -> acts like 2.665 (exact 2.667); an evenly filled one: 3; by a different count (entropy): 2.83
+   round  3: 0.3435 -> acts like 2.911 (exact 2.909); an evenly filled one: 4; by a different count (entropy): 3.36
+   round  4: 0.3364 -> acts like 2.973 (exact 2.977); an evenly filled one: 5; by a different count (entropy): 3.67
+   round  6: 0.3332 -> acts like 3.001 (exact 2.999); an evenly filled one: 7; by a different count (entropy): 3.91
+   round  8: 0.3336 -> acts like 2.998 (exact 3.000); an evenly filled one: 9; by a different count (entropy): 3.98
+   round 12: 0.3332 -> acts like 3.002 (exact 3.000); an evenly filled one: 13; by a different count (entropy): 4.00

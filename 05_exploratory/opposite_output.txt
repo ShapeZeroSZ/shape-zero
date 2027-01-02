@@ -1,0 +1,7 @@
+OPPOSITE  1,000 wheels, one turn: all 256 in 1000; average 256, lowest 256
+BESIDE    1,000 wheels, one turn: all 256 in 612; average 215, lowest 80
+ANY       1,000 wheels, one turn: all 256 in 974; average 256, lowest 180
+HALF-TURN: the same job with yes and no changed over: 200 of 200
+EVERY OPPOSITE  wheel (46,080): all 256 in one turn in 46080; lowest 256
+EVERY BESIDE    wheel (46,080): all 256 in one turn in 27648; lowest 80
+OTHER HALF, never straight across (40000 sampled): all 256 in one turn in 39756; lowest 239

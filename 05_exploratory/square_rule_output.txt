@@ -1,0 +1,7 @@
+N =  12, split in 2: free choices left  5
+N =  12, split in 3: free choices left  0; chance = amount, worst miss 2e-15
+N =  60, split in 2: free choices left 29
+N =  60, split in 3: free choices left  0; chance = amount, worst miss 1e-14
+N = 120, split in 2: free choices left 59
+N = 120, split in 3: free choices left  0; chance = amount, worst miss 1e-14
+another rule, 3t^2 - 2t^3: split 0.3 + 0.7 adds to 1.000; split 0.2 + 0.3 + 0.5 adds to 0.820

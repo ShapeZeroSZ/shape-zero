@@ -1,0 +1,8 @@
+parts  whole  size of the very first self   its direction kept   l turned twice
+    4  1.000  0.707107 = 1/sqrt2^1 True        True                 minus itself: True
+    8  1.000  0.500000 = 1/sqrt2^2 True        True                 minus itself: True
+   16  1.000  0.353553 = 1/sqrt2^3 True        True                 minus itself: True
+   32  1.000  0.250000 = 1/sqrt2^4 True        True                 minus itself: True
+   64  1.000  0.176777 = 1/sqrt2^5 True        True                 minus itself: True
+  128  1.000  0.125000 = 1/sqrt2^6 True        True                 minus itself: True
+a quarter turn by l is at right angles to the old self at every step: yes (asserted)

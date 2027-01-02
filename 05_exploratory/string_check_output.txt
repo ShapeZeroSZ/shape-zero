@@ -1,0 +1,6 @@
+held at both ends, only whole notes fit: size at the far end for 1, 1.5, 2, 2.5, 3: [0.0, 1.0, 0.0, 1.0, 0.0]
+a note is a wave running forward and back at once: True
+note 1: middle moving; turned end for end and upside down it is the same: False; ups and downs add to 0.637; its left half is the whole note before, at half the length: -
+note 2: middle still; turned end for end and upside down it is the same: True; ups and downs add to 0.000; its left half is the whole note before, at half the length: True
+note 4: middle still; turned end for end and upside down it is the same: True; ups and downs add to 0.000; its left half is the whole note before, at half the length: True
+note 8: middle still; turned end for end and upside down it is the same: True; ups and downs add to 0.000; its left half is the whole note before, at half the length: True

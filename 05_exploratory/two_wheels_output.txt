@@ -1,0 +1,7 @@
+BASE: page with both wheels = the owner's number at 4 parts, six random turns each: 1000 of 1,000
+ORDINARY: best 6
+TWO WHEELS: 8.4853   (6 sqrt 2 = 8.4853)
+ONE WHEEL + A PAGE EVERYBODY SHARES: 8.4853; all sizes plain numbers: True
+climbing with two wheels, best of 60 starts: 8.4853   (reached within 0.001 by 25)
+climbing with ONE WHEEL, best of 400 starts: 6.8284   (reached within 0.001 by 62)
+SEEN: the shared page says no, after the first player's question 1, 2, 3: [1.0, 1.0, 0.5]

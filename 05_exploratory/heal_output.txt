@@ -1,0 +1,5 @@
+ONE: right and clear 20 of 20; knocks put right 20
+STEADY, one in 1000: right and clear 20 of 20; knocks in a run 72 to 2105
+STEADY, one in   10: right and clear 0 of 10; knocks in a run 299225 to 300832
+END: right and clear 0 of 5; steps done of 26,400: [21842, 16502, 21745, 20942, 20515]; put right: 0
+CHAINS: (workers, right of 8): [(16, 8), (48, 8), (144, 8), (432, 8), (1296, 8), (3888, 8)]  each is carried by: {1: (2, 1, 5), 2: (1, 2, 5), 3: (1, 2, 4), 4: (1, 3, 1), 5: (1, 2, 1)}

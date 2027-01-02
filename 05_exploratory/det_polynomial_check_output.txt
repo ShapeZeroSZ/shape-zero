@@ -1,0 +1,4 @@
+1 - 4t^2 = + 1 - 4 u3 + 4 u1^2 + 4 u3^2 + 4 u4^2 - 4 u1^2 u3 + 4 u2^2 u3 - 8 u1 u2 u4   (8 terms, degree 3)
+(1 - 4t^2)^2: degree 6, 33 nonzero whole-number coefficients, taking the values [-64, -40, -32, -16, -8, 1, 8, 16, 24, 32, 64]
+LADDER_TWO.md section 5's words: degree 6: True; 33 coefficients: True; 64, -64, 32 and -40 among them: True; all multiples of 8: all but the constant term, the constant term being 1
+against the model's Lmat at 200 random points: largest miss in |det L_a| 4.8e-15

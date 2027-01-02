@@ -1,0 +1,3 @@
+before: x y   sizes multiply True; a plain 1 that changes nothing True; through y and back, (x y) x = y: False; three alike, <x y, z> = <x, y z>: False
+after: x * y  sizes multiply True; a plain 1 that changes nothing False; through y and back, (x y) x = y: True; three alike, <x y, z> = <x, y z>: True
+3 x 3 tables  sizes multiply True; a plain 1 that changes nothing False; through y and back, (x y) x = y: True; three alike, <x y, z> = <x, y z>: True

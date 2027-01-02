@@ -1,0 +1,8 @@
+counter, 400 rounds: right every time: True
+field, 120 places, 110 rounds, 13200 answers by rows of 16 pieces: all right True; rounds that repeat an earlier one: 0
+ring, one-sided  8 places: times round before it is back at its start: median 1, longest 3
+ring, one-sided 12 places: times round before it is back at its start: median 1, longest 3
+ring, one-sided 16 places: times round before it is back at its start: median 2, longest 3
+ring, in turns   8 places: times round before it is back at its start: median 3, longest 6
+ring, in turns  12 places: times round before it is back at its start: median 3, longest 6
+ring, in turns  16 places: times round before it is back at its start: median 3, longest 39

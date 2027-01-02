@@ -13,6 +13,8 @@ catch by remembering, which is the failure mode this project has had repeatedly:
   C4  claims that depend on something marked retracted or superseded
   C5  scripts that are blocked (NotImplementedError) but whose numbers are
       quoted anyway
+      (a handoff copy beside its working version -- named as such in the working
+       version's source -- is reported but not counted)
   C6  documents with no script attribution at all
 
 This is the tool that would have caught the kappa contradiction on the day it
@@ -138,12 +140,32 @@ def c4_retracted_dependencies():
     return 0
 
 
+def handoff_working_copy(path):
+    """The working version beside a blocked script, if that version labels the blocked
+    one as its handoff copy (names it and says "handoff"); else None. A handoff copy
+    raises NotImplementedError by design and documents the fixes; the numbers quoted
+    in the documents come from the working version."""
+    stem, ext = os.path.splitext(path)
+    working = f"{stem}_working{ext}"
+    if not os.path.exists(working):
+        return None
+    src = open(working, encoding="utf-8", errors="replace").read()
+    if os.path.basename(path) in src and re.search(r"handoff", src, re.I):
+        return working
+    return None
+
+
 def c5_blocked_scripts(idx):
     print("\nC5  BLOCKED SCRIPTS (NotImplementedError)")
     bad = 0
     for s in idx["scripts"]:
         if s["blocked"]:
             base = os.path.basename(s["file"])
+            working = handoff_working_copy(s["file"])
+            if working:
+                print(f"    {base}  handoff copy beside its working version "
+                      f"{os.path.basename(working)} — not counted")
+                continue
             quoted = []
             for p in md_files():
                 if base in open(p, encoding="utf-8", errors="replace").read():

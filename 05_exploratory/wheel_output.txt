@@ -1,0 +1,5 @@
+the wheel of 36: rules done after 1, 2, 3 turns: [80, 256, 256]
+200 shuffled wheels, one turn: lowest 184, middle 256, highest 256; all 256 in 198 of 200
+only 'goes when yes', 18 workers, 1 to 5 turns: [40, 128, 128, 128, 128]
+only the 3 swaps as characters (18 workers), 1 to 5 turns: [16, 128, 256, 256, 256]
+only the 2 rotations (12 workers), 1 to 5 turns: [8, 8, 8, 8, 8]

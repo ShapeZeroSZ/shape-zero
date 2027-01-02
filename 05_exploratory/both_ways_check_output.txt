@@ -1,0 +1,6 @@
+ 4 parts: other order gives the opposite: True;  every key reversed = whole piano played backwards: True
+ 8 parts: other order gives the opposite: True;  every key reversed = whole piano played backwards: True
+16 parts: other order gives the opposite: True;  every key reversed = whole piano played backwards: True
+32 parts: other order gives the opposite: True;  every key reversed = whole piano played backwards: True
+settings of the seven clocks: 128;  keep the clock in every combination: 16;  reached from any one of them by reversing keys: 16;  the same ones: True
+each of them run fully backwards is also among them: True

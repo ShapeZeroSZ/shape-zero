@@ -45,6 +45,7 @@ rtol 10⁻⁹, T = 900, weighted phase regression).
 | first | 44.891° | **14.987°** where theory says 0 | uninterpretable |
 | corrected control | 65.876° | **36.43°** with different strengths | still failing |
 | **current** | **65.12°** vs **64.97°** predicted | **0.0137°** | **passes** |
+| **readout corrected 2026-11-12** (t = 300; §6z) | **65.11°** (65.1124°) vs **64.97°** predicted | **0.0001°** | **passes, at every gap tested** |
 
 **Four defects, found in sequence, each isolated by a test that could fail:**
 
@@ -58,7 +59,7 @@ rtol 10⁻⁹, T = 900, weighted phase regression).
    7.6°.
 4. **Inter-segment propagation** — the prediction has no free-evolution operator
    between segments. At a 60-site gap the Abelian control reads 62°; at 40 sites
-   29°; **at 20 sites 0.0169°.** Residuals scale with the gap.
+   29°; **at 20 sites 0.0169°.** Residuals scale with the gap. [**CORRECTED 2026-11-12 (§6z):** this diagnosis is wrong. The control failed at wider gaps because the packet had not cleared the second segment by the readout at t = 180; read at t = 300 the control is 0.0001° (gap 20), 0.0002° (gap 30) and 0.0004° (gap 40). The result does not depend on the gap once the readout is late enough, and the gap need not be short.]
 
 **The first "control" could not fail** — it ran the identical spec twice, so
 0.0000° was a determinism check, not a commutativity check. A real control needs
@@ -1721,6 +1722,150 @@ Five tests, each with predictions committed before its runs. All scripts and out
 power as 2/p. So the P9 choice is measurable in a realisation: 2/3 for (A′), 1/2 for a smooth force
 such as a pendulum's, whose leading nonlinear term is quartic. The factor does not depend on the
 term's sign.
+
+## 6z. The u(3) platform benchmark: the gap diagnosis was a readout-timing error (2026-11-12)
+
+**Script:** `04_scripts/platform/phi_gauge_u3_working.py`. Readout moved from t = 180 to t = 300; the
+script was re-run (`shape_zero_tests/phi_gauge_u3_working_output_t300.txt`, with a gap scan).
+
+**The old diagnosis** (§2 item 4; MODEL_SPEC §7 "Step 8 is not cosmetic"; the script's header):
+the Abelian control grew with the inter-segment gap (0.0169° at 20 sites, 29° at 40, 62° at 60) because
+"the prediction has no free-evolution operator between segments". So the gap was set to 20 sites and
+recorded as a requirement: "the inter-segment gap must be short".
+
+**Why it was wrong.**
+- A segment-free stretch of lattice acts identically on every internal component. So the missing
+  free-evolution operator cannot move the Bloch vector, and the gap cannot matter by itself.
+- What the gap changes is when the packet clears the second segment. The packet starts at site 20
+  with v_g ≈ 0.482. At t = 180 its centre is at about site 107, so at the wider gaps its trailing part
+  is still inside the second segment when the state is read.
+- Corrected control (same axis, strengths 0.15/0.10, both orders) at κ = 0.5:
+
+  | gap | control, t = 180 | control, t = 300 | ordering split, t = 300 |
+  |---|---|---|---|
+  | 20 | 0.0137° | **0.0001°** | 65.1124° |
+  | 30 | 1.137° | **0.0002°** | 65.1125° |
+  | 40 | 36.21° | **0.0004°** | 65.1122° |
+
+- The result is gap-independent once the readout is late enough.
+
+**Corrected record at t = 300, gap 20:**
+- Abelian control 0.0001°.
+- sim vs prediction: 0.2831° / 0.2831° commuting, 0.5996° / 0.5996° non-commuting.
+- Ordering splitting **65.1124° measured, 64.9712° predicted** (formerly 65.1166° / 64.9712°, "65.12°").
+- Drift 5×10⁻⁷.
+- The 62° (gap 60) and 29° (gap 40) values are kept as recorded; they were not re-run.
+
+**How it was caught.**
+- The correction (packet not cleared at t = 180) came in a review on 2026-11-12.
+- It was confirmed here by re-running the script at both readout times and three gaps (table above).
+- The same trap had already been found and fixed in `model.py`'s gate 7, which reads only after
+  every segment window holds < 10⁻⁶ of the packet (MODEL_SPEC §3 and §4d.1, trap 6). The platform
+  script kept its fixed readout time, and its "gap must be short" explanation was never tested
+  against a later readout.
+
+**The recurring failure mode.** A fixed readout time silently assumes the packet has left every
+coupling region; with a fixed time, changing the geometry changes what is being read.
+
+**Documents updated** with dated notes, old numbers kept: README §5, MODEL_SPEC (§3: the recorded-results
+list, the "Not re-run" list and the §6b-label notes; §6b rows 7–8; §7 table and "Step 8"), INPUT_LEDGER §2b2, PREMISE_LEDGER C25,
+§2 above. `model.py`'s and the archived models' module docstrings still carry the old "65.12° vs
+64.97°" line (code comments, not documents; unchanged).
+
+## 6aa. The octonion cover note's "theorem awaiting proof" withdrawn (2026-11-12)
+
+`01_source/cover_notes/octonion_program.md`, Addendum 2.
+
+**The original text** called the 48/48 role-colouring census "a numerically established theorem
+awaiting proof": of 128 Fano-line orientations exactly 16 give valid normed algebras, and all 48
+proper role colourings induce valid octonion multiplications, 3-to-1 onto those 16. Its closing
+question asked whether "the role-coloring characterization of valid orientations" is known.
+
+**Why it was wrong to present it so.**
+- **The 16-of-128 count is classical.** There are 480 octonion multiplication tables: 30 labellings
+  of the Fano plane on seven points (7!/168), times 16 valid orientations each.
+- **Its structure is elementary.** Negating one basis element reverses the orientation of the three
+  lines through that point. So the valid orientations form a coset of the GF(2) span of the seven
+  point-stars, a 16-element subspace (checked: the span has exactly 16 elements).
+- **The role-colouring correspondence** is plausibly forced by how proper role colourings are
+  constructed. It does not stand as an open theorem.
+
+**Change.** Addendum 2 now states the classical count and the coset structure, and **withdraws the
+correspondence as a research ask**. Question (b)'s closing sentence was removed with it. The census
+numbers themselves (16 of 128; 48 colourings, 3-to-1) are unchanged.
+
+## 6ab. "Colour and isospin are transverse halves" — particle labels withdrawn (2026-11-12)
+
+**Where.** README §5, AUDIT ("What is established"), C1S2 (the u(2)/m/su(3) table and the sentence
+after it).
+
+**What stays.** The mathematics:
+- su(3) = u(2) ⊕ m;
+- m is not a subalgebra, and [m, m] ⊆ u(2), so the split is a symmetric space;
+- dim m = 4 = dim ℂP²;
+- residuals 3.7×10⁻¹⁶ and 1.1×10⁻¹⁵ as stated in C1S2.
+
+**What was withdrawn.** The labels "isospin" for the u(2) and "colour" for su(3), and the reading
+"colour and isospin are transverse halves of one object, not independent factors needing a common
+container".
+
+**Why.**
+- In the Standard Model, weak isospin SU(2) is **not a subgroup** of colour SU(3). The two are
+  commuting, independent factors of SU(3) × SU(2) × U(1).
+- A u(2) sitting inside su(3) is the **flavour-isospin** pattern (as in SU(3)-flavour ⊃ SU(2)-isospin),
+  not the weak gauge factor.
+- The label also **conflicted with this repository's own result**: passivity gives u(n) at node size
+  n, so u(2) and u(3) arise at **different node sizes** (n = 2 and n = 3; README §5, "All three gauge
+  factors from one theorem"), not one inside the other.
+
+**Not changed here** (outside the three documents named): MODEL_SPEC's two ℂP² rows, which still
+call ℂP² "the colour–isospin coset".
+
+## 6ac. Passivity plus J at D8 contains no G₂ action, only its su(3) part (2026-11-13)
+
+**Script:** `04_scripts/session/d8_passivity_targets.py` (output:
+`shape_zero_tests/d8_passivity_targets_output.txt`). Octonions from the lines (1,2,4), (2,3,5),
+(3,4,6), (4,5,7), (5,6,1), (6,7,2), (7,1,3); J = L_e1. Every value below was run and confirmed
+before being written here.
+
+**Recorded values re-derived** (MODEL_SPEC §3, "Second route, agreeing"; §9, the D8 two-generator row):
+
+| quantity | value |
+|---|---|
+| symmetric 8×8 (passivity alone) | dimension **36** |
+| symmetric, commuting with J | dimension **16** |
+| also commuting with the projector onto span{1, e₁} | dimension **10** |
+| ‖[R_e1, L_e1]‖ (Frobenius) | **0** |
+| ‖[R_e1, L_e2]‖, and for every e_b with b = 2…7 | **4.0** |
+
+**New result.**
+- The transport algebra of the J-compatible class is u(4): the antisymmetric 8×8 matrices commuting
+  with J, dimension **16**.
+- The derivation algebra of the octonions is g₂: the nullspace of D(xy) = D(x)y + xD(y), dimension
+  **14**.
+- Their intersection has dimension exactly **8** (rank of the stacked bases: 22 = 16 + 14 − 8).
+- The intersection is **su(3), the stabiliser in G₂ of the unit defining J**. Reason:
+  [D, L_e1] = L_(D e1), so a derivation commutes with J exactly when it fixes e₁. Checked: the
+  stabiliser has dimension 8, commutes with J to 1.9×10⁻¹⁵, annihilates span{1, e₁}, and acts on
+  ℂ³ = span{e₂…e₇} with zero complex trace.
+
+**Consequences.**
+- Passivity plus J-compatibility contains **no G₂ action**, only its su(3) part.
+- Imposing J-compatibility at D8 is **the same act as selecting a unit**. So the u(3) factor follows
+  from the J premise and needs no separate unit choice.
+- The lattice **cannot carry the full octonionic structure** while J-compatibility holds.
+
+**Scope (checked, not asked for).** The second and third statements assume J is multiplication by a
+unit.
+- J = R_e1 gives the same intersection, dimension 8.
+- `model.py`'s block J, written in this script's labelling of the units, is not an octonionic
+  multiplication, and its intersection with g₂ has dimension **3**. This agrees with the §9 row's
+  finding that 𝕁 is not an octonionic multiplication "in the model's present identification" (an
+  unrecorded labelling choice).
+- So "no G₂ action" holds in every case tested. "J-compatibility = selecting a unit" holds when J is
+  identified with multiplication by a unit, which the present model identification does not do.
+
+**Status of Phase 2.1** (BUILD_CHECKLIST): answered, by target — README §9, AUDIT, BUILD_CHECKLIST 2.1.
 
 ## 7. Recurring failure modes
 

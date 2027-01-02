@@ -101,8 +101,8 @@ and used once. The standing rule: **search before writing a section, not after.*
   because so(1) = 0
 - **Odd-sector residual couplings forbidden outright**, r\* = 0, stable under a
   40× even background
-- **Colour and isospin as transverse halves** of one symmetric-space split,
-  residuals 10⁻¹⁵
+- **su(3) = u(2) ⊕ m as a symmetric-space split** ([m, m] ⊆ u(2), dim m = 4 = dim ℂP²),
+  residuals 10⁻¹⁵ [**Corrected 2026-11-12:** formerly labelled "colour and isospin are transverse halves". The particle labels are withdrawn. In the Standard Model, weak isospin SU(2) is not a subgroup of colour SU(3): the two are commuting factors. A u(2) inside su(3) is the flavour-isospin pattern. The label also conflicted with this repository's own result that u(2) and u(3) arise at different node sizes (n = 2 and n = 3). The mathematics is unchanged (PROVENANCE §6ab).]
 
 ## What is closed negatively
 
@@ -116,5 +116,16 @@ and used once. The standing rule: **search before writing a section, not after.*
 
 - Does a base exist? (§§1–3 of C1S2 are conditional on it)
 - Is the reduced Laplacian construction new? (searched, not located, weak evidence)
-- Phase 2.1 of the checklist: does passivity still force the right structure at D8?
+- ~~Phase 2.1 of the checklist: does passivity still force the right structure at D8?~~
+  [**ANSWERED — status corrected 2026-11-13.** Phase 2.1 is answered, and the answer depends on the target:
+
+  | target | status |
+  |---|---|
+  | u(n) at the D8 node size, u(4) | **met**, only with J-compatibility imposed (passivity alone gives all symmetric 8×8 matrices, dimension 36; with J, 16) |
+  | u(1) ⊕ u(3) after selecting a unit | **met** (dimension 10 = 1 + 9) |
+  | the D8 rung's own two-generator flow, ψ̇ = ψa + bψ | **fails**: exact J-compatibility forbids the second generator, [R_a, L_b] = 0 only for b ∥ a |
+  | a G₂ action on the node | **fails**: u(4) ∩ g₂ = su(3), dimension 8 — passivity plus J contains only the su(3) part of G₂ (PROVENANCE §6ac) |
+
+  Sources: `MODEL_SPEC.md` §3, "Second route, agreeing", and §9, the row "the D8 two-generator flow is not realised in the lattice"; `04_scripts/session/d8_passivity_targets.py`.]
+- **Can J-compatibility be derived, or weakened to admit a second generator?** It is a premise (`ERRATUM_Theorem_6.1` point 3), and it is what excludes both the D8 two-generator flow and G₂ from the lattice. (Replaces Phase 2.1.)
 - Three untested hierarchy mechanisms (HIERARCHIES §7)

@@ -13,18 +13,23 @@ the four defects and their fixes. THIS file has them applied:
   FIX-3  spectral projectors from eigh(LAM[axis]) -- three eigenvalues, not two
   FIX-4  free-case control
   plus   composition order flipped (second segment first in the product)
-  plus   SEG_START = (60, 80): the inter-segment gap must be short, because the
-         prediction has no free-evolution operator between segments. At 60 sites
-         the Abelian control reads 62 deg where theory says 0; at 20 sites it
-         reads 0.0169 deg.
+  plus   READOUT at t = 300 (was t = 180; corrected 2026-11-12, PROVENANCE §6z).
+         The result does not depend on the inter-segment gap once the readout is
+         late enough. The packet starts at site 20 with v_g ~ 0.482; at t = 180 it
+         has not cleared the second segment at the wider gaps, and the Abelian
+         control then reads 0.0137 deg (gap 20), 1.137 deg (gap 30) and
+         36.21 deg (gap 40). At t = 300 it has cleared at every gap tested:
+         control 0.0001 deg (gap 20), 0.0002 deg (gap 30), 0.0004 deg (gap 40);
+         ordering splitting 65.1124 / 65.1125 / 65.1122 deg. SEG_START = (60, 80)
+         (gap 20) is kept as the default.
 
-MEASURED (segments at 20-site separation):
-    Abelian control            0.0169 deg   (theory: 0)
-    sim vs pred, both orders   0.31, 0.32 deg
-    non-commuting sim vs pred  0.61, 0.57 deg
-    ordering splitting         65.12 deg measured, 64.97 predicted
-    energy drift               ~3e-07
-    u(2) benchmark             59.86 measured, 59.84 predicted
+MEASURED (SEG_START = (60, 80), readout t = 300; re-run 2026-11-12):
+    Abelian control            0.0001 deg   (theory: 0)
+    sim vs pred, both orders   0.2831, 0.2831 deg
+    non-commuting sim vs pred  0.5996, 0.5996 deg
+    ordering splitting         65.1124 deg measured, 64.9712 predicted
+    energy drift               ~5e-07
+    u(2) benchmark             59.86 measured, 59.84 predicted (not from this script)
 
 SCOPE: synthetic u(3) on a lattice fibre, not colour SU(3) on quark
 representations. "Consistency", not QCD.
@@ -128,14 +133,14 @@ gA,gB=0.15,0.10
 print("  CORRECTED CONTROL: same axis, DIFFERENT strengths, both orders")
 sAB=[(SEG_START[0],0,gA),(SEG_START[1],0,gB)]
 sBA=[(SEG_START[0],0,gB),(SEG_START[1],0,gA)]
-a,_=run(sAB,[180.0]); b,d=run(sBA,[180.0])
-cA,pA=readout(*a[180.0]); cB,_=readout(*b[180.0])
+a,_=run(sAB,[300.0]); b,d=run(sBA,[300.0])
+cA,pA=readout(*a[300.0]); cB,_=readout(*b[300.0])
 print(f"      control angle   {ang(cA,cB):8.4f} deg   drift {d:.2e}  purity {pA:.4f}")
 print("\n  NON-COMMUTING: different axes, same strengths, both orders")
 s12=[(SEG_START[0],0,gA),(SEG_START[1],1,gA)]
 s21=[(SEG_START[0],1,gA),(SEG_START[1],0,gA)]
-a,_=run(s12,[180.0]); b,d=run(s21,[180.0])
-c12,p12=readout(*a[180.0]); c21,_=readout(*b[180.0])
+a,_=run(s12,[300.0]); b,d=run(s21,[300.0])
+c12,p12=readout(*a[300.0]); c21,_=readout(*b[300.0])
 print(f"      ordering split  {ang(c12,c21):8.4f} deg   drift {d:.2e}  purity {p12:.4f}")
 psi0=np.zeros(3,dtype=complex); psi0[0]=1.0
 def gm(p):
@@ -152,8 +157,8 @@ print("\nABELIAN CONTROL (lam1 at two strengths, both orders)")
 g1,g2=0.12,0.08
 sp12=[(SEG_START[0],0,g1),(SEG_START[1],0,g2)]
 sp21=[(SEG_START[0],0,g2),(SEG_START[1],0,g1)]
-s12,d12=run(sp12,[180.0]); s21,d21=run(sp21,[180.0])
-c12s,p12=readout(*s12[180.0]); c21s,_=readout(*s21[180.0])
+s12,d12=run(sp12,[300.0]); s21,d21=run(sp21,[300.0])
+c12s,p12=readout(*s12[300.0]); c21s,_=readout(*s21[300.0])
 U12=U_segment(0,g2)@U_segment(0,g1); U21=U_segment(0,g1)@U_segment(0,g2)
 c12p=gm(U12@psi0); c21p=gm(U21@psi0)
 print(f"      energy drift          {max(d12,d21):.2e}")
@@ -166,8 +171,8 @@ print("\nNON-COMMUTING (lam1 <-> lam2, equal strength)")
 g=0.15
 sp12=[(SEG_START[0],0,g),(SEG_START[1],1,g)]
 sp21=[(SEG_START[0],1,g),(SEG_START[1],0,g)]
-s12,d12=run(sp12,[180.0]); s21,d21=run(sp21,[180.0])
-c12s,p12=readout(*s12[180.0]); c21s,_=readout(*s21[180.0])
+s12,d12=run(sp12,[300.0]); s21,d21=run(sp21,[300.0])
+c12s,p12=readout(*s12[300.0]); c21s,_=readout(*s21[300.0])
 U12=U_segment(1,g)@U_segment(0,g); U21=U_segment(0,g)@U_segment(1,g)
 c12p=gm(U12@psi0); c21p=gm(U21@psi0)
 print(f"      energy drift          {max(d12,d21):.2e}")

@@ -1,0 +1,5 @@
+THREE: right and clear, all finished: 20 of 20; most any two neighbours were apart: 1; most any two places were apart: 20 steps
+TWO, waiting when different  finished places [0, 0, 0, 0, 0]; kept pages right, of 120: [0, 0, 0, 0, 0]; pages not blank: [32, 32, 29, 36, 34]; steps taken: [52, 53, 51, 50, 52]
+TWO, not waiting             finished places [120, 120, 120, 120, 120]; kept pages right, of 120: [71, 56, 66, 58, 68]; pages not blank: [5430, 5786, 5116, 5286, 5564]; steps taken: [26400, 26400, 26400, 26400, 26400]
+NONE                         finished places [120, 120, 120, 120, 120]; kept pages right, of 120: [59, 56, 67, 63, 68]; pages not blank: [5423, 5623, 5185, 5460, 5551]; steps taken: [26400, 26400, 26400, 26400, 26400]
+KNOCKED                      finished places [119, 119, 120, 119, 118]; kept pages right, of 120: [105, 103, 120, 105, 118]; pages not blank: [95, 115, 97, 122, 113]; steps taken: [26399, 26399, 26400, 26399, 26398]

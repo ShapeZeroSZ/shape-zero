@@ -1,0 +1,9 @@
+corners 000 and 111 both land in the middle: True
+  one full (charge 1/3): a triangle, sides [1.414214], all sqrt(2) of the cube's edge; angles seen from the middle [np.float64(30.0), np.float64(150.0), np.float64(270.0)]
+  two full (charge 2/3): a triangle, sides [1.414214], all sqrt(2) of the cube's edge; angles seen from the middle [np.float64(90.0), np.float64(210.0), np.float64(330.0)]
+  the two are opposite: True; all six on one circle, radius sqrt(2/3) = 0.816497; triangle side / radius = 1.732051 = sqrt(3)
+laid on the crossing so that two points sit on the almond's tips: cube edge 1.060660 = 3 / (2 sqrt(2)), triangle side 1.500000
+the star's own inner corners are sqrt(3) nearer the middle: 0.500000, on the crossbar's line: exactly the places of 0 and 1 (+-0.5)
+the spiral and its mirror image cross on the upright at heights [ 0.61358  -1.925269]  top of the cross 0.866025, foot -1.936492
+   the upper crossing is 0.7085 of the way from the bar to the top, 0.9099 of the whole upright from the foot; it is inside the halo and above the bar
+   nearest plain fraction of the head part: sqrt(2)/2 - off by 0.0014, so no exact match

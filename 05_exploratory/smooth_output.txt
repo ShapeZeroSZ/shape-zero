@@ -1,0 +1,10 @@
+ONE: workers awake, over all pages and wheels: {18}
+EACH: same as clicking, every list and case: True
+OPPOSITE  settling click      rules found, of 256, average (lowest): any winner 255.8 (255); winner ahead by 5%: 255.8 (255); by 10%: 255.8 (255); by 20%: 255.8 (255)
+OPPOSITE  settling character  rules found, of 256, average (lowest): any winner 256.0 (256); winner ahead by 5%: 246.4 (229); by 10%: 246.4 (229); by 20%: 200.1 (176)
+OPPOSITE  settling half turn  rules found, of 256, average (lowest): any winner 256.0 (256); winner ahead by 5%: 198.6 (172); by 10%: 166.2 (133); by 20%:  56.5 (46)
+OPPOSITE  settling turn       rules found, of 256, average (lowest): any winner 256.0 (256); winner ahead by 5%: 156.4 (133); by 10%: 122.5 (92); by 20%:  36.1 (28)
+BESIDE    settling click      rules found, of 256, average (lowest): any winner 210.5 (96); winner ahead by 5%: 210.5 (96); by 10%: 210.5 (96); by 20%: 210.5 (96)
+BESIDE    settling character  rules found, of 256, average (lowest): any winner 255.6 (253); winner ahead by 5%: 178.2 (96); by 10%: 178.2 (96); by 20%: 144.9 (96)
+BESIDE    settling half turn  rules found, of 256, average (lowest): any winner 256.0 (256); winner ahead by 5%: 147.5 (125); by 10%: 134.5 (107); by 20%:  39.6 (34)
+BESIDE    settling turn       rules found, of 256, average (lowest): any winner 255.9 (255); winner ahead by 5%: 131.9 (89); by 10%: 113.2 (76); by 20%:  27.9 (16)

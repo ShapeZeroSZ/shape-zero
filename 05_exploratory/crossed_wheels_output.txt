@@ -1,0 +1,8 @@
+smooth, one wheel: some direction is 88 degrees out of reach; two crossed: 1.0
+clicks of a quarter turn, 1 wheel(s): positions 4, directions 4, farthest direction missed by 88.5 degrees
+clicks of a quarter turn, 2 wheel(s): positions 24, directions 6, farthest direction missed by 53.9 degrees
+clicks of a eighth turn, 1 wheel(s): positions 8, directions 8, farthest direction missed by 88.2 degrees
+clicks of a eighth turn, 2 wheel(s): positions at least 159, directions 90, farthest direction missed by 23.3 degrees
+clicks of a eighth turn, 2 wheel(s): positions at least 1927, directions 762, farthest direction missed by 9.2 degrees
+clicks of a eighth turn, 2 wheel(s): positions at least 16016, directions 6138, farthest direction missed by 3.9 degrees
+clicks of a eighth turn, 2 wheel(s): positions at least 64304, directions 24570, farthest direction missed by 2.3 degrees

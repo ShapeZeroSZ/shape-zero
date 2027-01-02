@@ -1,0 +1,7 @@
+parts  keys  threes  threes through each key  pairs of threes that overlap
+   4      3      1               1                    0 of 0
+   8      7      7               3                   21 of 21
+  16     15     35               7                  315 of 595
+  32     31    155              15                 3255 of 11935
+8 parts: take the seven threes as ones, and the keys as what joins them: each pair of threes lies in exactly one set of three threes: True
+from the doubled notes 1, 2, 4 alone, by taking differences: [1, 2, 3, 4, 5, 6, 7]
