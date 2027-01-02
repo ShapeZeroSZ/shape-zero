@@ -2505,7 +2505,8 @@ squares and brightness cannot. A picture of the run, not a test (`how_many_direc
 **What it shows.**
 - **J9 passes.** Offered ten directions, the model's lattice keeps three that pull the two parts apart, all alike, and one step that both parts share, just as fast. It was not
   told which. The held key closes the other six.
-- **The rule can be seen in it.** Along each of the three, half the wave goes forward and half goes back, equally far.
+- **The rule can be seen in it.** Along each of the three, half the wave goes forward and half goes back, equally far. (The test read the places along two of the three. The third was
+  looked at afterwards, with the same script, and gives the same: halves at 103.7 each way.)
 - **Two parts make the directions alike.** With two, a wave cannot tell one direction from another. With three it can: along one it parts in three thirds, along another in a third
   and two thirds. With four, in quarters and a half along one, and in halves along another. So too with no key held, when two complex parts are a thing of four real ones.
 - **One held key makes them three.** Two parts that are plain numbers, with no key, give two directions. Two parts under one held key give three. The key need not be held firmly: at a
