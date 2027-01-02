@@ -2053,3 +2053,54 @@ A relabelling sends each unit to plus or minus another. It works if every produc
 - **What J1 does not do.** It joins tables, not physics. It is the ground for J2 to J7, which read one side in the other's labels.
 - **The pointer.** At the same word, one row was added to the directory map in `00_START_HERE/README.md` §4, pointing here as the base, not yet joined.
   It is the first change to a model document in this phase, and the only one.
+
+## J2: the √2 is the model's D16 stretch (2027-01-02)
+
+Asked "Want me to watch pull request #1 and respond to any review comments on it, and go on to J2 (your √2 against the model's 16-part stretch)?", the
+owner said: "Yes please". Predictions were committed before any run (e7681bf). Script `stretch_ceiling_check.py`, output
+`stretch_ceiling_check_output.txt`. Its usage line was changed afterwards from "about a minute" to "about 2 seconds"; usage lines are not predictions.
+
+**What was asked.** The owner's √2 for each doubling (`ROOT_TWO_PROOF.md`) should be the ceiling of the model's own D16 distortion. That distortion is how
+far multiplying by a can stretch, σ_max(L_a), recorded in the model as sampled from 1.128 to 1.411. Everything was done in the model's own code, read and not
+changed (`04_scripts/session/d16_spectrum_v2.py`): its 16-part table, its L_a, its four invariants and its own 12,000 sample points.
+
+**Worked out before the run.** Write a = (p, q), its two 8-part halves. Let t be the size of p's imaginary part, times the size of q's, times the sine of
+the angle between them (t = |Im p × Im q|). Then at every point:
+- in 16 directions, the stretch squared is 1 − 2t in four, 1 in eight and 1 + 2t in four. So σ_max² = 1 + 2t and σ_min² = 1 − 2t, and the two always
+  add to 2;
+- the eight unstretched directions are the 8-part algebra through a: the octonions that a's two halves generate, doubled;
+- |det L_a| = (1 − 4t²)².
+
+t is at most ½. It gets there only when the halves have no plain part, are equal in size and are at right angles, which is the proof's equal split (Part 1:
+u = v = 45°). In the model's invariants that is a single point, (0, 0, ½, 0). LADDER_TWO.md §5 already calls it the zero-divisor point, "the geometric
+centre in three independent senses".
+
+| | predicted | found |
+|---|---|---|
+| P1, the proof's two elements | σ_max = √2 to 1e-12; \|xy\| = √2 with their partners; invariants (0, 0, ½, 0) | 0 and 4e-16 away from √2; (0, 0, ½, 0). **Hit** |
+| P2, the climb from 300 random starts | none ends above √2; every one ends at √2, to 1e-9 | none above; all 300 at √2, each within 5 steps. **Hit** |
+| P3, the formula at the model's 12,000 points | the 16 stretches, the eight unstretched directions and \|det L_a\|, each to 1e-12 | largest misses 3.8e-15, 6.7e-16 and 2.2e-15. **Hit** |
+| P4, the model's 12,000 points | \|det L_a\| 0.0000 to 0.9344, as the model's script prints it; σ_max never above √2; smallest σ_max 1.0875, largest σ_min 0.904, largest σ_max above 1.4129, smallest σ_min below 0.06 | \|det L_a\| 0.0000 to 0.9344; none above √2; σ_max 1.0875 to 1.4131; σ_min 0.0571 to 0.9041. **Hit** |
+| P5, the split | the model's claim, no stretch on the four gradients; stronger, the gradients and a each unstretched, and the 11 orbit directions as 4 + 3 + 4; the range on them past 0.086–1.914 at both ends (below 0.0036, above 1.9964); at the proof's elements, the four √2 directions wholly along the orbits, and four directions y with xy = 0 | 2.1e-15; 6.7e-16; 3.3e-15; 0.0033 to 1.9967; nothing outside the orbits; four. **Hit** |
+| controls | 8 parts, every start at 1; 32 parts, the proof's elements at 2, and (the one guess) the best start at 2; at 32 parts the stretches no longer pair to 2; four random directions stretched; the formula without the angle off | 1 to 1e-15; 2 and 2; all 300 starts at 2, each within 19 steps; pairs off by up to 1.235; 0.892; 0.726. **Hit** |
+
+- **All hit,** the one guess included.
+- **What it means.**
+  - The owner's √2 is exactly the ceiling of the model's D16 stretch, in the model's own code and at its own points. The model's 1.411 is a sample just
+    under it.
+  - The whole D16 distortion at a point is one number, t, and t is a function on the model's quotient. Its top is the single point (0, 0, ½, 0). So the
+    owner's equal split and the model's "most singular point of the algebra is the most regular point of the geometry" are the same point.
+  - The model's claim that the stretch misses the invariant directions holds exactly, and more: eight of the 16 directions are unstretched, not four. The
+    stretch lives in the other eight, four stretched up and four down by the same amount.
+  - The ranges in LADDER_TWO.md §4 and §6a have no script: σ_min 0.102–0.853, σ_max 1.128–1.411, 0.086–1.914 on the orbits, \|det L_a\| 0.0004–0.858.
+    At the model's own 12,000 points they are wider: 0.0571–0.9041, 1.0875–1.4131, 0.0033–1.9967, 0.0000–0.9344. All are still under √2. This fits the
+    §4 mismatch its header notes: the text's ranges sit inside the script's.
+- **Known.** The [4, 8, 4] pattern is Biss, Christensen, Dugger and Isaksen 2009. The zero divisors are Moreno 1998. A closed form for det L_a is Koebisu's.
+  All three are as LADDER_TWO.md §7 records them. The formula in t was worked out here and may well be in those papers; it was not checked against them.
+  So, as with J1, the hits check the code and the bookkeeping on both sides, not nature.
+- **Post-hoc, after the run** (`det_polynomial_check.py`, not counted as a hit). Expanded in the model's invariants, (1 − 4t²)² has degree 6 and 33
+  nonzero whole-number coefficients, among them 64, −64, 32 and −40. All but the constant term, 1, are multiples of 8. LADDER_TWO.md §5 says the same of
+  its determinant polynomial, and no script in the repository stands behind that claim. Two polynomials in the invariants that give \|det L_a\| across the
+  domain must be the same one. So this is very likely the model's polynomial, written out: 1 − 4t² = 1 − 4u₃ + 4u₁² + 4u₃² + 4u₄² − 4u₁²u₃ + 4u₂²u₃ − 8u₁u₂u₄.
+- **Not written into the model.** The formula, the wider ranges and the written-out polynomial would back or sharpen LADDER_TWO.md §4, §5 and §6a. They
+  wait for the owner's word.

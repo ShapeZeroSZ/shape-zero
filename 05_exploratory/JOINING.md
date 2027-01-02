@@ -34,6 +34,7 @@ otherwise.
 |---|---|---|---|
 | doubling by the rule (p + qℓ)(r + sℓ) = (pr − s\*q) + (sp + qr\*)ℓ | the ladder's rungs D1, D2, D4, D8, and D16 where composition fails | same rule, written separately on each side | the same tower in outline; not yet checked table against table (J1) |
 | the construction's tables at 2, 4, 8 and 16 parts (added 2027-01-01) | the model's tables as coded: the D4 rung, the D8 analysis, the D16 spectrum | `same_tower_check.py` (J1), predictions first (01d6feb) | **one tower.** Identical as written at 2, 4 and 16 parts. At 8 parts the D8 analysis uses other labels: e1 → e1, e2 → e2, e3 → e4, e4 → e3, e5 → e7, e6 → e5, e7 → −e6. All predictions hit. Known algebra |
+| the √2 for each doubling, the owner's prediction, proved (added 2027-01-02) | the D16 distortion σ_max(L_a), sampled 1.128 to 1.411 | `stretch_ceiling_check.py` (J2), predictions first (e7681bf) | **the ceiling.** σ_max² = 1 + 2t with t = \|Im p × Im q\|, at most ½, so σ_max is at most √2. √2 is reached only at the invariants (0, 0, ½, 0), the point the model calls the zero-divisor point. All predictions hit. Reported, **not written into the model** |
 | one key held, and moves by two other keys | the model's J-compatible turnings at D8, u(4) | `two_key_moves_check.py`, with the model's `04_scripts/session/d8_passivity_targets.py` | the same 16-dimensional space. Known algebra |
 | a J that holds no single key | the open question: can J-compatibility be derived, or weakened to admit the D8 rung's second generator? | `second_generator_test.py`, predictions first | 14 of 14 hit: such a J admits both generators, the price being u(2) in place of su(3). Reported, **not written into the model**; it waits for the owner's word |
 
@@ -77,6 +78,8 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
   - Any stretch of the invariant span at those elements: the theorem would fail off the model's sample.
 - *Known.* The ceiling is known. Where the ceiling lies relative to the model's split is not known to this side.
 - *Cost.* Small.
+- *Result, 2027-01-02.* Run: all predictions hit. See the table "Where they already meet" above and `TRIAD_CHAIN_NOTE.md`, "J2: the √2 is the
+  model's D16 stretch".
 
 **J4. Running backward is the model with its keys reversed.**
 - *Claim.* The construction "can run forward and backwards through itself", and the machine runs backward by reversing every step. In the model, the terms
@@ -171,6 +174,7 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - **Order.** J1 first, since the other joins read across it. Then J2, J4 and J5, each small and fully specified. Then J3, J6 and J7, once their definitions
   are settled; J3's needs the owner. J8 and J9 wait for an idea that can fail.
 - **Added 2027-01-02.** The owner has answered for J3 (above): the definition is this side's to propose. J2 is being run next.
+- **Added 2027-01-02.** J2 has been run: all hit. Next, as planned: J4 and J5.
 - **Each test, as before.** Predictions and misses committed first. Run. Then record hits and misses in `TRIAD_CHAIN_NOTE.md`, with the owner's words where
   given.
 - **Model documents.** Untouched until a join passes, the result is reported, and the owner says so. A failed join is recorded as a failure and not

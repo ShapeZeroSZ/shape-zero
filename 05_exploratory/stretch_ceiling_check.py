@@ -50,7 +50,7 @@ PREDICTIONS, committed before any run. Most follow from the working above; the o
       Four random directions in place of the four gradients: stretched, the largest departure from 1 over the 12,000 points above 0.1.
       The formula with the angle left out (t = |Im p| |Im q|): off by more than 0.01 somewhere among the 12,000 points.
   A MISS: a stretch above sqrt 2 anywhere at 16 parts, the proof's elements short of it, a gradient stretched, or any prediction or guess above not met.
-usage: python3 stretch_ceiling_check.py        (about a minute)
+usage: python3 stretch_ceiling_check.py        (about 2 seconds)
 """
 import sys
 from pathlib import Path
