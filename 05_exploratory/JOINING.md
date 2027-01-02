@@ -38,6 +38,7 @@ otherwise.
 | the machine runs backward by undoing every step (added 2027-01-02) | the model run backward: velocities reversed, and the keys κ, β and W reversed | `reversed_key_check.py` (J4), predictions first (7941cb3) | **backward is the reversed key.** With the keys reversed the packet returns to about 1e-7 at the model's step, the rest shrinking as the fifth power of the step; the motion reversed alone, or all keys but one, misses completely. Reported, **not written into the model** |
 | the crossed wheel's four turns, A, B, A back and B back (added 2027-01-02) | the model's D4 rung: pulses about R_j and R_i, the key forward or reversed | `crossed_rung_check.py` (J5), predictions first (f90c8aa) | **each turn is one pulse, exactly, at any key strength; "back" is the key reversed.** The whole inner wheel comes out exactly at κ = 2/√(16m² − 1), and elsewhere within the rung's finite-κ deviation, which shrinks as κ². The rung's own printout at κ = 0.3, 89.306671°, was predicted before it was seen. Reported, **not written into the model** |
 | the owner's six arrangements of 0, 1 and 2 on the seven clocks (added 2027-01-02) | the model's role colourings: observer, observed and observation on each triad, every point taking every role | `three_roles_check.py` (J3), on this side's definition, predictions first (ca81057) | **the same 48, 3 to 1 onto the same 16 settings.** The three in each are one naming turned by a third; swapping two names runs every clock backwards. The 2 alone keeps the clock one time in eight; all three names alike keep it every time. Which name is which role is not tested. Reported, **not written into the model** |
+| the double wheel's one try: one place in four, for sure (added 2027-01-02) | a node of four complex parts (D8), a small packet, and standing lumps held by the model's own well | `lattice_try_check.py` (J6), on this side's definition, predictions first (23299e9) | **the lattice carries it.** 0.9998 of the energy comes out in the hidden part, at each of the four places, with no link. The look is what the well does to a small packet that passes a lump. Sure only for a searcher small beside the lumps; the rows are set up by hand; known for waves. Reported, **not written into the model** |
 | one key held, and moves by two other keys | the model's J-compatible turnings at D8, u(4) | `two_key_moves_check.py`, with the model's `04_scripts/session/d8_passivity_targets.py` | the same 16-dimensional space. Known algebra |
 | a J that holds no single key | the open question: can J-compatibility be derived, or weakened to admit the D8 rung's second generator? | `second_generator_test.py`, predictions first | 14 of 14 hit: such a J admits both generators, the price being u(2) in place of su(3). Reported, **not written into the model**; it waits for the owner's word |
 
@@ -155,6 +156,12 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - *Fail.* Below that, because of dispersion, the held key's splitting, or non-linearity.
 - *Known.* The search is known; whether the model's links carry it cleanly is not.
 - *Cost.* Moderate. The model's gates cover node sizes 1 to 3, so n = 4 would be new there.
+- *Definition, this side's, 2027-01-02.* The owner: "Yes please, go on to J6". The look is the meeting of J7: a small packet passes through a row of standing lumps
+  that are all in the hidden part. The well feels one size over all the parts, so it turns the lumps' own part further than the rest. The turn back is a second row, in
+  the searcher's own even mix. No link is used.
+- *Result, 2027-01-02.* **It passes.** `lattice_try_check.py`, predictions first (23299e9). At each of the four places 0.9998 of the energy comes out in the hidden part.
+  Missed: three of the four numbers for a stronger searcher, and one for low lumps that stand too close. The try is sure only while the searcher is small beside what
+  it meets. It is what waves do, and the rows are set up by hand. See `TRIAD_CHAIN_NOTE.md`, "J6: the model's lattice carries one try".
 
 **J7. The square rule and the model's triad.**
 - *Claim.* The square rule here comes from a whole split in three, given that chance goes by amount alone (`SQUARE_RULE.md`). With a split in two, rules other
@@ -211,6 +218,8 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
   hit. Next, as planned: J6 and J7, once their definitions are settled.
 - **Added 2027-01-02.** The owner: "Yes please, go on to J7". J7 has been run, twice, on this side's definition: **it does not pass**. It is the first join
   that fails, and it is recorded as a failure. Next, as planned: J6, once its definition is settled.
+- **Added 2027-01-02.** The owner: "Yes please, go on to J6". J6 has been run, on this side's definition: **it passes**, with four numbers missed beside the pass line.
+  J1 to J7 have now all been run: six pass and J7 does not. What is left are J8 and J9, which wait for an idea that can fail.
 - **Each test, as before.** Predictions and misses committed first. Run. Then record hits and misses in `TRIAD_CHAIN_NOTE.md`, with the owner's words where
   given.
 - **Model documents.** Untouched until a join passes, the result is reported, and the owner says so. A failed join is recorded as a failure and not

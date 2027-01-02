@@ -93,6 +93,8 @@ The full list is the table "What stands" in `THE_CONSTRUCTION.md`.
   hit). `record_check.py` counts 30.
 - **Added 2027-01-02.** And two for J7 of `JOINING.md`, the square rule and the model's three colours: 156067e (most numbers **missed**, and a fault in the
   reading) and 4f75374, the same again with the fault mended (one check **missed**, the rest hit). The join does not pass. `record_check.py` counts 32.
+- **Added 2027-01-02.** And one for J6 of `JOINING.md`, one try in the model's lattice: 23299e9 (four numbers **missed**, the rest hit). The join passes.
+  `record_check.py` counts 33.
 
 ## Corrections kept in place
 
