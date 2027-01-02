@@ -116,6 +116,9 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
   pairing of the owner's three with the model's roles is this side's, and untested.
 - *Definition needed.* What the owner's three is at 8 parts: a line of the Fano plane (three keys that close under multiplication) with 0, 1 and 2 as its
   roles, or something else. The owner's answer comes first.
+- *The owner's answer, 2027-01-02.* Asked whether the three at 8 parts is "a set of three keys that multiply into one another, with 0, 1 and 2 as their
+  roles", the owner: "I would say I don't know and that's why I'm using AI for this." So the definition falls to this side. It will be proposed, labelled
+  this side's, and committed with the predictions before any run; if more than one definition is reasonable, each is tested and all are reported.
 - *Test, once defined.* Map the six arrangements onto the role colourings.
 - *Pass.* The 48 come out 3 to 1 onto the 16.
 - *Fail.* Any other count.
@@ -167,6 +170,7 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - **Added 2027-01-01.** J1 has been run: all hit. Next, as planned: J2, J4 and J5.
 - **Order.** J1 first, since the other joins read across it. Then J2, J4 and J5, each small and fully specified. Then J3, J6 and J7, once their definitions
   are settled; J3's needs the owner. J8 and J9 wait for an idea that can fail.
+- **Added 2027-01-02.** The owner has answered for J3 (above): the definition is this side's to propose. J2 is being run next.
 - **Each test, as before.** Predictions and misses committed first. Run. Then record hits and misses in `TRIAD_CHAIN_NOTE.md`, with the owner's words where
   given.
 - **Model documents.** Untouched until a join passes, the result is reported, and the owner says so. A failed join is recorded as a failure and not
