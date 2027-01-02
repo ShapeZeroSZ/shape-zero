@@ -138,6 +138,12 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - *Cost.* Small.
 - *Result, 2027-01-02.* Run, on this side's definition: all predictions hit. See the table "Where they already meet" above and
   `TRIAD_CHAIN_NOTE.md`, "J3: the owner's three and the model's three roles". Which of 0, 1 and 2 is which role is not settled by it.
+- *The owner's answer on the roles, 2027-01-02.* "0 is observer, 1 is observation, and 2 is observed. 0 sees it is something and is 1 and
+  has seen that it is 2 things." No count changes. With the roles matched by meaning, the base's forward runs every clock the other way from the
+  model's reading (observer -> observed -> observation, `04_scripts/rungs/z1_d8_attempt.py`). The model's own D8 script finds both ways good.
+  Which way is forward is the owner's to decide at the join. The model's documents make observation the relation between the other two. In
+  the base, 2 is the difference between the other two, and the owner's answer makes 2 the observed. See `TRIAD_CHAIN_NOTE.md`, "The owner
+  names the three roles".
 
 **J6. The model's lattice carries one try.**
 - *Claim.* The double wheel finds one place in four in one try, for sure (`one_try_test.py`). The model's node at D8 is four complex parts (n = 4), and
@@ -159,6 +165,15 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - *Fail.* A condition fails, for instance through the held key's cross terms.
 - *Known.* The mathematics is known (Gleason 1957 for three or more parts). Whether the model meets its conditions is not.
 - *Cost.* Moderate; mostly thought.
+- *Definition, this side's, 2027-01-02.* The owner: "Yes please, go on to J7". The amount is a colour's share of the charge the held turn keeps. It adds over
+  every split, and it never changes while a packet is alone. So, alone, nothing in the model picks a colour. What can pick is a meeting: a lump of three
+  colours, met again and again by packets of one pure colour each. The random order of those packets is the chance, and it is put in by hand.
+- *First run, 2027-01-02.* `who_picks_check.py`, predictions first (156067e). Not passed, as predicted, but most of the numbers missed, and the lump was read
+  before it had come to rest. Its chances at settings 1 to 3 are not to be used.
+- *Result, 2027-01-02.* **It does not pass.** Run again with that flaw mended: `who_picks_rested_check.py`, predictions first (4f75374); all hit but one check. A low lump
+  goes over to one colour, but not as often as its share. From a share of 0.6 the chance runs from 0.82 in a low lump to 0.41 in a tall one, and it is the
+  share near one height only. So the proof's first condition, that the chance goes by amount alone, is not met. The model brings the three, and
+  not the condition. This is one way of meeting; others are not ruled out. See `TRIAD_CHAIN_NOTE.md`, "J7, second run".
 
 ### Open: no test yet
 
@@ -194,6 +209,8 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
   are settled. J3's is this side's to propose, at the owner's answer above.
 - **Added 2027-01-02.** The owner: "Yes please, open the pull request and go on to J3". J3 has been run, on this side's definition: all
   hit. Next, as planned: J6 and J7, once their definitions are settled.
+- **Added 2027-01-02.** The owner: "Yes please, go on to J7". J7 has been run, twice, on this side's definition: **it does not pass**. It is the first join
+  that fails, and it is recorded as a failure. Next, as planned: J6, once its definition is settled.
 - **Each test, as before.** Predictions and misses committed first. Run. Then record hits and misses in `TRIAD_CHAIN_NOTE.md`, with the owner's words where
   given.
 - **Model documents.** Untouched until a join passes, the result is reported, and the owner says so. A failed join is recorded as a failure and not

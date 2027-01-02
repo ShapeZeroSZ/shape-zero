@@ -1,0 +1,23 @@
+SETTING 1  lump 0.10, observer 0.1.  PULL AT REST at shares .02 .05 .1 .3 .5 .7 .9 .95 .98:  0.082 0.082 0.083 0.088 0.093 0.098 0.106 0.108 0.110;  at half 0.093 (in range);  at .95 over at .05: 1.315 (in range)
+   MEAN GAIN per visit of the first colour at .6 .3 .1: +0.00071 (in range);  read 150 later: +0.00072 (in range).  An absent colour brought in: 0.0000;  one mix holds at least 1.000;  charge kept 0.999 to 1.017
+SETTING 2  lump 0.20, observer 0.2.  PULL AT REST at shares .02 .05 .1 .3 .5 .7 .9 .95 .98:  0.255 0.250 0.249 0.251 0.256 0.261 0.269 0.271 0.273;  at half 0.256 (in range);  at .95 over at .05: 1.086 (in range)
+   MEAN GAIN per visit of the first colour at .6 .3 .1: +0.00059 (in range);  read 150 later: +0.00064 (in range).  An absent colour brought in: 0.0002;  one mix holds at least 0.999;  charge kept 0.991 to 1.018
+SETTING 5  lump 0.35, observer 0.2.  PULL AT REST at shares .02 .05 .1 .3 .5 .7 .9 .95 .98:  0.292 0.289 0.288 0.285 0.283 0.282 0.284 0.285 0.286;  at half 0.283 (in range);  at .95 over at .05: 0.985 (in range)
+   MEAN GAIN per visit of the first colour at .6 .3 .1: -0.00023 (in range);  read 150 later: -0.00020 (in range).  An absent colour brought in: 0.0001;  one mix holds at least 1.000;  charge kept 0.993 to 1.008
+SETTING 3  lump 0.80, observer 0.2.  PULL AT REST at shares .02 .05 .1 .3 .5 .7 .9 .95 .98:  0.283 0.280 0.275 0.261 0.249 0.239 0.231 0.229 0.228;  at half 0.249 (in range);  at .95 over at .05: 0.818 (in range)
+   MEAN GAIN per visit of the first colour at .6 .3 .1: -0.00165 (in range);  read 150 later: -0.00163 (in range).  An absent colour brought in: 0.0000;  one mix holds at least 1.000;  charge kept 0.999 to 1.008
+SETTING 6  lump 0.80, observer 0.3.  PULL AT REST at shares .02 .05 .1 .3 .5 .7 .9 .95 .98:  1.065 0.847 0.761 0.643 0.577 0.527 0.487 0.478 0.474;  at half 0.577 (in range);  at .95 over at .05: 0.565 (in range)
+   MEAN GAIN per visit of the first colour at .6 .3 .1: -0.00965 (in range);  read 150 later: -0.00892 (OUT OF RANGE).  An absent colour brought in: 0.0067;  one mix holds at least 0.992;  charge kept 0.997 to 1.027
+IN THE LATTICE ITSELF: lumps from .6 .3 .1 through 20 observers; the first colour's gain with the luck of the order taken out (by its share: 0)
+   setting 1: 6 lumps:  +0.0136, give or take 0.0015 (in range);  the map's own +0.0139, and lattice less map -0.0003;  charge at the end 1.06 to 1.10, one mix holds at least 0.994
+   setting 2: 24 lumps:  +0.0125, give or take 0.0015 (in range);  the map's own +0.0098, and lattice less map +0.0027;  charge at the end 0.97 to 1.06, one mix holds at least 0.988
+   setting 5: 12 lumps:  -0.0030, give or take 0.0115 (in range);  the map's own -0.0048, and lattice less map +0.0018;  charge at the end 0.62 to 1.10, one mix holds at least 0.987
+   setting 3: 12 lumps:  -0.0247, give or take 0.0034 (in range);  the map's own -0.0265, and lattice less map +0.0017;  charge at the end 1.03 to 1.07, one mix holds at least 0.995
+   setting 6: 12 lumps:  -0.0866, give or take 0.0211 (in range);  the map's own -0.1044, and lattice less map +0.0178;  charge at the end 1.01 to 1.18, one mix holds at least 0.878
+THE CHANCE, from the map at rest (20,000 lumps each)
+   setting 1  shares .6 .3 .1 end in 0.817 0.172 0.011 (first: in range);  within .02 of the shares: False;  visits, middle value 468;  not settled 0;  a share of .4 against one other 0.291 (in range), against two 0.479 (in range);  a colour nearly gone goes on shrinking
+   setting 2  shares .6 .3 .1 end in 0.639 0.283 0.078 (first: in range);  within .02 of the shares: False;  visits, middle value 167;  not settled 0;  a share of .4 against one other 0.382 (in range), against two 0.407 (in range);  a colour nearly gone goes on shrinking
+   setting 5  shares .6 .3 .1 end in 0.593 0.304 0.103 (first: in range);  within .02 of the shares: True;  visits, middle value 176;  not settled 0;  a share of .4 against one other 0.399 (in range), against two 0.396 (in range);  a colour nearly gone goes on shrinking
+   setting 3  shares .6 .3 .1 end in 0.459 0.333 0.208 (first: in range);  within .02 of the shares: False;  visits, middle value 512;  not settled 0;  a share of .4 against one other 0.452 (in range), against two 0.358 (in range);  a colour nearly gone goes on shrinking
+   setting 6  shares .6 .3 .1 end in 0.413 0.330 0.257 (first: in range);  within .02 of the shares: False;  visits, middle value 128;  not settled 0;  a share of .4 against one other 0.446 (in range), against two 0.352 (in range);  a colour nearly gone goes on coming back
+   THE PASS LINE: every colour's chance within .02 of its share at every setting: False  (predicted: False)

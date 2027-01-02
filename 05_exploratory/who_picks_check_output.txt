@@ -1,0 +1,29 @@
+THE STEPPER is the model's: 25 steps of 0.02 on random fields, same to a part in 10^12: True
+ALONE, size about 0.5, time 400, the model's own code: most any share moves: charge below 0.00001: True;  energy 0.0193 (in range);  squared size 0.0185 (in range).  Size 0.001: the three shares agree within 0.0004 (in range).  Energies add to the model's: True
+   shares at the start: charge 0.500 0.300 0.200  energy 0.504 0.298 0.198  size 0.500 0.300 0.200;  at the end: charge 0.500 0.300 0.200  energy 0.494 0.312 0.194  size 0.506 0.289 0.205
+SETTING 1  lump 0.100 high, turning at 2.071, alone it changes by less than 0.001: True;  observer 0.1 high
+   ONE VISIT  the observer's colour gains at every share: True;  timing changes the gain by up to 1%;  brought in from nothing 0.0000 (in range);  one mix holds at least 0.995 (in range);  charge kept 1.000 to 1.035 (in range);  read again 40 later: differs by at most 0.0014 (in range)
+   THE PULL  at shares .02 .05 .1 .3 .5 .7 .9 .95 .98:  0.099 0.098 0.099 0.099 0.100 0.101 0.103 0.104 0.105;  at half 0.100 (OUT OF RANGE);  at .95 over at .05: 1.057 (OUT OF RANGE)
+SETTING 2  lump 0.201 high, turning at 2.084, alone it changes by less than 0.001: True;  observer 0.2 high
+   ONE VISIT  the observer's colour gains at every share: True;  timing changes the gain by up to 5%;  brought in from nothing 0.0010 (in range);  one mix holds at least 0.993 (in range);  charge kept 1.000 to 1.057 (in range);  read again 40 later: differs by at most 0.0023 (in range)
+   THE PULL  at shares .02 .05 .1 .3 .5 .7 .9 .95 .98:  0.321 0.291 0.280 0.267 0.261 0.256 0.254 0.254 0.255;  at half 0.261 (OUT OF RANGE);  at .95 over at .05: 0.873 (OUT OF RANGE)
+SETTING 3  lump 0.811 high, turning at 2.161, alone it changes by less than 0.001: True;  observer 0.2 high
+   ONE VISIT  the observer's colour gains at every share: True;  timing changes the gain by up to 11%;  brought in from nothing 0.0002 (in range);  one mix holds at least 0.998 (in range);  charge kept 1.000 to 1.015 (in range);  read again 40 later: differs by at most 0.0006 (in range)
+   THE PULL  at shares .02 .05 .1 .3 .5 .7 .9 .95 .98:  0.299 0.289 0.282 0.265 0.251 0.239 0.228 0.226 0.224;  at half 0.251 (in range);  at .95 over at .05: 0.782 (OUT OF RANGE)
+SETTING 4  lump 0.811 high, turning at 2.161, alone it changes by less than 0.001: True;  observer 0.4 high
+   ONE VISIT  the observer's colour gains at every share: True;  timing changes the gain by up to 20%;  brought in from nothing 0.1717 (OUT OF RANGE);  one mix holds at least 0.804 (OUT OF RANGE);  charge kept 1.075 to 1.236 (in range);  read again 40 later: differs by at most 0.0681 (OUT OF RANGE)
+   THE PULL  at shares .02 .05 .1 .3 .5 .7 .9 .95 .98:  9.865 4.262 2.446 1.200 0.910 0.745 0.639 0.616 0.604;  at half 0.910 (OUT OF RANGE);  at .95 over at .05: 0.145 (in range)
+THE OTHERS, setting 4: three colours .5 .3 .2 after a visit 0.734 0.160 0.107;  the other two keep their proportion: True;  the first as with two colours: True
+THE MODEL'S OWN CODE AND STEP, setting 4, share .5, one visit: 0.7336;  this script's stepper 0.7336 (in range)
+THE CHANCE, from the map (20,000 lumps each)
+   setting 1  shares .6 .3 .1 end in 0.651 0.277 0.071 (first: OUT OF RANGE);  not settled 0;  visits to settle, middle value 997;  the first colour's mean gain per visit +0.00010;  a share of .4 against one other 0.370, against two 0.412 (NOT AS PREDICTED)
+   setting 2  shares .6 .3 .1 end in 0.497 0.318 0.185 (first: OUT OF RANGE);  not settled 0;  visits to settle, middle value 354;  the first colour's mean gain per visit -0.00101;  a share of .4 against one other 0.422, against two 0.364 (NOT AS PREDICTED)
+   setting 3  shares .6 .3 .1 end in 0.423 0.332 0.246 (first: OUT OF RANGE);  not settled 0;  visits to settle, middle value 700;  the first colour's mean gain per visit -0.00197;  a share of .4 against one other 0.462, against two 0.358 (NOT AS PREDICTED)
+   setting 4  shares .6 .3 .1 end in 0.342 0.333 0.325 (first: OUT OF RANGE);  not settled 0;  visits to settle, middle value 182;  the first colour's mean gain per visit -0.05536;  a share of .4 against one other 0.485, against two 0.342 (as predicted)
+   THE PASS LINE: every colour's chance within .02 of its share at all four settings: False  (predicted: False)
+TWO COLOURS, setting 2, shares .1 .2 .3 .4: chance 0.170 0.266 0.357 0.424;  3t^2 - 2t^3 gives 0.028 0.104 0.216 0.352;  furthest apart 0.162 (OUT OF RANGE)
+DIRECT, setting 4, shares .9 .05 .05, 14 observers: settled above .9: 14 of 96 (OUT OF RANGE);  first colour on top 64 (in range), second 17, third 15;  its share would give 86, give or take 3;  the map names the same colour 68 times (OUT OF RANGE), and puts the first on top 40 times
+   the lumps at the end: charge 0.737 to 1.760 of the first, middle value 1.134;  one mix holds at least 0.545
+DIRECT, setting 2, shares .6 .3 .1, 20 observers: 16 lumps, the map follows each share within 0.0097 on average (in range);  mean of (lattice - map) for the first colour at the end +0.0219
+   the lumps at the end: charge 0.976 to 1.072 of the first, middle value 1.001;  one mix holds at least 0.983
+CONTROLS  the same pull at every share (0.5): .6 .3 .1 end in 0.603 0.299 0.099 (in range);  observers of random mixes, setting 4, after 14: 0 of 24 lumps above .9 (in range)

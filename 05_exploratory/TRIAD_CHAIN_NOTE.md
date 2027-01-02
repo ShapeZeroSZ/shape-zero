@@ -2259,3 +2259,146 @@ go on to J3". Predictions were committed before any run (ca81057). Script `three
   correspondence "plausibly forced by how proper role colourings are constructed". So a pass was expected. What is new is only the identification in the
   owner's terms, and the control that the 2 alone does not do it. As before, the hits check the structure and the bookkeeping, not nature.
 - **In this folder only,** at the owner's word under J2.
+
+## The owner names the three roles (2027-01-02; follows J3)
+
+The owner, on which of 0, 1 and 2 is which role: "0 is observer, 1 is observation, and 2 is observed. 0 sees it is something and is 1 and has seen that it
+is 2 things."
+
+- **It settles what J3 left open, and it is not what this side read.** This side had read 2, the difference, as observation. The owner makes 2 the
+  observed and 1 the observation. The owner's answer stands. This side's reading stays above as written, and in the committed predictions of
+  `three_roles_check.py`.
+- **No count changes.** Every pairing gives the same counts (J3).
+- **It is the owner's own row for 0,1,2** in "The middle is the focus": "0,1,2 is focusing on how 0 is 2 things and the middle becomes what focus is",
+  with the answer "0 is 1".
+  - With the roles named: the observer (0) is the observed, two things (2), by observation (1). So observation is the middle, "what focus is".
+  - It also fits "The sequence as an illusion": "neither exist 0 and they do exist 1 and there's a difference between them 2".
+- **The clocks see only the way round.** Turning all three names by a third sets the clocks the same (J3, P4).
+  - So the setting of the seven clocks cannot tell which key is the observer. It sees only the order the three go round in.
+  - The owner's order, observer → observation → observed, is the base's forward: the observer times the observation gives the observed.
+- **Against the model, it goes the other way round.**
+  - The model numbers its roles observer, observed, observation (`04_scripts/rungs/s3_roles.py`, `ROLES`).
+  - Its D8 script reads the role table "observer -> observed -> observation, i.e. ab = c around the cycle" (`04_scripts/rungs/z1_d8_attempt.py`, P5).
+  - The owner's order swaps observed and observation. Swapping two names runs every clock the other way (J3, P5: 48 of 48).
+  - So, with the roles matched by meaning, the base's forward is the model's reading run backwards. That holds on all seven clocks, for every one of the
+    48 role colourings. It is read off J3's printout, with no new run.
+- **Both ways round are good.** The model's D8 script tests both readings: "cyclic" (the model's order) and "anticyclic" (the owner's).
+  - It was run as it stands on 2027-01-02, after J3. This is post-hoc; it wrote no files. It printed:
+    `P5 role-orientation table (cyclic): max norm/alternativity violation = 0.000  (VALID octonion-type)`
+    `P5 role-orientation table (anticyclic): max norm/alternativity violation = 0.000  (VALID octonion-type)`
+  - So nothing fails. The two are the same algebra with every key reversed: the whole piano played backwards ("Played either way: the sign", above).
+  - But "forward" does not mean the same on both sides until one of the two readings is turned round. Which one, if either, is the owner's to decide when
+    the two are joined. Nothing is changed in the model.
+- **The model tells it differently.**
+  - The model's documents make observation the relation between the other two: "At n = 2 there is observer and observed with no observation — the
+    relation is unwitnessed ... The associator is the observation term" (`00_START_HERE/MODEL_SPEC.md` §3; also `03_current/INPUT_LEDGER.md` §2b2).
+  - The owner's answer puts the observed in that place. In the base, 2 is "the difference between them" ("The sequence as an illusion", above),
+    and the owner's 2 is the observed, "2 things", with observation in the middle.
+  - The numbers cannot decide this. In each clock every key is the product of the other two, and a third of a turn changes nothing (J3, P4). So it is a
+    difference of reading. It is reported here and not resolved.
+  - This side's earlier reading had followed the model's.
+- **In this folder only,** at the owner's word under J2.
+- **The owner keeps the view (2027-01-02).** In conversation, this side had set out how some well-known philosophers order the three. They disagree among
+  themselves, and the numbers side only with those who call the three interchangeable. The owner: "I'll keep my view. I have to be a part of zero to
+  observe something 1 and know it 2".
+  - It is the same order as before: 0 observer, 1 observation, 2 observed. No count changes.
+  - In J3's terms, every key is 0 on one of its three clocks, 1 on another and 2 on the third. In the owner's words these are "a part of zero",
+    "observe something" and "know it". That is the rule the 48 role colourings keep.
+  - It fits the owner's equation |2⟩ = (|0⟩ + e^(iφ)|1⟩)/√2 (above), where 2 is 0 and 1 together: knowing it takes being a part of zero and observing
+    something. That reading is this side's.
+
+## J7, first run: does anything in the model pick one of the three colours? (2027-01-02)
+
+The owner: "Yes please, go on to J7". Predictions were committed before any run (156067e). Script `who_picks_check.py`, output
+`who_picks_check_output.txt`. The definitions and the way of meeting are this side's.
+
+**The question.** `SQUARE_RULE.md` needs a chance that goes by amount alone, and a whole that splits in three. The model has the three: a node's three
+colours. It has no chance, and nothing was known to pick one colour of the three. So: does anything in the model pick, and if so, as often as the amount?
+
+**Found by reading the model, before the run.** Alone, nothing picks. The well at each node sees one size over all the colours together, so it treats every
+mix of colours alike, and each colour's amount stays fixed for ever. What is left is a meeting with another packet.
+
+**The way of meeting, this side's.** The observed is a lump that stands still, made of the three colours. Observers of one pure colour pass through it, one
+after another, in random order. That order is the chance, and it is put in by hand. One visit was measured in the lattice, and many visits were worked out
+from that table ("the map"). Four settings, (height of the lump, height of the observer): 1 (0.1, 0.1), 2 (0.2, 0.2), 3 (0.8, 0.2), 4 (0.8, 0.4).
+
+| | predicted | found |
+|---|---|---|
+| P1, alone | no colour's amount moves by more than 0.00001; its share of the energy and of the squared size moves by 0.001 to 0.05; at size 0.001 the three agree within 0.002 | below 0.00001; 0.0193 and 0.0185; 0.0004. **Hit** (not blind: see the script's header) |
+| P2, one visit | the observer's colour always gains; the others keep their proportions; an absent colour is not brought in; the lump stays one mix and keeps its charge | settings 1 to 3: **hit**. Setting 4: **missed**; 0.17 of an absent colour came in, and one mix held only 0.80 |
+| P3, the pull at half share | 0.061, 0.17, 0.21, 1.7; rising with the share at 1 and 2, flat at 3, falling at 4 | 0.100, 0.261, 0.251, 0.910: **missed** at 1, 2 and 4. Rising at 1 by too little, falling at 2, 3 and 4: **missed** at 1, 2 and 3 |
+| P4, the chance (the pass line) | not passed; from a share of 0.6 the chance is 0.81, 0.69, 0.61, 0.53 | not passed, as predicted. The numbers **missed** at all four: 0.65, 0.50, 0.42, 0.34 |
+| P5, the amount alone | a share of 0.4 has one chance against one other colour and another against two | so at all four, but the numbers **missed** at 1, 2 and 3 |
+| P6, two colours | setting 2 follows 3t² − 2t³ within 0.03 | 0.162 away. **Missed** |
+| P7, followed in the lattice, setting 4 | at least 75 of 96 settle; the first colour on top in 60 to 80 (by its share, 86 ± 3); the map names the same colour in at least 80 | 14 settled: **missed**. 64: hit. 68: **missed** |
+| P8, followed in the lattice, setting 2 | the map follows each share within 0.03 | 0.0097. **Hit**, but see the flaw |
+| controls | an even pull gives the share; random mixes do not settle; the model's own code and step agree; 40 later nothing moves by more than 0.003 | hit; 0 of 24, hit, though it says little where pure observers settled only 14 of 96; the same to four figures, hit; hit at 1 to 3, **missed** at 4 |
+
+- **Most of the numbers missed.** The simple theory of a meeting was wrong in the size of the pull by about half again, and it does not hold at all where the
+  observer is as strong as at setting 4.
+- **And the run has a flaw, this side's.** The lump was read too early.
+  - Part of each observer stays around the lump and leaks out over a few hundred units of time. The control looked only 40 later, and its tolerance was
+    too wide. The whole question turns on differences of about one thousandth per visit.
+  - The printout shows it. After 20 observers at setting 2 the lattice ends 0.022 above the map, which is as much as the map says the first colour loses.
+  - A look after the run (post-hoc) read the lump again after a rest of 300. The pull then rises with the share at settings 1 and 2, as first predicted,
+    and falls at setting 3. With that table the lattice and the map agree on the same 20 observers: 0.001 apart, give or take 0.003.
+  - **So the chances found at settings 1 to 3 are not to be used.** They stay here as the record of the run.
+- **What does stand.**
+  - Alone, nothing picks.
+  - In a meeting, each observer pulls the lump towards its own colour, at every share and every setting.
+  - At setting 4, in the lattice itself, a colour that began with nine tenths was on top in 64 lumps of 96 after 14 observers. Had visits left the shares
+    unchanged on average it would have been about 86. But at that setting the lumps are broken up, so it is not a clean case.
+- **A correction to what this side told the owner.** This side had said that a colour's share of the energy is its squared size by definition. That holds only
+  for small packets. In P1, at size 0.5, both moved by about 0.02 while the amount (the share of charge) did not move at all.
+- **Next:** the same question again, with the lump left to come to rest before it is read. Predictions first.
+
+## J7, second run: it picks, but not by the share (2027-01-02)
+
+The same question with the first run's flaw mended. Predictions were committed before any run (4f75374). Script `who_picks_rested_check.py`, output
+`who_picks_rested_check_output.txt`. The definitions and the way of meeting are still this side's.
+
+**What was mended.** One visit is now read only after the lump has rested for 300. What had been seen before the predictions is stated in the script's header:
+the pulls at settings 1, 2, 3 and 6 were not blind. Setting 5, and every lump followed through the lattice, were.
+
+**The point that decides.** If each colour's chance were its share, for every lump, then visits could not on average change a share. What the observer of a
+colour gives, the observers of the others would have to take back. So it is enough to see whether the average share moves. (Height of lump, height of
+observer: 1 (0.1, 0.1), 2 (0.2, 0.2), 5 (0.35, 0.2), 3 (0.8, 0.2), 6 (0.8, 0.3).)
+
+| | predicted | found |
+|---|---|---|
+| R1, the pull at rest, from share 0.05 to 0.95 | rises by a fifth or more at 1; rises a little at 2; even at 5; falls at 3; falls by 35 in a hundred or more at 6 | × 1.32; × 1.09; × 0.985; × 0.82; × 0.565. **Hit** |
+| R2, what the first colour of 0.6, 0.3, 0.1 gains on average in one visit | 1: +0.0007; 2: +0.0006; 5: 0; 3: −0.0017; 6: −0.0096 | +0.00071; +0.00059; −0.00023; −0.00165; −0.00965. **Hit.** Read again 150 later: the same within 0.00005, but at 6 it moved by 0.0007, over the limit of 0.0005: **missed** |
+| R3, the same in the lattice itself, over 20 observers, with the luck of the order taken out | 1: +0.014; 2: +0.009; 5: 0; 3: −0.028; 6: −0.106 | +0.0136 ± 0.0015; +0.0125 ± 0.0015; −0.003 ± 0.012; −0.025 ± 0.003; −0.087 ± 0.021. **Hit** |
+| R4, the chance from a share of 0.6 (the pass line) | not passed; 1: 0.81; 2: 0.64; 5: 0.60; 3: 0.46; 6: 0.415 | not passed; 0.817; 0.639; 0.593; 0.459; 0.413. **Hit** |
+| R5, a share of 0.4 against one other colour, and against two | 1: 0.286, 0.48; 2: 0.38, 0.41; 5: 0.395, 0.405; 3: 0.447, 0.361; 6: 0.452, 0.347 | 0.291, 0.479; 0.382, 0.407; 0.399, 0.396; 0.452, 0.358; 0.446, 0.352. **Hit** |
+
+- **J7 does not pass.** In the one way of meeting tried here, the model does pick, but not by the share.
+  - Met again and again by observers of one pure colour each, a low lump of three colours goes over to one of them.
+  - How often it goes to each is not its share, and it is not fixed by the share at all. It depends on the height of the lump. In low lumps the largest
+    colour wins more often than its share; in tall ones, less often.
+  - It comes out as the share near one height only, about 0.35 with this observer. That is an accident of size, not a rule.
+- **Which of the proof's conditions the model meets** (`SQUARE_RULE.md`).
+  1. *The chance goes by amount alone:* **no.** A share of 0.4 has a chance of 0.29 or 0.48 at setting 1, by how the rest is split.
+  2. *The chances add to 1:* yes at settings 1, 2, 5 and 3, where every lump goes over to one colour. At setting 6 a colour that is nearly gone comes back, so
+     nothing stays settled.
+  3. *What is not there never comes:* to 0.0002 at settings 1, 2, 5 and 3. Not with stronger observers: 0.007 comes in at setting 6, and 0.17 at setting 4 of
+     the first run.
+  4. *The whole splits in three with any amounts:* yes, exactly.
+- **So three are not enough by themselves.** The proof needs three parts and the first condition. The model brings the three, and not the condition.
+- **What would bring it.** A pull that is even at every share: observers who, on average, take back exactly as much as they give. Nothing found in the model makes
+  them so.
+- **The first predictions, seen again.** The simple theory was wrong in the size of the pull. Its chance at setting 1, 0.81, is what the mended reading finds,
+  0.817. At setting 2 it gave 0.64 to 0.74, and the finding is 0.639.
+- **Limits.**
+  - One way of meeting. Others may do better or worse, and this does not show that nothing in the model could give the square rule.
+  - The chance is put in by hand, as the random order of the observers. The model has none.
+  - The lumps were followed in the lattice for 20 observers. Going over to one colour takes about 170 to 500, and was followed only on the map, which
+    keeps the lump at one height. In the lattice most lumps kept their charge within a tenth over the 20; at setting 6 some gained up to 18 in a hundred.
+  - At setting 5 one lump of 12 lost over a third of its charge. A look after the run found it real: one visit broke off about a fifth, and it went on
+    lower. So that setting's own test in the lattice is weak (± 0.012).
+  - The followed lumps are read without a rest. At settings 1 to 3, from the two runs' tables, what the last observer leaves behind shifts that reading by less
+    than 0.002. At 5 and 6 that was not measured.
+  - That the three answers come from the observers' three colours is likely, not shown: observers of mixed colours were tried only at setting 4.
+  - Lumps 0.1 to 0.8 high are far larger than the 0.001 of the model's usual tests. Links and three dimensions are left out.
+- **For the model.** Open thread B-4 stands as it was: the model does not derive the Born rule. Nothing was written into the model.
+- **In this folder only,** at the owner's word under J2.
