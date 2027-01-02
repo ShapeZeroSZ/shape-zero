@@ -2298,3 +2298,11 @@ is 2 things."
     difference of reading. It is reported here and not resolved.
   - This side's earlier reading had followed the model's.
 - **In this folder only,** at the owner's word under J2.
+- **The owner keeps the view (2027-01-02).** In conversation, this side had set out how some well-known philosophers order the three. They disagree among
+  themselves, and the numbers side only with those who call the three interchangeable. The owner: "I'll keep my view. I have to be a part of zero to
+  observe something 1 and know it 2".
+  - It is the same order as before: 0 observer, 1 observation, 2 observed. No count changes.
+  - In J3's terms, every key is 0 on one of its three clocks, 1 on another and 2 on the third. In the owner's words these are "a part of zero",
+    "observe something" and "know it". That is the rule the 48 role colourings keep.
+  - It fits the owner's equation |2⟩ = (|0⟩ + e^(iφ)|1⟩)/√2 (above), where 2 is 0 and 1 together: knowing it takes being a part of zero and observing
+    something. That reading is this side's.

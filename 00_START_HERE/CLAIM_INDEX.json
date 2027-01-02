@@ -10180,6 +10180,28 @@
    "status": []
   },
   {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2301,
+   "section": "The owner names the three roles (2027-01-02; follows J3)",
+   "text": "- **The owner keeps the view (2027-01-02).** In conversation, this side had set out how some well-known philosophers order the three. They disagree among",
+   "numbers": [
+    "2027",
+    "01",
+    "02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2306,
+   "section": "The owner names the three roles (2027-01-02; follows J3)",
+   "text": "\"observe something\" and \"know it\". That is the rule the 48 role colourings keep.",
+   "numbers": [
+    "48"
+   ],
+   "status": []
+  },
+  {
    "file": "./05_exploratory/TWO_FIGURES_PREDICTIONS.md",
    "line": 7,
    "section": "Two figures in the grid: predictions, committed before any run",
@@ -47201,7 +47223,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3693,
+  "doc_claims": 3695,
   "scripts": 308
  }
 }
