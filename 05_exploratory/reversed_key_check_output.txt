@@ -1,0 +1,9 @@
+THERE AND BACK with the model's own step; miss = |(u, -v) at the end - (u, v) at the start| / |(u, v) at the start|
+n = 1, scalar gauge sector, beta = 0.05, T = 120: centre travels 56.9 sites; keys reversed: miss 3.41e-06, 1.07e-07, 3.33e-09 at steps 0.04, 0.02, 0.01; halving the step divides it by 32.0, then 32.0 (powers 5.00, 5.00)
+    at step 0.02: velocities only, keys not reversed: miss 1.872;  all keys reversed but one: beta left, miss 1.974;  kappa left, miss 0.334
+n = 2, gauge links 0.12 and 0.08 (gate 7's u(2)), T = 180: centre travels 85.1 sites; keys reversed: miss 4.90e-06, 1.53e-07, 4.79e-09 at steps 0.04, 0.02, 0.01; halving the step divides it by 32.0, then 32.0 (powers 5.00, 5.00)
+    at step 0.02: velocities only, keys not reversed: miss 1.505;  all keys reversed but one: W left, miss 0.842;  kappa left, miss 0.822
+n = 3, gauge links 0.15 and 0.10 (gate 7's u(3)), T = 180: centre travels 85.5 sites; keys reversed: miss 4.90e-06, 1.53e-07, 4.79e-09 at steps 0.04, 0.02, 0.01; halving the step divides it by 32.0, then 32.0 (powers 5.00, 5.00)
+    at step 0.02: velocities only, keys not reversed: miss 1.421;  all keys reversed but one: W left, miss 1.135;  kappa left, miss 1.051
+PINNED ASYMMETRY, gate 5's measurement (pinned_asymmetry_reference.delta, amplitude 0.02): beta = +0.05: d_omega +0.099999 (resid 0.000);  beta = -0.05: d_omega -0.099999 (resid 0.000);  the two added: 0.0e+00;  2 c beta sin k = 0.100000
+CONTROLS  no velocity terms (gate 2's free lattice, T = 120): velocities reversed alone, miss 4.11e-07 (centre travels 58.1 sites);  n = 2 at amplitude 0.1, keys reversed: miss 3.64e-07 (centre travels 83.4 sites)

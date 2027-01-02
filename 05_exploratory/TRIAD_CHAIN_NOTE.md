@@ -2106,3 +2106,49 @@ centre in three independent senses".
   wait for the owner's word.
 - **The owner's word, 2027-01-02.** Asked whether to add dated lines recording J2 to the model's Ladder Two document, or keep J2 in the exploratory folder for now and go on to J4 and J5, the owner (2027-01-02): "Keep it in the exploratory folder for now, I don't believe we have dimension, gravity or quantum elements yet and those matter and may change other results."
   So J2 stays in this folder.
+
+## J4: running backward is the model with its keys reversed (2027-01-02)
+
+Asked "Should I add dated lines recording J2 to the model's Ladder Two document, or keep J2 in the exploratory folder for now and go on to J4 and J5?",
+the owner said: "Keep it in the exploratory folder for now, I don't believe we have dimension, gravity or quantum elements yet and those matter and may
+change other results." Predictions were committed before any run (7941cb3). Script `reversed_key_check.py`, output `reversed_key_check_output.txt`. Its
+usage line was changed afterwards from "a few minutes" to "about a minute and a half".
+
+**What was asked.** The construction runs forward and backward through itself, and the machine runs backward by undoing every step. In the model three
+terms turn with the motion: the held key κ𝕁v, the scalar gauge term −βc(v₊ − v₋) and the gauge links c(W v₊ − W₋ v₋). If running backward is "the model
+with its keys reversed", then reversing the motion and those three keys should bring a packet back exactly, and reversing the motion alone should not.
+Everything was done with the model's own lattice, packets, links and stepping (`04_scripts/session/model.py`, read and not changed), and the asymmetry
+with gate 5's own measurement.
+
+**Worked out before the run.** Each term that turns with the motion is proportional to the velocity; every other term depends on position alone. So
+reversing the velocities and the keys together is an exact symmetry of the model's equations. The model's stepping method, RK4, then brings the packet back
+up to its own error. Its order, 4, is even, so the backward half cancels the forward half's leading error, and what is left should shrink as the fifth
+power of the step. JOINING.md's pass line says the fourth.
+
+| | predicted | found |
+|---|---|---|
+| P1, the keys reversed | back to the start in each run: miss below 1e-5 at the model's step, 0.02 | 1.1e-7 (n = 1), 1.5e-7 (n = 2), 1.5e-7 (n = 3). **Hit** |
+| P2, the order | halving the step divides the miss by 22.6 to 45.3 each time: the fifth power | by 32.0 every time, six of six: power 5.00. **Hit** |
+| P3, the motion reversed but not the keys | no return: miss above 0.1 | 1.87, 1.51, 1.42. **Hit** |
+| P4, every key reversed but one | no return: miss above 0.1 | n = 1: β left 1.97, κ left 0.33; n = 2: W left 0.84, κ left 0.82; n = 3: W left 1.14, κ left 1.05. **Hit** |
+| P5, the asymmetry with its key reversed | +0.099999 at β = +0.05 and −0.099999 at β = −0.05, adding to zero within 1e-6 | +0.099999 and −0.099999, adding to exactly 0. **Hit** |
+| controls | no velocity terms: the motion reversed alone returns it, below 1e-5; the packet travels more than 20 sites; (the one guess) at amplitude 0.1 it still returns, below 1e-5 | 4.1e-7; 57 to 86 sites; 3.6e-7. **Hit** |
+
+- **All hit,** the one guess included.
+- **What it means.**
+  - The model can run backward exactly, but only with its keys reversed too. Reversing the motion alone misses completely, and so does reversing every
+    key but one: each key is needed.
+  - With the keys reversed the packet comes back to about one part in ten million at the model's step. What is left is only the stepping method's own
+    error, and it falls 32-fold each time the step is halved.
+  - The direction asymmetry that β pins turns over exactly when β does.
+  - So in the model the construction's "backward" is running with the keys reversed. It is how a magnetic field behaves when time is reversed, which is
+    known.
+- **Post-hoc, worked by hand and not counted as a hit.** The paper size of what is left, T w⁶ dt⁵ / 72, gives 1.49e-7 for n = 2 and 3 (branch frequency
+  w = 1.6289, T = 180) against 1.53e-7 found. For the free lattice (w = 2.0582, T = 120) it gives 4.05e-7 against 4.11e-7. The n = 2 and n = 3 misses
+  agree to three places: the links turn the packet's colour and leave its frequencies alone.
+- **The pass line in JOINING.md** said the error shrinks as the fourth power of the step. It shrinks as the fifth. The line is kept as written, and the
+  correction is recorded beside it.
+- **Known.** The symmetry is standard for terms proportional to the velocity. So is the fifth power for an even-order method run forward and back, as this
+  side recalls it from the theory of adjoint methods; not looked up for this test. So, as with J1 and J2, the hits check the model's structure and the
+  bookkeeping, not nature.
+- **In this folder only,** at the owner's word under J2.

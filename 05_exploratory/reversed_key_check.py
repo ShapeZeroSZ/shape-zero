@@ -39,7 +39,7 @@ PREDICTIONS, committed before any run. The one guess is marked.
       Nonlinear: n = 2 at amplitude 0.1, where the well bends the frequency by about 2 per cent: keys reversed, the packet still returns. Guess: miss below
       1e-5 (the well depends on u alone; the guess is that its pull does not amplify the step error by more than ten).
   A MISS: no return with the keys reversed, a return without them, or any prediction or guess above not met.
-usage: python3 reversed_key_check.py        (a few minutes)
+usage: python3 reversed_key_check.py        (about a minute and a half)
 """
 import sys
 from pathlib import Path

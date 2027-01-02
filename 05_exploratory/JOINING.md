@@ -35,6 +35,7 @@ otherwise.
 | doubling by the rule (p + qℓ)(r + sℓ) = (pr − s\*q) + (sp + qr\*)ℓ | the ladder's rungs D1, D2, D4, D8, and D16 where composition fails | same rule, written separately on each side | the same tower in outline; not yet checked table against table (J1) |
 | the construction's tables at 2, 4, 8 and 16 parts (added 2027-01-01) | the model's tables as coded: the D4 rung, the D8 analysis, the D16 spectrum | `same_tower_check.py` (J1), predictions first (01d6feb) | **one tower.** Identical as written at 2, 4 and 16 parts. At 8 parts the D8 analysis uses other labels: e1 → e1, e2 → e2, e3 → e4, e4 → e3, e5 → e7, e6 → e5, e7 → −e6. All predictions hit. Known algebra |
 | the √2 for each doubling, the owner's prediction, proved (added 2027-01-02) | the D16 distortion σ_max(L_a), sampled 1.128 to 1.411 | `stretch_ceiling_check.py` (J2), predictions first (e7681bf) | **the ceiling.** σ_max² = 1 + 2t with t = \|Im p × Im q\|, at most ½, so σ_max is at most √2. √2 is reached only at the invariants (0, 0, ½, 0), the point the model calls the zero-divisor point. All predictions hit. Reported, **not written into the model** |
+| the machine runs backward by undoing every step (added 2027-01-02) | the model run backward: velocities reversed, and the keys κ, β and W reversed | `reversed_key_check.py` (J4), predictions first (7941cb3) | **backward is the reversed key.** With the keys reversed the packet returns to about 1e-7 at the model's step, the rest shrinking as the fifth power of the step; the motion reversed alone, or all keys but one, misses completely. Reported, **not written into the model** |
 | one key held, and moves by two other keys | the model's J-compatible turnings at D8, u(4) | `two_key_moves_check.py`, with the model's `04_scripts/session/d8_passivity_targets.py` | the same 16-dimensional space. Known algebra |
 | a J that holds no single key | the open question: can J-compatibility be derived, or weakened to admit the D8 rung's second generator? | `second_generator_test.py`, predictions first | 14 of 14 hit: such a J admits both generators, the price being u(2) in place of su(3). Reported, **not written into the model**; it waits for the owner's word |
 
@@ -97,6 +98,9 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - *Fail.* A return without the flips, or no return with them.
 - *Known.* Yes: it is how a magnetic field behaves when time is reversed. A pass says the construction's "backward" is the model's reversed key.
 - *Cost.* Small to moderate: it uses the model's own code unchanged.
+- *Result, 2027-01-02.* Run: all predictions hit. See the table "Where they already meet" above and `TRIAD_CHAIN_NOTE.md`, "J4: running
+  backward is the model with its keys reversed". The pass line above says the fourth power of the step; it is the fifth, as worked out before the
+  run. The line is kept as written.
 
 **J5. The crossed wheel is the model's D4 rung.**
 - *Claim.* The double wheel's inner turns are A, a quarter turn about one axis, and B, a quarter turn about the axis at right angles. They are the model's
@@ -178,6 +182,7 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - **Added 2027-01-02.** J2 has been run: all hit. Next, as planned: J4 and J5.
 - **Added 2027-01-02.** The owner: dimension, gravity and quantum elements are not in yet, "and those matter and may change other results" (under
   J2). So every join stays in this folder for now, whatever its result; none is written into the model.
+- **Added 2027-01-02.** J4 has been run: all hit. Next, as planned: J5.
 - **Each test, as before.** Predictions and misses committed first. Run. Then record hits and misses in `TRIAD_CHAIN_NOTE.md`, with the owner's words where
   given.
 - **Model documents.** Untouched until a join passes, the result is reported, and the owner says so. A failed join is recorded as a failure and not
