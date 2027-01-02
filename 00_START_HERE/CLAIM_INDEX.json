@@ -2704,7 +2704,79 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 207,
+   "line": 194,
+   "section": "Open: no test yet",
+   "text": "- *Added 2027-01-02.* The idea proposed under J9 bears on this. There the held key is what leaves three directions, and not nine.",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 205,
+   "section": "Open: no test yet",
+   "text": "- *An idea that can fail, this side's, 2027-01-02. Not run; it waits for the owner's word.* (The owner, asked whether to look for one: \"Yes\".)",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 209,
+   "section": "Open: no test yet",
+   "text": "those that respect the held key J are four. The case of two directions was worked out on paper and \"not simulated\" (\u00a71c there; row 15 of `UNIVERSAL_RELATIONS.md`). How many",
+   "numbers": [
+    "15"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 225,
+   "section": "Open: no test yet",
+   "text": "- *Known.* That space has three directions because it is built from yes-or-no things: C. F. von Weizs\u00e4cker, 1954, as a suggestion (told by H. Lyre, https://arxiv.org/abs/quant-ph/0309183).",
+   "numbers": [
+    "1954",
+    "0309183"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 226,
+   "section": "Open: no test yet",
+   "text": "Three, proved from stated assumptions: M\u00fcller and Masanes, 2013 (https://arxiv.org/abs/1206.0630). Two-part things stepping on a lattice: Bialynicki-Birula, 1994",
+   "numbers": [
+    "2013",
+    "1206.0630",
+    "1994"
+   ],
+   "status": [
+    "PROVED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 227,
+   "section": "Open: no test yet",
+   "text": "(https://arxiv.org/abs/hep-th/9304070); D'Ariano and Perinotti, 2014 (https://arxiv.org/abs/1306.1934). The ten as four and six: Fronsdal (told by Vasiliev, https://arxiv.org/abs/0707.1085).",
+   "numbers": [
+    "9304070",
+    "2014",
+    "1306.1934",
+    "0707.1085"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 233,
    "section": "Order and rules",
    "text": "- **Added 2027-01-01.** J1 has been run: all hit. Next, as planned: J2, J4 and J5.",
    "numbers": [
@@ -2715,7 +2787,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 210,
+   "line": 236,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner has answered for J3 (above): the definition is this side's to propose. J2 is being run next.",
    "numbers": [
@@ -2726,7 +2798,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 211,
+   "line": 237,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** J2 has been run: all hit. Next, as planned: J4 and J5.",
    "numbers": [
@@ -2737,7 +2809,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 212,
+   "line": 238,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner: dimension, gravity and quantum elements are not in yet, \"and those matter and may change other results\" (under",
    "numbers": [
@@ -2748,7 +2820,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 214,
+   "line": 240,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** J4 has been run: all hit. Next, as planned: J5.",
    "numbers": [
@@ -2759,7 +2831,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 215,
+   "line": 241,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** J5 has been run: all hit. J1, J2, J4 and J5 are done. Next, as planned: J3, J6 and J7, once their definitions",
    "numbers": [
@@ -2770,7 +2842,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 217,
+   "line": 243,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner: \"Yes please, open the pull request and go on to J3\". J3 has been run, on this side's definition: all",
    "numbers": [
@@ -2783,7 +2855,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 219,
+   "line": 245,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner: \"Yes please, go on to J7\". J7 has been run, twice, on this side's definition: **it does not pass**. It is the first join",
    "numbers": [
@@ -2796,7 +2868,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 221,
+   "line": 247,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner: \"Yes please, go on to J6\". J6 has been run, on this side's definition: **it passes**, with four numbers missed beside the pass line.",
    "numbers": [
@@ -2809,7 +2881,18 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 227,
+   "line": 249,
+   "section": "Order and rules",
+   "text": "- **Added 2027-01-02.** The owner: \"Yes\", to looking for a testable idea for J9. One is proposed under J9. It has not been run, and waits for the owner's word.",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 254,
    "section": "Order and rules",
    "text": "- Added 2027-01-01: one exception, at the owner's word (\"Yes please\"): a row in the directory map of `00_START_HERE/README.md` \u00a74 that points to",
    "numbers": [
@@ -48145,7 +48228,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3762,
+  "doc_claims": 3769,
   "scripts": 312
  }
 }
