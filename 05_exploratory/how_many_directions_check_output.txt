@@ -1,0 +1,50 @@
+THE COUNT  two complex parts, the model's own kappa (0.9717), ten kinds of step offered and none chosen. Opening speed of the ten, largest first:
+   waves of 16 nodes: 0.10561 0.10560 0.10558 (in range) | 0.02036 (in range) | 0.01892 0.01891 0.01880 0.01877 0.01877 0.01869 (in range)
+   waves of 32 nodes: 0.10414 0.10414 0.10414 (in range) | 0.01018 (in range) | 0.00947 0.00947 0.00941 0.00940 0.00940 0.00936 (in range)
+   waves of 64 nodes: 0.10377 0.10377 0.10377 (in range) | 0.00510 (in range) | 0.00475 0.00475 0.00472 0.00471 0.00471 0.00469 (in range)
+   open: 3 (predicted 3). Kept from 16 to 64 nodes: 0.983 0.983 0.983 by the first three, at most 0.25 by the others. The three differ by 0.00% at 64 nodes (in range)
+   the three it opened are the three that respect J and pull the parts apart: 0.999996 of their span (in range)
+THE SHARED STEP  the whole wave is carried at 0.10362 0.10364 0.10365 (in range), along the step that all parts take alike (0.999997); there it opens at 0.02034 0.01017 0.00509
+ANY DIRECTION  24 drawn at random: opening speeds 0.0189 to 0.0781; off what the count gives by at most 0.00007 (in range), the speed of the whole by at most 0.00004 (in range)
+OTHER NODES, AND NO KEY  kinds offered; directions in which parts are carried apart (root mean square speed, waves of 16 and of 32 nodes); the whole
+   two parts:        10 offered,  3 open (as predicted): 0.1036 to 0.1036 and 0.1036 to 0.1037; the next at most 0.00000; the whole 0.1036
+   no key:           10 offered,  9 open (as predicted): 0.1502 to 0.1502 and 0.1503 to 0.1503; the next at most 0.00000; the whole 0.1503
+   one part:          3 offered,  0 open (as predicted); the next at most 0.00000; the whole 0.1466
+   three parts:      21 offered,  8 open (as predicted): 0.0846 to 0.0846 and 0.0846 to 0.0846; the next at most 0.00000; the whole 0.0846
+   four parts:       36 offered, 15 open (as predicted): 0.0733 to 0.0733 and 0.0733 to 0.0733; the next at most 0.00000; the whole 0.0733
+   one part, no key:  3 offered,  2 open (as predicted): 0.2124 to 0.2124 and 0.2125 to 0.2125; the next at most 0.00000; the whole 0.2125
+   where a wave of 16 nodes has gone by time 500, links of 0.6, along two directions of each
+   two parts:        direction 1: 0.500 at -103.7;  0.500 at +103.7 (in range)
+   two parts:        direction 2: 0.500 at -103.7;  0.500 at +103.7 (in range)
+   no key:           direction 1: 0.250 at -211.9;  0.500 at -0.0;  0.250 at +211.9 (in range)
+   no key:           direction 2: 0.500 at -149.9;  0.500 at +149.9 (in range)
+   three parts:      direction 1: 0.333 at -103.7;  0.334 at -0.0;  0.333 at +103.7 (in range)
+   three parts:      direction 2: 0.333 at -119.7;  0.667 at +59.9 (in range)
+   four parts:       direction 1: 0.251 at -103.6;  0.499 at -0.0;  0.251 at +103.6 (in range)
+   four parts:       direction 2: 0.500 at -73.3;  0.500 at +73.3 (in range)
+   one part, no key: direction 1: 0.500 at -211.9;  0.500 at +211.9 (in range)
+   one part, no key: direction 2: 0.500 at -211.9;  0.500 at +211.9 (in range)
+   fastest front over slowest: two parts 1.000;  no key 1.414;  three parts 1.155;  four parts 1.413;  one part, no key 1.000
+THE KEY HELD LIGHTLY  one of the three | one of the six
+   kappa 0.020, waves of 16 nodes: 0.1505 (in range) | 0.0427 (in range)
+   kappa 0.020, waves of 32 nodes: 0.1494 (in range) | 0.0254 (in range)
+   kappa 0.020, waves of 64 nodes: 0.1491 (in range) | 0.0152 (in range)
+   kappa 0.005, waves of 32 nodes: 0.1501 (in range) | 0.0822 (in range)
+   kappa 0.000, waves of 32 nodes: 0.1504 (in range) | 0.1504 (in range)
+AN UNEVEN OFFER  3 open: 0.1607 0.1200 0.0678 (in range); the next 0.00000 (in range)
+A STRONGER WAVE  one of the three | one of the six | the shared one
+   height 0.001, 64 nodes: 0.1041 (in range) | 0.0086 (in range) | 0.0090 (in range)
+   height 0.010, 64 nodes: 0.1066 (in range) | 0.0233 (in range) | 0.0242 (in range)
+   height 0.100, 64 nodes: 0.1285 (in range) | 0.0714 (in range) | 0.0741 (in range)
+   height 0.010, 32 nodes: 0.1070 (in range) | 0.0247 (in range) | 0.0258 (in range)
+THE OTHER SENSE OF TURNING  3 open: 0.1963 0.1963 0.1963 (in range); the next 0.00000; the whole 0.1963 (in range); the same three: 0.999693 of their span (in range)
+TWO AND THREE DIRECTIONS AT ONCE  how far a small still wave has spread along each, and how far from round (0 round, 1 a star along the axes)
+   no key held, two of the three:                  44.13 44.13 (in range); from round -0.0044 (in range)
+   no key held, one of the three, one of the six:  44.13 44.13 (in range); from round -0.0044 (in range)
+   no key held, two of the six:                    44.13 44.13 (in range); from round -0.0044 (in range)
+   key held,    two of the three:                  31.82 31.82 (in range); from round -0.0036 (in range)
+   key held,    one of the three, one of the six:  41.73 1.55 (in range)
+   key held,    two of the six:                    1.65 1.65 (in range)
+   key held,    all of the three:                  11.41 11.41 11.41 (in range); from round -0.0102 (in range)
+CONTROLS  off the model's own class: a chain 6.7e-16 (in range), three axes 3.6e-15 (in range); a whole lattice of ten directions off its chain 4.0e-15 (in range); a step of 0.02: 6.0e-07 (in range); energy off by at most 5.3e-05 (in range)
+THE PASS LINE  exactly three of ten stay open: yes;  they are alike: yes;  the shared step is as fast: yes;  the other counts: yes;  the others are not alike: yes.  J9 PASSES

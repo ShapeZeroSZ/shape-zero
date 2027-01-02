@@ -2467,3 +2467,70 @@ three. Then the searcher passes a second row, all in its own even mix. That is t
 - *One line of nodes, no links.* The lumps, 0.2 to 0.6 high, are far larger than the 0.001 of the model's usual tests; the searcher is 0.001.
 - *A weak row in the table:* two places with rows of four. It gives 0.504, and 0.5 is also what comes out if nothing happens.
 - **In this folder only,** at the owner's word under J2. Nothing was written into the model.
+
+## J9: of every kind of step, three directions stay open (2027-01-02)
+
+The owner: "Yes", to looking for a testable idea for J9, and "Yes" again, to committing the predictions and running the test. Predictions were committed before
+any run (509cf73). Script `how_many_directions_check.py`, output `how_many_directions_check_output.txt`. The idea is this side's (`JOINING.md`, J9).
+
+**The question.** Can the model's space, with its three directions, come from the owner's base: a thing of two parts, with one key held?
+
+**The test.** The rule ℓ x = x⁻¹ ℓ says that what carries the whole forward carries its inversion back. Read x as one step to the next place. Then, of two parts, one
+steps forward while the other steps back. The model's links are such steps. So a node of two complex parts is offered every kind of step that the model's rule for a link
+allows. There are ten. Each gets a direction of its own, and all are equally strong. None is picked, and nothing in the offer knows which key is held. Then a faint, still
+wave is sent along each direction, and along many in between. A direction is *open* if the wave widens along it at a speed that stays as the wave is made longer.
+
+![three of ten directions stay open](how_many_directions.png)
+
+*Above: the count. Below: two kinds of step at once, on a whole lattice of two directions. Each square is shaded to its own brightest node, so places can be compared between
+squares and brightness cannot. A picture of the run, not a test (`how_many_directions_picture.py`).*
+
+| | predicted | found |
+|---|---|---|
+| P1, the count, for waves of 16, 32, 64 nodes. Part of the pass line | three stay open: 0.1056, 0.1041, 0.1038, all alike. Seven fade: six at 0.0189, 0.0094, 0.0047, one at 0.0199, 0.0099, 0.0050 | three: 0.1056, 0.1041, 0.1038, alike within 0.01 in a hundred at 64 nodes. Six at 0.0187 to 0.0189, 0.0094 to 0.0095, 0.0047 to 0.0048; one at 0.0204, 0.0102, 0.0051. **Hit** |
+| P1, which three | those that respect the held key and pull the parts apart | the same three: 0.999996 of their span. **Hit** |
+| P2, the shared step. Part of the pass line | the whole wave is carried along one direction at 0.1036, as fast as the three, and not opened | 0.1036 at each length. **Hit** |
+| P3, 24 directions drawn at random among the ten | as P1 and P2 give for them, within 0.001 | within 0.0001. **Hit** |
+| P4, no key held. Part of the pass line | nine open, not alike: along one a quarter of the wave goes 212 nodes each way and half stays; along another, halves go 150 each way | nine; 211.9 each way and half at rest; 149.9 each way. **Hit** |
+| P5, other nodes, the key held. Part of the pass line | one complex part: none open. Three: eight, not alike. Four: fifteen, not alike | none; eight; fifteen. Three parts: thirds at −104, 0, 104 along one direction; a third at 120 against two thirds at 60 along another. Four: quarters at 104 each way and half at rest; halves at 73. Two parts: halves at 104 along both. **Hit** |
+| P5, one complex part and no key, which is a thing of two real parts | two open, and alike | two; halves at 211.9 along both. **Hit** |
+| P6, the key held lightly, a fiftieth of the model's κ | one of the six fades: 0.0426, 0.0254, 0.0152. One of the three stays at 0.149 to 0.151 | 0.0427, 0.0254, 0.0152; 0.1491 to 0.1505. **Hit** |
+| P7, an uneven offer, each kind 0.4 to 1.7 times as strong | still three, at 0.161, 0.120, 0.068 | three, at 0.1607, 0.1200, 0.0678; the next below 0.00001. **Hit** |
+| P8, stronger waves of 64 nodes, 0.001, 0.01 and 0.1 high | one of the three at 0.104, 0.106, 0.128; one of the six at 0.0088, 0.0239, 0.074. It no longer fades with length: 0.0253 for 32 nodes at height 0.01 | 0.1041, 0.1066, 0.1285; 0.0086, 0.0233, 0.0714; 0.0247 for 32 nodes, against 0.0233 for 64. **Hit** |
+| P9, waves that turn against the key | the same three and the same shared step, but at 0.1963 | 0.1963 for both; 0.9997 of the span. **Hit** |
+| P10, two directions at once, how far the energy has spread along each | no key: round, 44.3 both ways, for every pair tried. Key held: two of the three: round, 31.8; one of the three and one of the six: 41.7 and 1.6; two of the six: 1.7 | 44.1, round; 31.8, round; 41.7 and 1.55; 1.65. **Hit** |
+| P10, the three at once, in a lattice of three directions | 11.4 along each, round | 11.4 along each, round (off by 0.010, where 0.02 was allowed). **Hit** |
+| Controls: the model's own class and force; a whole lattice of ten directions against the chain; a finer step; energy | the same to rounding, twice; within 0.00001; within 1 in 10,000 | 4e-15; 4e-15; 0.0000006; 0.5 in 10,000. **Hit** |
+
+**What it shows.**
+- **J9 passes.** Offered ten directions, the model's lattice keeps three that pull the two parts apart, all alike, and one step that both parts share, just as fast. It was not
+  told which. The held key closes the other six.
+- **The rule can be seen in it.** Along each of the three, half the wave goes forward and half goes back, equally far.
+- **Two parts make the directions alike.** With two, a wave cannot tell one direction from another. With three it can: along one it parts in three thirds, along another in a third
+  and two thirds. With four, in quarters and a half along one, and in halves along another. So too with no key held, when two complex parts are a thing of four real ones.
+- **One held key makes them three.** Two parts that are plain numbers, with no key, give two directions. Two parts under one held key give three. The key need not be held firmly: at a
+  fiftieth of the model's strength one of the six, the one tried, still fades as the wave is made longer.
+- **J8 and J9 are now one question.** For a thing of two complex parts, holding one key and having three directions go together; with no key there are nine. Which comes first, and why one key
+  is held at all, is not decided here.
+
+**Limits.**
+- *It was expected.* For faint waves the formulas are exact, and they were worked through before the run. What the run adds is that the model's own lattice, offered everything,
+  does what they say. The model had listed links in two directions as "derived (algebra), not simulated" (row 15 of `UNIVERSAL_RELATIONS.md`).
+- *Some of it was seen beforehand.* A trial before the commit, with no links and a fiftieth of the time, had shown what needs no link: the springs' own widening (the 0.0199, 0.0099 and 0.0050 of P1),
+  the well's push (the last column of P8 in the printout) and the agreement with the model's class. The header says so.
+- *Put in by this side:* that each kind of step has a direction of its own; that the links are there, even, and do not move; that all are equally strong; that a place is a count of
+  steps. The three are equally fast because the offer is even. That they are three does not hang on it (P7). Where places come from stays open.
+- *Faint, long waves only.* The plan had missed this; it was found on paper and predicted before the run (P8). The model's own well pushes a wave apart in all ten directions, at a speed set by
+  its height. At height 0.1 that is 0.07, against 0.13 along the three. A short wave can run along any of the ten, by the model's springs.
+- *Two speeds.* Waves that turn against the key find the same three directions, but run at 0.196 and not at 0.104. By the formulas the held key itself makes the gap: the lighter it is held,
+  the nearer the two speeds. A space in which everything has the same top speed would need more than this.
+- *Not the model's eight-part node.* Offered all its kinds, four complex parts keep fifteen directions, and not alike. By the algebra under J9 in `JOINING.md`, a node of eight real parts can have three directions or
+  three colours, not both. Both need twelve. So this is a space for the thing of two parts, and not yet for the whole model.
+- *Time.* In the known algebra the shared step plays the part of time, and the other three are space. Here the whole wave goes as far along it as its halves go along the three. That it is the model's
+  time is a reading, this side's, and was not tested.
+- *Known.* The three is not news. The steps of a two-part thing with one key held make up one time and three directions of space, and with no key, three keys or seven they make two, five
+  or nine (Kugo and Townsend, told by Baez and Huerta, https://arxiv.org/abs/0909.0551). Three such links on three axes have been proposed for cold atoms (Anderson and others,
+  https://arxiv.org/abs/1112.6022). That space has three directions because it is built from yes-or-no things was von Weizsäcker's suggestion in 1954 (told by Lyre,
+  https://arxiv.org/abs/quant-ph/0309183). Light too makes two rings with a dark band between them, behind certain crystals: conical refraction, predicted by Hamilton in
+  1832 (https://en.wikipedia.org/wiki/Conical_refraction). That it is the same mathematics as the rings in the picture is this side's own knowledge, not read in a source.
+- **In this folder only,** at the owner's word under J2. Nothing was written into the model.

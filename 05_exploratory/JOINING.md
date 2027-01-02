@@ -39,6 +39,7 @@ otherwise.
 | the crossed wheel's four turns, A, B, A back and B back (added 2027-01-02) | the model's D4 rung: pulses about R_j and R_i, the key forward or reversed | `crossed_rung_check.py` (J5), predictions first (f90c8aa) | **each turn is one pulse, exactly, at any key strength; "back" is the key reversed.** The whole inner wheel comes out exactly at κ = 2/√(16m² − 1), and elsewhere within the rung's finite-κ deviation, which shrinks as κ². The rung's own printout at κ = 0.3, 89.306671°, was predicted before it was seen. Reported, **not written into the model** |
 | the owner's six arrangements of 0, 1 and 2 on the seven clocks (added 2027-01-02) | the model's role colourings: observer, observed and observation on each triad, every point taking every role | `three_roles_check.py` (J3), on this side's definition, predictions first (ca81057) | **the same 48, 3 to 1 onto the same 16 settings.** The three in each are one naming turned by a third; swapping two names runs every clock backwards. The 2 alone keeps the clock one time in eight; all three names alike keep it every time. Which name is which role is not tested. Reported, **not written into the model** |
 | the double wheel's one try: one place in four, for sure (added 2027-01-02) | a node of four complex parts (D8), a small packet, and standing lumps held by the model's own well | `lattice_try_check.py` (J6), on this side's definition, predictions first (23299e9) | **the lattice carries it.** 0.9998 of the energy comes out in the hidden part, at each of the four places, with no link. The look is what the well does to a small packet that passes a lump. Sure only for a searcher small beside the lumps; the rows are set up by hand; known for waves. Reported, **not written into the model** |
+| the rule ℓ x = x⁻¹ ℓ, read as steps from place to place, for a thing of two parts with one key held (added 2027-01-02) | the model's links: every kind its passivity allows a node of two complex parts, each along a direction of its own | `how_many_directions_check.py` (J9), this side's idea, predictions first (509cf73) | **three of the ten directions stay open, all alike, and the shared step is as fast.** With no key held, nine. With one, three and four complex parts: none, eight and fifteen. For faint, long waves only; a direction for each kind, even links, and a place as a count of steps are put in by hand. Expected on paper, and known elsewhere. Reported, **not written into the model** |
 | one key held, and moves by two other keys | the model's J-compatible turnings at D8, u(4) | `two_key_moves_check.py`, with the model's `04_scripts/session/d8_passivity_targets.py` | the same 16-dimensional space. Known algebra |
 | a J that holds no single key | the open question: can J-compatibility be derived, or weakened to admit the D8 rung's second generator? | `second_generator_test.py`, predictions first | 14 of 14 hit: such a J admits both generators, the price being u(2) in place of su(3). Reported, **not written into the model**; it waits for the owner's word |
 
@@ -192,6 +193,8 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
   - `second_generator_test.py` then showed that a J holding no single key also works, at a price.
 - *What is needed.* A way to decide between a held key and none, from the construction. Until then the clock test would move the premise, not remove it.
 - *Added 2027-01-02.* The idea proposed under J9 bears on this. There the held key is what leaves three directions, and not nine.
+- *Added 2027-01-02, after J9's run.* J9 passes. For a node of two complex parts, holding one key and having three open directions go together; with no key there are nine. So J8 and J9
+  are one question now. It is not answered: J9 does not say why one key is held.
 
 **J9. Does the owner's base give the model's base?**
 - *Where it stands.*
@@ -231,6 +234,10 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
     `how_many_directions_check.py`, committed before the run.
   - *Added 2027-01-02, before the run.* The plan above had missed something. The model's well pushes every wave apart, in every direction offered, at a speed set by the wave's
     height and not by its length. So "the other six fade" can hold for faint waves only. The pass line is read for faint waves, and stronger ones are predicted not to fade (P8 there).
+  - *Result, 2027-01-02.* **It passes.** Predictions first (509cf73); every number hit. Of ten directions offered, three stay open, all at one speed, and they are the three that respect the
+    held key and pull the parts apart. The shared step is as fast. The other six fade. With no key: nine, not alike. Nodes of one, three and four complex parts: none, eight and fifteen, the
+    last two not alike. The formulas had said so, so this shows that the lattice follows them, and not that space comes from the base. Where places come from stays open, the three
+    speeds are equal because the offer is even, and strong waves are pushed apart in all ten. See `TRIAD_CHAIN_NOTE.md`, "J9: of every kind of step, three directions stay open".
 
 ## Order and rules
 
@@ -252,6 +259,8 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
   J1 to J7 have now all been run: six pass and J7 does not. What is left are J8 and J9, which wait for an idea that can fail.
 - **Added 2027-01-02.** The owner: "Yes", to looking for a testable idea for J9. One is proposed under J9. It has not been run, and waits for the owner's word.
 - **Added 2027-01-02.** The owner: "Yes", to committing the predictions for J9 and running it. J9 is being run next.
+- **Added 2027-01-02.** J9 has been run, on this side's idea: **it passes**, every number hit. Eight joins have now been run: seven pass and J7 does not. What is left is J8, why one key is
+  held. J9 has made it the same question as why there are three directions, and it has no test yet.
 - **Each test, as before.** Predictions and misses committed first. Run. Then record hits and misses in `TRIAD_CHAIN_NOTE.md`, with the owner's words where
   given.
 - **Model documents.** Untouched until a join passes, the result is reported, and the owner says so. A failed join is recorded as a failure and not
