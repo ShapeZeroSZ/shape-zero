@@ -91,6 +91,8 @@ The full list is the table "What stands" in `THE_CONSTRUCTION.md`.
 - **Added 2027-01-02.** And f90c8aa, J5 of `JOINING.md`: the crossed wheel against the model's D4 rung (all hit). `record_check.py` counts 29.
 - **Added 2027-01-02.** And ca81057, J3 of `JOINING.md`: the owner's three against the model's three roles, on this side's definition (all
   hit). `record_check.py` counts 30.
+- **Added 2027-01-02.** And two for J7 of `JOINING.md`, the square rule and the model's three colours: 156067e (most numbers **missed**, and a fault in the
+  reading) and 4f75374, the same again with the fault mended (one check **missed**, the rest hit). The join does not pass. `record_check.py` counts 32.
 
 ## Corrections kept in place
 
@@ -100,6 +102,8 @@ The full list is the table "What stands" in `THE_CONSTRUCTION.md`.
   - a sign error (`pair`);
   - a criterion added afterwards (`smooth`);
   - rule numbers read back to front (`whole_machine`).
+- **Added 2027-01-02: a sixth,** J7's first run, which read the lump before it had come to rest. It was run again as a second script with its own predictions, and both
+  printouts are kept (`who_picks_check_output.txt`, `who_picks_rested_check_output.txt`).
 - **Misreadings and wrong statements by this side**, each recorded and corrected where it was made:
   - "four of those", read as four single wheels where the owner meant four whole machines;
   - three statements to the owner, corrected in the crossed-wheel section;

@@ -1168,7 +1168,30 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 118,
+   "line": 94,
+   "section": "The 23 tests with predictions committed first",
+   "text": "- **Added 2027-01-02.** And two for J7 of `JOINING.md`, the square rule and the model's three colours: 156067e (most numbers **missed**, and a fault in the",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 105,
+   "section": "Corrections kept in place",
+   "text": "- **Added 2027-01-02: a sixth,** J7's first run, which read the lump before it had come to rest. It was run again as a second script with its own predictions, and both",
+   "numbers": [
+    "2027",
+    "01",
+    "02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 122,
    "section": "What this check does not cover",
    "text": "- One place says a bound was \"shown here to be reached\": Wu and Duan (2008) proved the bound for several machines asked at once and left open whether it can be reached.",
    "numbers": [
@@ -1181,7 +1204,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 119,
+   "line": 123,
    "section": "What this check does not cover",
    "text": "- Two web searches on 2027-01-01 found no later paper settling it, either way. It is not claimed as new until the literature has been properly checked.",
    "numbers": [
@@ -1193,7 +1216,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 120,
+   "line": 124,
    "section": "What this check does not cover",
    "text": "- Added 2027-01-01: a third search, an extended one, found nothing either. `bound_reached_check.py` then checked the construction in Wu and Duan's own",
    "numbers": [
@@ -1205,7 +1228,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 126,
+   "line": 130,
    "section": "The repository",
    "text": "- Added 2027-01-01: the owner said yes (\"Yes please\"). The pointer is now a row in the directory map of `00_START_HERE/README.md` \u00a74, and",
    "numbers": [
@@ -1217,7 +1240,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 128,
+   "line": 132,
    "section": "The repository",
    "text": "- **Main is behind.** Before this check-in's own commit, this branch held 151 commits that main does not have, and main does not have this folder.",
    "numbers": [
@@ -1227,7 +1250,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 129,
+   "line": 133,
    "section": "The repository",
    "text": "- 11 of the 151 are model work from 2026-10-02 to 2026-11-13, among them Phase 2.1 answered by target (`04_scripts/session/d8_passivity_targets.py`) and the u(3) benchmark read at t = 300.",
    "numbers": [
@@ -1246,7 +1269,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 130,
+   "line": 134,
    "section": "The repository",
    "text": "- Main's last commit is from 2026-10-01.",
    "numbers": [
@@ -1257,7 +1280,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 135,
+   "line": 139,
    "section": "Turning it toward the repository (proposed, not run)",
    "text": "The owner (2027-01-01): \"Let's turn it towards the repo for testing. Finding hidden things quickly isn't my goal.\"",
    "numbers": [
@@ -2578,7 +2601,55 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 191,
+   "line": 168,
+   "section": "Need one definition first",
+   "text": "- *Definition, this side's, 2027-01-02.* The owner: \"Yes please, go on to J7\". The amount is a colour's share of the charge the held turn keeps. It adds over",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 171,
+   "section": "Need one definition first",
+   "text": "- *First run, 2027-01-02.* `who_picks_check.py`, predictions first (156067e). Not passed, as predicted, but most of the numbers missed, and the lump was read",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 173,
+   "section": "Need one definition first",
+   "text": "- *Result, 2027-01-02.* **It does not pass.** Run again with that flaw mended: `who_picks_rested_check.py`, predictions first (4f75374); all hit but one check. A low lump",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 174,
+   "section": "Need one definition first",
+   "text": "goes over to one colour, but not as often as its share. From a share of 0.6 the chance runs from 0.82 in a low lump to 0.41 in a tall one, and it is the",
+   "numbers": [
+    "0.82",
+    "0.41"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 200,
    "section": "Order and rules",
    "text": "- **Added 2027-01-01.** J1 has been run: all hit. Next, as planned: J2, J4 and J5.",
    "numbers": [
@@ -2589,7 +2660,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 194,
+   "line": 203,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner has answered for J3 (above): the definition is this side's to propose. J2 is being run next.",
    "numbers": [
@@ -2600,7 +2671,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 195,
+   "line": 204,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** J2 has been run: all hit. Next, as planned: J4 and J5.",
    "numbers": [
@@ -2611,7 +2682,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 196,
+   "line": 205,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner: dimension, gravity and quantum elements are not in yet, \"and those matter and may change other results\" (under",
    "numbers": [
@@ -2622,7 +2693,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 198,
+   "line": 207,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** J4 has been run: all hit. Next, as planned: J5.",
    "numbers": [
@@ -2633,7 +2704,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 199,
+   "line": 208,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** J5 has been run: all hit. J1, J2, J4 and J5 are done. Next, as planned: J3, J6 and J7, once their definitions",
    "numbers": [
@@ -2644,7 +2715,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 201,
+   "line": 210,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner: \"Yes please, open the pull request and go on to J3\". J3 has been run, on this side's definition: all",
    "numbers": [
@@ -2657,7 +2728,20 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 207,
+   "line": 212,
+   "section": "Order and rules",
+   "text": "- **Added 2027-01-02.** The owner: \"Yes please, go on to J7\". J7 has been run, twice, on this side's definition: **it does not pass**. It is the first join",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 218,
    "section": "Order and rules",
    "text": "- Added 2027-01-01: one exception, at the owner's word (\"Yes please\"): a row in the directory map of `00_START_HERE/README.md` \u00a74 that points to",
    "numbers": [
@@ -2915,6 +2999,17 @@
    "numbers": [
     "120",
     "59"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/SQUARE_RULE.md",
+   "line": 28,
+   "section": "What this does and does not give",
+   "text": "- **Added 2027-01-02.** Tried against the model as J7 of `JOINING.md`. In the one way of meeting tried, the model has the split in three (assumption 4), but the",
+   "numbers": [
+    "2027",
+    "01"
    ],
    "status": []
   },
@@ -10198,6 +10293,427 @@
    "text": "\"observe something\" and \"know it\". That is the rule the 48 role colourings keep.",
    "numbers": [
     "48"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2310,
+   "section": "J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "text": "## J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "numbers": [
+    "2027",
+    "01",
+    "02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2327,
+   "section": "J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "text": "| P1, alone | no colour's amount moves by more than 0.00001; its share of the energy and of the squared size moves by 0.001 to 0.05; at size 0.001 the three agree within 0.002 | below 0.00001; 0.0193 and 0.0185; 0.0004. ",
+   "numbers": [
+    "0.00001",
+    "0.001",
+    "0.05",
+    "0.001",
+    "0.002",
+    "0.00001",
+    "0.0193",
+    "0.0185"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2328,
+   "section": "J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "text": "| P2, one visit | the observer's colour always gains; the others keep their proportions; an absent colour is not brought in; the lump stays one mix and keeps its charge | settings 1 to 3: **hit**. Setting 4: **missed**; ",
+   "numbers": [
+    "0.17",
+    "0.80"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2329,
+   "section": "J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "text": "| P3, the pull at half share | 0.061, 0.17, 0.21, 1.7; rising with the share at 1 and 2, flat at 3, falling at 4 | 0.100, 0.261, 0.251, 0.910: **missed** at 1, 2 and 4. Rising at 1 by too little, falling at 2, 3 and 4: *",
+   "numbers": [
+    "0.061",
+    "0.17",
+    "0.21",
+    "0.100",
+    "0.261",
+    "0.251",
+    "0.910"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2330,
+   "section": "J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "text": "| P4, the chance (the pass line) | not passed; from a share of 0.6 the chance is 0.81, 0.69, 0.61, 0.53 | not passed, as predicted. The numbers **missed** at all four: 0.65, 0.50, 0.42, 0.34 |",
+   "numbers": [
+    "0.81",
+    "0.69",
+    "0.61",
+    "0.53",
+    "0.65",
+    "0.50",
+    "0.42",
+    "0.34"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2332,
+   "section": "J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "text": "| P6, two colours | setting 2 follows 3t\u00b2 \u2212 2t\u00b3 within 0.03 | 0.162 away. **Missed** |",
+   "numbers": [
+    "0.03",
+    "0.162"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2333,
+   "section": "J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "text": "| P7, followed in the lattice, setting 4 | at least 75 of 96 settle; the first colour on top in 60 to 80 (by its share, 86 \u00b1 3); the map names the same colour in at least 80 | 14 settled: **missed**. 64: hit. 68: **misse",
+   "numbers": [
+    "75",
+    "96",
+    "60",
+    "80",
+    "86",
+    "80",
+    "14",
+    "64",
+    "68"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2334,
+   "section": "J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "text": "| P8, followed in the lattice, setting 2 | the map follows each share within 0.03 | 0.0097. **Hit**, but see the flaw |",
+   "numbers": [
+    "0.03"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2335,
+   "section": "J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "text": "| controls | an even pull gives the share; random mixes do not settle; the model's own code and step agree; 40 later nothing moves by more than 0.003 | hit; 0 of 24, hit, though it says little where pure observers settle",
+   "numbers": [
+    "40",
+    "0.003",
+    "24",
+    "14",
+    "96"
+   ],
+   "status": [
+    "SAMPLED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2340,
+   "section": "J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "text": "- Part of each observer stays around the lump and leaks out over a few hundred units of time. The control looked only 40 later, and its tolerance was",
+   "numbers": [
+    "40"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2342,
+   "section": "J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "text": "- The printout shows it. After 20 observers at setting 2 the lattice ends 0.022 above the map, which is as much as the map says the first colour loses.",
+   "numbers": [
+    "20",
+    "0.022"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2344,
+   "section": "J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "text": "and falls at setting 3. With that table the lattice and the map agree on the same 20 observers: 0.001 apart, give or take 0.003.",
+   "numbers": [
+    "20",
+    "0.001"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2349,
+   "section": "J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "text": "- At setting 4, in the lattice itself, a colour that began with nine tenths was on top in 64 lumps of 96 after 14 observers. Had visits left the shares",
+   "numbers": [
+    "64",
+    "96",
+    "14"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2352,
+   "section": "J7, first run: does anything in the model pick one of the three colours? (2027-01-02)",
+   "text": "for small packets. In P1, at size 0.5, both moved by about 0.02 while the amount (the share of charge) did not move at all.",
+   "numbers": [
+    "0.02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2355,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "## J7, second run: it picks, but not by the share (2027-01-02)",
+   "numbers": [
+    "2027",
+    "01",
+    "02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2365,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "observer: 1 (0.1, 0.1), 2 (0.2, 0.2), 5 (0.35, 0.2), 3 (0.8, 0.2), 6 (0.8, 0.3).)",
+   "numbers": [
+    "0.35"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2369,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "| R1, the pull at rest, from share 0.05 to 0.95 | rises by a fifth or more at 1; rises a little at 2; even at 5; falls at 3; falls by 35 in a hundred or more at 6 | \u00d7 1.32; \u00d7 1.09; \u00d7 0.985; \u00d7 0.82; \u00d7 0.565. **Hit** |",
+   "numbers": [
+    "0.05",
+    "0.95",
+    "35",
+    "1.32",
+    "1.09",
+    "0.985",
+    "0.82"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2370,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "| R2, what the first colour of 0.6, 0.3, 0.1 gains on average in one visit | 1: +0.0007; 2: +0.0006; 5: 0; 3: \u22120.0017; 6: \u22120.0096 | +0.00071; +0.00059; \u22120.00023; \u22120.00165; \u22120.00965. **Hit.** Read again 150 later: the sam",
+   "numbers": [
+    "0.0007",
+    "0.0006",
+    "0.0017",
+    "0.0096",
+    "0.00071",
+    "0.00059",
+    "0.00023",
+    "0.00165",
+    "150",
+    "0.00005",
+    "0.0007",
+    "0.0005"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2371,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "| R3, the same in the lattice itself, over 20 observers, with the luck of the order taken out | 1: +0.014; 2: +0.009; 5: 0; 3: \u22120.028; 6: \u22120.106 | +0.0136 \u00b1 0.0015; +0.0125 \u00b1 0.0015; \u22120.003 \u00b1 0.012; \u22120.025 \u00b1 0.003; \u22120.08",
+   "numbers": [
+    "20",
+    "0.014",
+    "0.009",
+    "0.028",
+    "0.106",
+    "0.0136",
+    "0.0015",
+    "0.0125",
+    "0.0015",
+    "0.003",
+    "0.012",
+    "0.025",
+    "0.003",
+    "0.087"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2372,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "| R4, the chance from a share of 0.6 (the pass line) | not passed; 1: 0.81; 2: 0.64; 5: 0.60; 3: 0.46; 6: 0.415 | not passed; 0.817; 0.639; 0.593; 0.459; 0.413. **Hit** |",
+   "numbers": [
+    "0.81",
+    "0.64",
+    "0.60",
+    "0.46",
+    "0.415",
+    "0.817",
+    "0.639",
+    "0.593",
+    "0.459"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2373,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "| R5, a share of 0.4 against one other colour, and against two | 1: 0.286, 0.48; 2: 0.38, 0.41; 5: 0.395, 0.405; 3: 0.447, 0.361; 6: 0.452, 0.347 | 0.291, 0.479; 0.382, 0.407; 0.399, 0.396; 0.452, 0.358; 0.446, 0.352. **",
+   "numbers": [
+    "0.286",
+    "0.48",
+    "0.38",
+    "0.41",
+    "0.395",
+    "0.405",
+    "0.447",
+    "0.361",
+    "0.452",
+    "0.347",
+    "0.291",
+    "0.479",
+    "0.382",
+    "0.407",
+    "0.399",
+    "0.396",
+    "0.452",
+    "0.358",
+    "0.446"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2379,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "- It comes out as the share near one height only, about 0.35 with this observer. That is an accident of size, not a rule.",
+   "numbers": [
+    "0.35"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2381,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "1. *The chance goes by amount alone:* **no.** A share of 0.4 has a chance of 0.29 or 0.48 at setting 1, by how the rest is split.",
+   "numbers": [
+    "0.29",
+    "0.48"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2384,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "3. *What is not there never comes:* to 0.0002 at settings 1, 2, 5 and 3. Not with stronger observers: 0.007 comes in at setting 6, and 0.17 at setting 4 of",
+   "numbers": [
+    "0.0002",
+    "0.007",
+    "0.17"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2390,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "- **The first predictions, seen again.** The simple theory was wrong in the size of the pull. Its chance at setting 1, 0.81, is what the mended reading finds,",
+   "numbers": [
+    "0.81"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2391,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "0.817. At setting 2 it gave 0.64 to 0.74, and the finding is 0.639.",
+   "numbers": [
+    "0.64",
+    "0.74"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2395,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "- The lumps were followed in the lattice for 20 observers. Going over to one colour takes about 170 to 500, and was followed only on the map, which",
+   "numbers": [
+    "20",
+    "170",
+    "500"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2396,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "keeps the lump at one height. In the lattice most lumps kept their charge within a tenth over the 20; at setting 6 some gained up to 18 in a hundred.",
+   "numbers": [
+    "20",
+    "18"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2397,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "- At setting 5 one lump of 12 lost over a third of its charge. A look after the run found it real: one visit broke off about a fifth, and it went on",
+   "numbers": [
+    "12"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2398,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "lower. So that setting's own test in the lattice is weak (\u00b1 0.012).",
+   "numbers": [
+    "0.012"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2402,
+   "section": "J7, second run: it picks, but not by the share (2027-01-02)",
+   "text": "- Lumps 0.1 to 0.8 high are far larger than the 0.001 of the model's usual tests. Links and three dimensions are left out.",
+   "numbers": [
+    "0.001"
    ],
    "status": []
   },
@@ -45259,6 +45775,24 @@
    "docstring": " wheel_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01), on the old 12 signs with 3 decans each: \"it might be a lead on how it works\". The decans were a clock: 36 in a fixed order"
   },
   {
+   "file": "./05_exploratory/who_picks_check.py",
+   "lines": 292,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 10,
+   "docstring": " who_picks_check.py -- part of the base, not yet joined to the model. J7 of JOINING.md: the square rule and the model's triad. Run at the owner's word (2027-01-02): \"Yes please, go on to J7\". The defi"
+  },
+  {
+   "file": "./05_exploratory/who_picks_rested_check.py",
+   "lines": 117,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 5,
+   "docstring": " who_picks_rested_check.py -- part of the base, not yet joined to the model. J7 of JOINING.md, second run: the same question with the flaw of the first mended. Run at the owner's word (2027-01-02): \"Y"
+  },
+  {
    "file": "./05_exploratory/whole_machine_test.py",
    "lines": 120,
    "banner": false,
@@ -47223,7 +47757,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3695,
-  "scripts": 308
+  "doc_claims": 3734,
+  "scripts": 310
  }
 }

@@ -2351,3 +2351,54 @@ from that table ("the map"). Four settings, (height of the lump, height of the o
 - **A correction to what this side told the owner.** This side had said that a colour's share of the energy is its squared size by definition. That holds only
   for small packets. In P1, at size 0.5, both moved by about 0.02 while the amount (the share of charge) did not move at all.
 - **Next:** the same question again, with the lump left to come to rest before it is read. Predictions first.
+
+## J7, second run: it picks, but not by the share (2027-01-02)
+
+The same question with the first run's flaw mended. Predictions were committed before any run (4f75374). Script `who_picks_rested_check.py`, output
+`who_picks_rested_check_output.txt`. The definitions and the way of meeting are still this side's.
+
+**What was mended.** One visit is now read only after the lump has rested for 300. What had been seen before the predictions is stated in the script's header:
+the pulls at settings 1, 2, 3 and 6 were not blind. Setting 5, and every lump followed through the lattice, were.
+
+**The point that decides.** If each colour's chance were its share, for every lump, then visits could not on average change a share. What the observer of a
+colour gives, the observers of the others would have to take back. So it is enough to see whether the average share moves. (Height of lump, height of
+observer: 1 (0.1, 0.1), 2 (0.2, 0.2), 5 (0.35, 0.2), 3 (0.8, 0.2), 6 (0.8, 0.3).)
+
+| | predicted | found |
+|---|---|---|
+| R1, the pull at rest, from share 0.05 to 0.95 | rises by a fifth or more at 1; rises a little at 2; even at 5; falls at 3; falls by 35 in a hundred or more at 6 | × 1.32; × 1.09; × 0.985; × 0.82; × 0.565. **Hit** |
+| R2, what the first colour of 0.6, 0.3, 0.1 gains on average in one visit | 1: +0.0007; 2: +0.0006; 5: 0; 3: −0.0017; 6: −0.0096 | +0.00071; +0.00059; −0.00023; −0.00165; −0.00965. **Hit.** Read again 150 later: the same within 0.00005, but at 6 it moved by 0.0007, over the limit of 0.0005: **missed** |
+| R3, the same in the lattice itself, over 20 observers, with the luck of the order taken out | 1: +0.014; 2: +0.009; 5: 0; 3: −0.028; 6: −0.106 | +0.0136 ± 0.0015; +0.0125 ± 0.0015; −0.003 ± 0.012; −0.025 ± 0.003; −0.087 ± 0.021. **Hit** |
+| R4, the chance from a share of 0.6 (the pass line) | not passed; 1: 0.81; 2: 0.64; 5: 0.60; 3: 0.46; 6: 0.415 | not passed; 0.817; 0.639; 0.593; 0.459; 0.413. **Hit** |
+| R5, a share of 0.4 against one other colour, and against two | 1: 0.286, 0.48; 2: 0.38, 0.41; 5: 0.395, 0.405; 3: 0.447, 0.361; 6: 0.452, 0.347 | 0.291, 0.479; 0.382, 0.407; 0.399, 0.396; 0.452, 0.358; 0.446, 0.352. **Hit** |
+
+- **J7 does not pass.** In the one way of meeting tried here, the model does pick, but not by the share.
+  - Met again and again by observers of one pure colour each, a low lump of three colours goes over to one of them.
+  - How often it goes to each is not its share, and it is not fixed by the share at all. It depends on the height of the lump. In low lumps the largest
+    colour wins more often than its share; in tall ones, less often.
+  - It comes out as the share near one height only, about 0.35 with this observer. That is an accident of size, not a rule.
+- **Which of the proof's conditions the model meets** (`SQUARE_RULE.md`).
+  1. *The chance goes by amount alone:* **no.** A share of 0.4 has a chance of 0.29 or 0.48 at setting 1, by how the rest is split.
+  2. *The chances add to 1:* yes at settings 1, 2, 5 and 3, where every lump goes over to one colour. At setting 6 a colour that is nearly gone comes back, so
+     nothing stays settled.
+  3. *What is not there never comes:* to 0.0002 at settings 1, 2, 5 and 3. Not with stronger observers: 0.007 comes in at setting 6, and 0.17 at setting 4 of
+     the first run.
+  4. *The whole splits in three with any amounts:* yes, exactly.
+- **So three are not enough by themselves.** The proof needs three parts and the first condition. The model brings the three, and not the condition.
+- **What would bring it.** A pull that is even at every share: observers who, on average, take back exactly as much as they give. Nothing found in the model makes
+  them so.
+- **The first predictions, seen again.** The simple theory was wrong in the size of the pull. Its chance at setting 1, 0.81, is what the mended reading finds,
+  0.817. At setting 2 it gave 0.64 to 0.74, and the finding is 0.639.
+- **Limits.**
+  - One way of meeting. Others may do better or worse, and this does not show that nothing in the model could give the square rule.
+  - The chance is put in by hand, as the random order of the observers. The model has none.
+  - The lumps were followed in the lattice for 20 observers. Going over to one colour takes about 170 to 500, and was followed only on the map, which
+    keeps the lump at one height. In the lattice most lumps kept their charge within a tenth over the 20; at setting 6 some gained up to 18 in a hundred.
+  - At setting 5 one lump of 12 lost over a third of its charge. A look after the run found it real: one visit broke off about a fifth, and it went on
+    lower. So that setting's own test in the lattice is weak (± 0.012).
+  - The followed lumps are read without a rest. At settings 1 to 3, from the two runs' tables, what the last observer leaves behind shifts that reading by less
+    than 0.002. At 5 and 6 that was not measured.
+  - That the three answers come from the observers' three colours is likely, not shown: observers of mixed colours were tried only at setting 4.
+  - Lumps 0.1 to 0.8 high are far larger than the 0.001 of the model's usual tests. Links and three dimensions are left out.
+- **For the model.** Open thread B-4 stands as it was: the model does not derive the Born rule. Nothing was written into the model.
+- **In this folder only,** at the owner's word under J2.
