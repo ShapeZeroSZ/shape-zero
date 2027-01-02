@@ -1135,7 +1135,40 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 114,
+   "line": 90,
+   "section": "The 23 tests with predictions committed first",
+   "text": "- **Added 2027-01-02.** And 7941cb3, J4 of `JOINING.md`: running backward with the keys reversed (all hit). `record_check.py` counts 28.",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 91,
+   "section": "The 23 tests with predictions committed first",
+   "text": "- **Added 2027-01-02.** And f90c8aa, J5 of `JOINING.md`: the crossed wheel against the model's D4 rung (all hit). `record_check.py` counts 29.",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 92,
+   "section": "The 23 tests with predictions committed first",
+   "text": "- **Added 2027-01-02.** And ca81057, J3 of `JOINING.md`: the owner's three against the model's three roles, on this side's definition (all",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/CHECK_IN.md",
+   "line": 118,
    "section": "What this check does not cover",
    "text": "- One place says a bound was \"shown here to be reached\": Wu and Duan (2008) proved the bound for several machines asked at once and left open whether it can be reached.",
    "numbers": [
@@ -1148,7 +1181,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 115,
+   "line": 119,
    "section": "What this check does not cover",
    "text": "- Two web searches on 2027-01-01 found no later paper settling it, either way. It is not claimed as new until the literature has been properly checked.",
    "numbers": [
@@ -1160,7 +1193,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 116,
+   "line": 120,
    "section": "What this check does not cover",
    "text": "- Added 2027-01-01: a third search, an extended one, found nothing either. `bound_reached_check.py` then checked the construction in Wu and Duan's own",
    "numbers": [
@@ -1172,7 +1205,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 122,
+   "line": 126,
    "section": "The repository",
    "text": "- Added 2027-01-01: the owner said yes (\"Yes please\"). The pointer is now a row in the directory map of `00_START_HERE/README.md` \u00a74, and",
    "numbers": [
@@ -1184,7 +1217,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 124,
+   "line": 128,
    "section": "The repository",
    "text": "- **Main is behind.** Before this check-in's own commit, this branch held 151 commits that main does not have, and main does not have this folder.",
    "numbers": [
@@ -1194,7 +1227,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 125,
+   "line": 129,
    "section": "The repository",
    "text": "- 11 of the 151 are model work from 2026-10-02 to 2026-11-13, among them Phase 2.1 answered by target (`04_scripts/session/d8_passivity_targets.py`) and the u(3) benchmark read at t = 300.",
    "numbers": [
@@ -1213,7 +1246,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 126,
+   "line": 130,
    "section": "The repository",
    "text": "- Main's last commit is from 2026-10-01.",
    "numbers": [
@@ -1224,7 +1257,7 @@
   },
   {
    "file": "./05_exploratory/CHECK_IN.md",
-   "line": 131,
+   "line": 135,
    "section": "Turning it toward the repository (proposed, not run)",
    "text": "The owner (2027-01-01): \"Let's turn it towards the repo for testing. Finding hidden things quickly isn't my goal.\"",
    "numbers": [
@@ -2244,6 +2277,45 @@
    "file": "./05_exploratory/JOINING.md",
    "line": 38,
    "section": "Where they already meet (tested)",
+   "text": "| the machine runs backward by undoing every step (added 2027-01-02) | the model run backward: velocities reversed, and the keys \u03ba, \u03b2 and W reversed | `reversed_key_check.py` (J4), predictions first (7941cb3) | **backwar",
+   "numbers": [
+    "2027",
+    "01",
+    "02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 39,
+   "section": "Where they already meet (tested)",
+   "text": "| the crossed wheel's four turns, A, B, A back and B back (added 2027-01-02) | the model's D4 rung: pulses about R_j and R_i, the key forward or reversed | `crossed_rung_check.py` (J5), predictions first (f90c8aa) | **ea",
+   "numbers": [
+    "2027",
+    "01",
+    "02",
+    "89.306671"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 40,
+   "section": "Where they already meet (tested)",
+   "text": "| the owner's six arrangements of 0, 1 and 2 on the seven clocks (added 2027-01-02) | the model's role colourings: observer, observed and observation on each triad, every point taking every role | `three_roles_check.py` ",
+   "numbers": [
+    "2027",
+    "01",
+    "02",
+    "48",
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 41,
+   "section": "Where they already meet (tested)",
    "text": "| one key held, and moves by two other keys | the model's J-compatible turnings at D8, u(4) | `two_key_moves_check.py`, with the model's `04_scripts/session/d8_passivity_targets.py` | the same 16-dimensional space. Known",
    "numbers": [
     "16"
@@ -2254,7 +2326,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 39,
+   "line": 42,
    "section": "Where they already meet (tested)",
    "text": "| a J that holds no single key | the open question: can J-compatibility be derived, or weakened to admit the D8 rung's second generator? | `second_generator_test.py`, predictions first | 14 of 14 hit: such a J admits bot",
    "numbers": [
@@ -2267,7 +2339,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 51,
+   "line": 54,
    "section": "Ready to write",
    "text": "- *Claim.* The construction's algebras at 2, 4, 8 and 16 parts are the model's \u2102, \u210d, octonions and D16, as the model codes them:",
    "numbers": [
@@ -2277,7 +2349,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 61,
+   "line": 64,
    "section": "Ready to write",
    "text": "- *Result, 2027-01-01.* Run: all predictions hit. See the table \"Where they already meet\" above and `TRIAD_CHAIN_NOTE.md`, \"J1: the same tower, table",
    "numbers": [
@@ -2288,7 +2360,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 65,
+   "line": 68,
    "section": "Ready to write",
    "text": "- *Claim.* The owner predicted \u221a2 for each doubling past 8. It was proved (`ROOT_TWO_PROOF.md`; known, Biss, Christensen, Dugger and Isaksen 2009). That",
    "numbers": [
@@ -2300,7 +2372,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 66,
+   "line": 69,
    "section": "Ready to write",
    "text": "\u221a2 is the ceiling of the model's D16 distortion: \u03c3_max sampled 1.128 to 1.411 (`03_current/C1S2.md` \u00a75b; `03_current/LADDER_TWO.md` \u00a74).",
    "numbers": [
@@ -2313,7 +2385,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 72,
+   "line": 75,
    "section": "Ready to write",
    "text": "- \u03c3_max = \u221a2 to 1e-12 at the extremal elements, and no start goes above it.",
    "numbers": [
@@ -2323,7 +2395,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 73,
+   "line": 76,
    "section": "Ready to write",
    "text": "- The model's sampled 1.411 lies below \u221a2.",
    "numbers": [
@@ -2335,7 +2407,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 75,
+   "line": 78,
    "section": "Ready to write",
    "text": "identity there (`03_current/INPUT_LEDGER.md` \u00a75), with \u03c3\u00b2 from 0.086 to 1.914 on the orbit directions in its sample.",
    "numbers": [
@@ -2346,7 +2418,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 81,
+   "line": 84,
    "section": "Ready to write",
    "text": "- *Result, 2027-01-02.* Run: all predictions hit. See the table \"Where they already meet\" above and `TRIAD_CHAIN_NOTE.md`, \"J2: the \u221a2 is the",
    "numbers": [
@@ -2357,7 +2429,32 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 102,
+   "line": 86,
+   "section": "Ready to write",
+   "text": "- *The owner's word, 2027-01-02.* Asked whether to add dated lines recording J2 to the model's Ladder Two document, or keep J2 in the exploratory folder for now and go on to J4 and J5, the owner (2027-01-02): \"Keep it in",
+   "numbers": [
+    "2027",
+    "01",
+    "2027",
+    "01",
+    "02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 103,
+   "section": "Ready to write",
+   "text": "- *Result, 2027-01-02.* Run: all predictions hit. See the table \"Where they already meet\" above and `TRIAD_CHAIN_NOTE.md`, \"J4: running",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 109,
    "section": "Ready to write",
    "text": "D4 rung: orthogonal \u03c0/2 pulses, whose ordering splitting converges to exactly 90\u00b0 (89.9992\u00b0 at \u03ba = 0.1; `01_source/shape_zero_zero_ladder.md`;",
    "numbers": [
@@ -2368,7 +2465,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 107,
+   "line": 114,
    "section": "Ready to write",
    "text": "- A before B against B before A: 90\u00b0 apart, as the rung.",
    "numbers": [
@@ -2378,7 +2475,31 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 118,
+   "line": 119,
+   "section": "Ready to write",
+   "text": "- *Result, 2027-01-02.* Run: all predictions hit. See the table \"Where they already meet\" above and `TRIAD_CHAIN_NOTE.md`, \"J5: the",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 120,
+   "section": "Ready to write",
+   "text": "crossed wheel is the model's D4 rung\". Both pass lines hold. A before B against B before A gives 89.310645\u00b0 at \u03ba = 0.3 and 90.000110\u00b0 at 0.1.",
+   "numbers": [
+    "89.310645",
+    "90.000110"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 128,
    "section": "Need one definition first",
    "text": "plane (C10). There are 48 proper role colourings, 3 to 1 onto the 16 valid orientations of 128 (`00_START_HERE/PROVENANCE.md` \u00a76aa, classical). The",
    "numbers": [
@@ -2390,7 +2511,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 122,
+   "line": 132,
    "section": "Need one definition first",
    "text": "- *The owner's answer, 2027-01-02.* Asked whether the three at 8 parts is \"a set of three keys that multiply into one another, with 0, 1 and 2 as their",
    "numbers": [
@@ -2401,7 +2522,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 126,
+   "line": 136,
    "section": "Need one definition first",
    "text": "- *Pass.* The 48 come out 3 to 1 onto the 16.",
    "numbers": [
@@ -2413,7 +2534,18 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 136,
+   "line": 139,
+   "section": "Need one definition first",
+   "text": "- *Result, 2027-01-02.* Run, on this side's definition: all predictions hit. See the table \"Where they already meet\" above and",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 148,
    "section": "Need one definition first",
    "text": "- *Pass.* At least 99 in a hundred of its energy in the marked part.",
    "numbers": [
@@ -2425,7 +2557,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 148,
+   "line": 160,
    "section": "Need one definition first",
    "text": "- *Known.* The mathematics is known (Gleason 1957 for three or more parts). Whether the model meets its conditions is not.",
    "numbers": [
@@ -2435,7 +2567,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 173,
+   "line": 185,
    "section": "Order and rules",
    "text": "- **Added 2027-01-01.** J1 has been run: all hit. Next, as planned: J2, J4 and J5.",
    "numbers": [
@@ -2446,7 +2578,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 176,
+   "line": 188,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** The owner has answered for J3 (above): the definition is this side's to propose. J2 is being run next.",
    "numbers": [
@@ -2457,7 +2589,7 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 177,
+   "line": 189,
    "section": "Order and rules",
    "text": "- **Added 2027-01-02.** J2 has been run: all hit. Next, as planned: J4 and J5.",
    "numbers": [
@@ -2468,7 +2600,53 @@
   },
   {
    "file": "./05_exploratory/JOINING.md",
-   "line": 182,
+   "line": 190,
+   "section": "Order and rules",
+   "text": "- **Added 2027-01-02.** The owner: dimension, gravity and quantum elements are not in yet, \"and those matter and may change other results\" (under",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 192,
+   "section": "Order and rules",
+   "text": "- **Added 2027-01-02.** J4 has been run: all hit. Next, as planned: J5.",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 193,
+   "section": "Order and rules",
+   "text": "- **Added 2027-01-02.** J5 has been run: all hit. J1, J2, J4 and J5 are done. Next, as planned: J3, J6 and J7, once their definitions",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 195,
+   "section": "Order and rules",
+   "text": "- **Added 2027-01-02.** The owner: \"Yes please, open the pull request and go on to J3\". J3 has been run, on this side's definition: all",
+   "numbers": [
+    "2027",
+    "01"
+   ],
+   "status": [
+    "OPEN"
+   ]
+  },
+  {
+   "file": "./05_exploratory/JOINING.md",
+   "line": 201,
    "section": "Order and rules",
    "text": "- Added 2027-01-01: one exception, at the owner's word (\"Yes please\"): a row in the directory map of `00_START_HERE/README.md` \u00a74 that points to",
    "numbers": [
@@ -9429,6 +9607,499 @@
     "64",
     "64",
     "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2107,
+   "section": "J2: the \u221a2 is the model's D16 stretch (2027-01-02)",
+   "text": "- **The owner's word, 2027-01-02.** Asked whether to add dated lines recording J2 to the model's Ladder Two document, or keep J2 in the exploratory folder for now and go on to J4 and J5, the owner (2027-01-02): \"Keep it ",
+   "numbers": [
+    "2027",
+    "01",
+    "2027",
+    "01",
+    "02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2110,
+   "section": "J4: running backward is the model with its keys reversed (2027-01-02)",
+   "text": "## J4: running backward is the model with its keys reversed (2027-01-02)",
+   "numbers": [
+    "2027",
+    "01",
+    "02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2130,
+   "section": "J4: running backward is the model with its keys reversed (2027-01-02)",
+   "text": "| P1, the keys reversed | back to the start in each run: miss below 1e-5 at the model's step, 0.02 | 1.1e-7 (n = 1), 1.5e-7 (n = 2), 1.5e-7 (n = 3). **Hit** |",
+   "numbers": [
+    "0.02",
+    "1.1e-7",
+    "1.5e-7",
+    "1.5e-7"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2132,
+   "section": "J4: running backward is the model with its keys reversed (2027-01-02)",
+   "text": "| P3, the motion reversed but not the keys | no return: miss above 0.1 | 1.87, 1.51, 1.42. **Hit** |",
+   "numbers": [
+    "1.87",
+    "1.51"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2133,
+   "section": "J4: running backward is the model with its keys reversed (2027-01-02)",
+   "text": "| P4, every key reversed but one | no return: miss above 0.1 | n = 1: \u03b2 left 1.97, \u03ba left 0.33; n = 2: W left 0.84, \u03ba left 0.82; n = 3: W left 1.14, \u03ba left 1.05. **Hit** |",
+   "numbers": [
+    "1.97",
+    "0.33",
+    "0.84",
+    "0.82",
+    "1.14"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2134,
+   "section": "J4: running backward is the model with its keys reversed (2027-01-02)",
+   "text": "| P5, the asymmetry with its key reversed | +0.099999 at \u03b2 = +0.05 and \u22120.099999 at \u03b2 = \u22120.05, adding to zero within 1e-6 | +0.099999 and \u22120.099999, adding to exactly 0. **Hit** |",
+   "numbers": [
+    "0.099999",
+    "0.05",
+    "0.099999",
+    "0.05",
+    "0.099999",
+    "0.099999"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2135,
+   "section": "J4: running backward is the model with its keys reversed (2027-01-02)",
+   "text": "| controls | no velocity terms: the motion reversed alone returns it, below 1e-5; the packet travels more than 20 sites; (the one guess) at amplitude 0.1 it still returns, below 1e-5 | 4.1e-7; 57 to 86 sites; 3.6e-7. **H",
+   "numbers": [
+    "20",
+    "4.1e-7",
+    "57",
+    "86"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2142,
+   "section": "J4: running backward is the model with its keys reversed (2027-01-02)",
+   "text": "error, and it falls 32-fold each time the step is halved.",
+   "numbers": [
+    "32"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2146,
+   "section": "J4: running backward is the model with its keys reversed (2027-01-02)",
+   "text": "- **Post-hoc, worked by hand and not counted as a hit.** The paper size of what is left, T w\u2076 dt\u2075 / 72, gives 1.49e-7 for n = 2 and 3 (branch frequency",
+   "numbers": [
+    "72",
+    "1.49e-7"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2147,
+   "section": "J4: running backward is the model with its keys reversed (2027-01-02)",
+   "text": "w = 1.6289, T = 180) against 1.53e-7 found. For the free lattice (w = 2.0582, T = 120) it gives 4.05e-7 against 4.11e-7. The n = 2 and n = 3 misses",
+   "numbers": [
+    "1.6289",
+    "180",
+    "1.53e-7",
+    "2.0582",
+    "120",
+    "4.05e-7"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2156,
+   "section": "J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "text": "## J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "numbers": [
+    "2027",
+    "01",
+    "02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2179,
+   "section": "J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "text": "switches. It is exactly zero at the strengths where every switch falls at a still point of the swing: \u03ba = 2/\u221a15, 2/\u221a63, \u2026 (0.5164, 0.2520, \u2026, and",
+   "numbers": [
+    "15",
+    "63",
+    "0.5164",
+    "0.2520"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2180,
+   "section": "J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "text": "0.10013, next to the record's 0.1).",
+   "numbers": [
+    "0.10013"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2184,
+   "section": "J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "text": "| P1, the machine's turns, from its own code | A and B as the hand-off gives them, the backs their inverses. The inner wheel once round is a third of a turn about (\u22121, 1, \u22121)/\u221a3; twice round, \"no\" ends at (0, \u22121, 0); thr",
+   "numbers": [
+    "1.1e-16",
+    "120.000000",
+    "0.57735",
+    "0.57735",
+    "0.57735"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2186,
+   "section": "J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "text": "| P3, the formula | the rung's own stepping agrees with it through the whole inner wheel, below 1e-9; the exact solution agrees with it, below 1e-10, for \u03ba from 0.3 to 0.001 | 4.5e-14; 4.4e-12 (11 strengths). **Hit** |",
+   "numbers": [
+    "10",
+    "0.001",
+    "4.5e-14",
+    "4.4e-12",
+    "11"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2187,
+   "section": "J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "text": "| P4, the order | A before B against B before A: 89.3106\u00b0 at \u03ba = 0.3, 90.0001\u00b0 at 0.1. The rung as it stands: 89.3067\u00b0 at \u03ba = 0.3 (its own printout, not seen by this side); 89.99917\u00b0 at 0.1 (the record's 89.9992, post-ho",
+   "numbers": [
+    "89.3106",
+    "90.0001",
+    "89.3067",
+    "89.99917",
+    "89.9992",
+    "89.310645",
+    "90.000110",
+    "89.306671",
+    "89.999173"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2188,
+   "section": "J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "text": "| P5, soft pulses | the inner wheel's miss over \u03ba\u00b2, largest over a whole turn of the switching phase: 3.12 \u00b1 0.02 at \u03ba\u2080 = 0.01 and 0.001; within 10 per cent of 3.12 at 0.1 | 3.1238, 3.1234; 3.1623 (1.3 per cent above). *",
+   "numbers": [
+    "3.12",
+    "0.02",
+    "0.01",
+    "0.001",
+    "10",
+    "3.12",
+    "3.1238",
+    "3.1234",
+    "3.1623"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2189,
+   "section": "J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "text": "| P6, the switching points | at \u03ba = 0.5164 and 0.2520 the rung gives the machine's inner wheel exactly, miss below 1e-9; at \u03ba = 0.3 it does not (the guess: between 0.1 and 0.4 rad) | 1.5e-14 and 2.8e-14; 0.212. **Hit** |",
+   "numbers": [
+    "0.5164",
+    "0.2520",
+    "1.5e-14",
+    "2.8e-14"
+   ],
+   "status": [
+    "FAILED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2190,
+   "section": "J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "text": "| controls | along one axis (A then A back, B then B back): back to the start, below 1e-9 | 1.0e-14, 3.1e-15. **Hit** |",
+   "numbers": [
+    "1.0e-14"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2198,
+   "section": "J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "text": "- The deviation is accounted for to the last printed digit. The rung's own printout at its own \u03ba = 0.3, 89.306671\u00b0 where it predicted 90\u00b0, was predicted",
+   "numbers": [
+    "89.306671",
+    "90"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2199,
+   "section": "J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "text": "here before this side saw it. The record's 89.9992\u00b0 at \u03ba = 0.1 comes out too, once the rung's cutting of each pulse to whole steps is included. That",
+   "numbers": [
+    "89.9992"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2207,
+   "section": "J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "text": "- After the J5 run, the rung's own script was run as it stands. It printed \"89.306671 deg\", and its other numbers match the record: 0.300000, a drift",
+   "numbers": [
+    "89.306671",
+    "0.300000"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2208,
+   "section": "J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "text": "of 1.5e-14, +842%.",
+   "numbers": [
+    "1.5e-14",
+    "842"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2209,
+   "section": "J5: the crossed wheel is the model's D4 rung (2027-01-02)",
+   "text": "- The hand estimate of the leading term at \u03ba = 0.3 was 0.22 rad; found 0.212.",
+   "numbers": [
+    "0.22"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2219,
+   "section": "J3: the owner's three and the model's three roles (2027-01-02)",
+   "text": "## J3: the owner's three and the model's three roles (2027-01-02)",
+   "numbers": [
+    "2027",
+    "01",
+    "02"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2234,
+   "section": "J3: the owner's three and the model's three roles (2027-01-02)",
+   "text": "| P1, the clocks | the construction's own table has both_ways_check's seven clocks; they are a Fano plane; 168 renamings carry the model's triads onto them | yes; yes; 168. **Hit** |",
+   "numbers": [
+    "168"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2235,
+   "section": "J3: the owner's three and the model's three roles (2027-01-02)",
+   "text": "| P2, the namings | 48 give every key each name once; the model's 48 role colourings, carried over, are the same 48 under every one of the 168 renamings; 8 patterns, each named 6 ways | 48 of 279,936; the same under 168 ",
+   "numbers": [
+    "48",
+    "48",
+    "48",
+    "168",
+    "48",
+    "279",
+    "936",
+    "168",
+    "168",
+    "48",
+    "48"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2236,
+   "section": "J3: the owner's three and the model's three roles (2027-01-02)",
+   "text": "| P3, setting the clocks (the pass line) | each of the 48 sets the clocks in one of the 16 that keep the clock in every combination; all 16 reached, 3 to 1 | 16 reached, the same 16, 3 each. **Hit** |",
+   "numbers": [
+    "48",
+    "16",
+    "16",
+    "16",
+    "16"
+   ],
+   "status": [
+    "VERIFIED"
+   ]
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2237,
+   "section": "J3: the owner's three and the model's three roles (2027-01-02)",
+   "text": "| P4, the three | the three that set the clocks alike are one naming and its turns by a third | 48 of 48. **Hit** |",
+   "numbers": [
+    "48"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2238,
+   "section": "J3: the owner's three and the model's three roles (2027-01-02)",
+   "text": "| P5, backwards | swapping any two names runs every clock the other way; each of the 16 run fully backwards is among them | 48 of 48 for each swap; 16 of 16. **Hit** |",
+   "numbers": [
+    "16",
+    "48",
+    "48",
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2239,
+   "section": "J3: the owner's three and the model's three roles (2027-01-02)",
+   "text": "| P6, the construction's own | the owner's doubling at 8 parts is one of the 16, reached by 3 namings | (1, 1, \u22121, 1, 1, 1, \u22121), its table exactly; among the 16; 3. **Hit** |",
+   "numbers": [
+    "16",
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2240,
+   "section": "J3: the owner's three and the model's three roles (2027-01-02)",
+   "text": "| P7, the model's test | the model's normed-product test accepts the same 16; the census as it stands prints 16/128 and 48/48 | 16, the same; \"16/128 valid\", \"48/48\". **Hit** |",
+   "numbers": [
+    "16",
+    "16/128",
+    "48/48",
+    "16",
+    "16/128",
+    "48/48"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2241,
+   "section": "J3: the owner's three and the model's three roles (2027-01-02)",
+   "text": "| controls | no rule: 34,992 of 279,936 keep the clock (one in eight); the cross's rule, only the 2 placed: 3,072 namings, 384 keep it (one in eight); the other reading of forward: all reversed | 34,992; 3,072 and 384; a",
+   "numbers": [
+    "34",
+    "992",
+    "279",
+    "936",
+    "072",
+    "384",
+    "34",
+    "992",
+    "072",
+    "384"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2245,
+   "section": "J3: the owner's three and the model's three roles (2027-01-02)",
+   "text": "- On this side's definition, the owner's six arrangements on the seven clocks are the model's role colourings: the same 48, whichever way the two",
+   "numbers": [
+    "48"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2247,
+   "section": "J3: the owner's three and the model's three roles (2027-01-02)",
+   "text": "- Each of the 48 sets the seven clocks so that the clock is kept in every combination. The base's own test and the model's normed test pick out the same",
+   "numbers": [
+    "48"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2248,
+   "section": "J3: the owner's three and the model's three roles (2027-01-02)",
+   "text": "16 settings.",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2255,
+   "section": "J3: the owner's three and the model's three roles (2027-01-02)",
+   "text": "- The owner's doubling at 8 parts is one of the 16, reached by 3 namings.",
+   "numbers": [
+    "16"
+   ],
+   "status": []
+  },
+  {
+   "file": "./05_exploratory/TRIAD_CHAIN_NOTE.md",
+   "line": 2258,
+   "section": "J3: the owner's three and the model's three roles (2027-01-02)",
+   "text": "- **Known.** Classical. There are 16 good orientations of 128, and 480 octonion tables. `00_START_HERE/PROVENANCE.md` \u00a76aa calls the role-colouring",
+   "numbers": [
+    "16",
+    "128",
+    "480"
    ],
    "status": []
   },
@@ -43788,6 +44459,15 @@
    "docstring": " crossed_machine_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"yes, build the crossed wheel into the machine\".  THE MACHINE, as in whole_machine_test.py: places in a closed r"
   },
   {
+   "file": "./05_exploratory/crossed_rung_check.py",
+   "lines": 207,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 7,
+   "docstring": " crossed_rung_check.py -- part of the base, not yet joined to the model. J5 of JOINING.md: the crossed wheel is the model's D4 rung. Asked \"Should I add dated lines recording J2 to the model's Ladder "
+  },
+  {
    "file": "./05_exploratory/crossed_wheels_check.py",
    "lines": 37,
    "banner": false,
@@ -44103,6 +44783,15 @@
    "docstring": " return_test.py -- EXPLORATORY, not part of the model. The owner (2027-01-01): \"run everything backward once and see if the pages clear\". The machine of select_test.py (the six only; written pages pic"
   },
   {
+   "file": "./05_exploratory/reversed_key_check.py",
+   "lines": 114,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 5,
+   "docstring": " reversed_key_check.py -- part of the base, not yet joined to the model. J4 of JOINING.md: running backward is the model with its keys reversed. Asked \"Should I add dated lines recording J2 to the mod"
+  },
+  {
    "file": "./05_exploratory/room_check.py",
    "lines": 66,
    "banner": false,
@@ -44344,6 +45033,15 @@
    "fixes": [],
    "predictions": 0,
    "docstring": " texture_check.py -- EXPLORATORY, not part of the model. The owner (2026-12-31): \"The middle is every two spheres touching in all of the doubling until it's a full 3d sphere. So space inside ends up b"
+  },
+  {
+   "file": "./05_exploratory/three_roles_check.py",
+   "lines": 177,
+   "banner": false,
+   "blocked": false,
+   "fixes": [],
+   "predictions": 8,
+   "docstring": " three_roles_check.py -- part of the base, not yet joined to the model. J3 of JOINING.md: the owner's three and the model's three roles. Asked whether the three at 8 parts is \"a set of three keys that"
   },
   {
    "file": "./05_exploratory/threes_check.py",
@@ -46427,7 +47125,7 @@
   }
  ],
  "counts": {
-  "doc_claims": 3633,
-  "scripts": 305
+  "doc_claims": 3686,
+  "scripts": 308
  }
 }

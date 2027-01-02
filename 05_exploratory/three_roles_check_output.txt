@@ -1,0 +1,8 @@
+THE CLOCKS: the construction's table at 8 parts has both_ways_check's seven clocks: True;  every two keys in exactly one clock: True;  every two clocks share exactly one key: True;  renamings carrying the model's triads onto the clocks: 168
+THE NAMINGS: every key named 0, 1 and 2 once: 48 of 279936;  the model's 48 role colourings carried over are the same set under 168 of 168 renamings;  the model's reading sets the clocks as the base's: 48 of 48;  patterns: 8, each named in [6] ways
+SETTING THE CLOCKS: settings reached 16;  all among both_ways_check's 16 that keep the clock: True;  the same 16: True;  namings per setting: [(3, 16)]
+THE THREE: namings whose set of three is the naming and its turns by a third: 48 of 48
+BACKWARDS: every clock set the other way after swapping  0 and 1: 48 of 48,  0 and 2: 48 of 48,  1 and 2: 48 of 48;  each of the 16 run fully backwards is among them: 16 of 16
+THE CONSTRUCTION'S OWN: the doubling at 8 parts sets the clocks (1, 1, -1, 1, 1, 1, -1);  its table is exactly that setting's: True;  among the 16: True;  namings giving it: 3
+THE MODEL'S TEST: z1_d8_census.valid accepts 16 of 128 settings, carried over;  the same as both_ways_check's 16: True;  the census as it stands printed: 'P5 base rate: 16/128 valid' / 'P5 census: 48/48 role colorings induce valid octonion algebras'
+CONTROLS  no rule: 34992 of 279936 set the clocks well (each setting reached [2187] times);  the cross's rule: 3072 namings, 384 set the clocks well (each setting [24] times);  the other reading of forward: 16 settings, each the reverse of the first reading's: True, namings per setting [3]

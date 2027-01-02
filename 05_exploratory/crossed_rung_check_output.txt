@@ -1,0 +1,11 @@
+MACHINE (crossed_machine_test.turn): A, B, A back, B back against the matrices above: largest miss 1.1e-16;  the inner wheel once round: a turn of 120.000000 deg about (-0.57735, +0.57735, -0.57735);  INNER (A, B, A back, B back, A, B, A back, B back) from no: the page ends at (+0.000000, -1.000000, -0.000000);  three times round: -1 to 4.7e-16
+ONE TURN, the rung's node, kappa = 0.3, one pulse from each of the six starts: largest miss  A 5.8e-15,  B 1.2e-15,  A back 5.8e-15,  B back 1.2e-15
+ONE TURN, the rung's node, kappa = 0.1, one pulse from each of the six starts: largest miss  A 1.0e-14,  B 4.2e-15,  A back 1.0e-14,  B back 4.2e-15
+THE FORMULA against the rung's own stepping, the whole inner wheel, kappa = 0.3, six starts: largest difference 3.2e-14 of the state
+THE FORMULA against the rung's own stepping, the whole inner wheel, kappa = 0.1, six starts: largest difference 4.5e-14 of the state
+THE FORMULA against the exact solution (matrix exponential), the whole inner wheel, 11 kappas from 0.3 to 0.001: largest difference 4.4e-12
+THE ORDER, kappa = 0.3, from no: A then B against B then A 89.310645 deg (the formula 89.310645);  the rung as it stands (step 2e-4, pulses cut to 5.2358; R_i then R_j against R_j then R_i) 89.306671 deg (the formula 89.306671)
+THE ORDER, kappa = 0.1, from no: A then B against B then A 90.000110 deg (the formula 90.000110);  the rung as it stands (step 2e-4, pulses cut to 15.7078; R_i then R_j against R_j then R_i) 89.999173 deg (the formula 89.999173)
+THE INNER WHEEL in the rung, from no, miss against the machine:  kappa = 0.5164 (a switching point): 1.51e-14,  kappa = 0.3000: 2.12e-01,  kappa = 0.2520 (a switching point): 2.78e-14,  kappa = 0.1000: 3.19e-07
+SOFT PULSES, the formula: the inner wheel's miss from no over kappa^2, largest over one whole turn of the switching phase:  kappa_0 = 0.1: 3.1623,  kappa_0 = 0.01: 3.1238,  kappa_0 = 0.001: 3.1234
+CONTROLS, kappa = 0.3, six starts, miss against the start:  A then A back 1.0e-14,  B then B back 3.1e-15

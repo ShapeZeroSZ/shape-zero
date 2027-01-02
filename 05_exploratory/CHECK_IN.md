@@ -87,6 +87,10 @@ The full list is the table "What stands" in `THE_CONSTRUCTION.md`.
   and d553222, the bound reached in Wu and Duan's own box (all hit; `FOUR_DOUBLE_WHEELS_HANDOFF.md` §5). `record_check.py` now counts 25.
 - **Added 2027-01-01.** And 01d6feb, J1 of `JOINING.md`: the construction's tables against the model's (all hit). `record_check.py` counts 26.
 - **Added 2027-01-02.** And e7681bf, J2 of `JOINING.md`: the √2 against the model's D16 stretch (all hit). `record_check.py` counts 27.
+- **Added 2027-01-02.** And 7941cb3, J4 of `JOINING.md`: running backward with the keys reversed (all hit). `record_check.py` counts 28.
+- **Added 2027-01-02.** And f90c8aa, J5 of `JOINING.md`: the crossed wheel against the model's D4 rung (all hit). `record_check.py` counts 29.
+- **Added 2027-01-02.** And ca81057, J3 of `JOINING.md`: the owner's three against the model's three roles, on this side's definition (all
+  hit). `record_check.py` counts 30.
 
 ## Corrections kept in place
 

@@ -2106,3 +2106,156 @@ centre in three independent senses".
   wait for the owner's word.
 - **The owner's word, 2027-01-02.** Asked whether to add dated lines recording J2 to the model's Ladder Two document, or keep J2 in the exploratory folder for now and go on to J4 and J5, the owner (2027-01-02): "Keep it in the exploratory folder for now, I don't believe we have dimension, gravity or quantum elements yet and those matter and may change other results."
   So J2 stays in this folder.
+
+## J4: running backward is the model with its keys reversed (2027-01-02)
+
+Asked "Should I add dated lines recording J2 to the model's Ladder Two document, or keep J2 in the exploratory folder for now and go on to J4 and J5?",
+the owner said: "Keep it in the exploratory folder for now, I don't believe we have dimension, gravity or quantum elements yet and those matter and may
+change other results." Predictions were committed before any run (7941cb3). Script `reversed_key_check.py`, output `reversed_key_check_output.txt`. Its
+usage line was changed afterwards from "a few minutes" to "about a minute and a half".
+
+**What was asked.** The construction runs forward and backward through itself, and the machine runs backward by undoing every step. In the model three
+terms turn with the motion: the held key κ𝕁v, the scalar gauge term −βc(v₊ − v₋) and the gauge links c(W v₊ − W₋ v₋). If running backward is "the model
+with its keys reversed", then reversing the motion and those three keys should bring a packet back exactly, and reversing the motion alone should not.
+Everything was done with the model's own lattice, packets, links and stepping (`04_scripts/session/model.py`, read and not changed), and the asymmetry
+with gate 5's own measurement.
+
+**Worked out before the run.** Each term that turns with the motion is proportional to the velocity; every other term depends on position alone. So
+reversing the velocities and the keys together is an exact symmetry of the model's equations. The model's stepping method, RK4, then brings the packet back
+up to its own error. Its order, 4, is even, so the backward half cancels the forward half's leading error, and what is left should shrink as the fifth
+power of the step. JOINING.md's pass line says the fourth.
+
+| | predicted | found |
+|---|---|---|
+| P1, the keys reversed | back to the start in each run: miss below 1e-5 at the model's step, 0.02 | 1.1e-7 (n = 1), 1.5e-7 (n = 2), 1.5e-7 (n = 3). **Hit** |
+| P2, the order | halving the step divides the miss by 22.6 to 45.3 each time: the fifth power | by 32.0 every time, six of six: power 5.00. **Hit** |
+| P3, the motion reversed but not the keys | no return: miss above 0.1 | 1.87, 1.51, 1.42. **Hit** |
+| P4, every key reversed but one | no return: miss above 0.1 | n = 1: β left 1.97, κ left 0.33; n = 2: W left 0.84, κ left 0.82; n = 3: W left 1.14, κ left 1.05. **Hit** |
+| P5, the asymmetry with its key reversed | +0.099999 at β = +0.05 and −0.099999 at β = −0.05, adding to zero within 1e-6 | +0.099999 and −0.099999, adding to exactly 0. **Hit** |
+| controls | no velocity terms: the motion reversed alone returns it, below 1e-5; the packet travels more than 20 sites; (the one guess) at amplitude 0.1 it still returns, below 1e-5 | 4.1e-7; 57 to 86 sites; 3.6e-7. **Hit** |
+
+- **All hit,** the one guess included.
+- **What it means.**
+  - The model can run backward exactly, but only with its keys reversed too. Reversing the motion alone misses completely, and so does reversing every
+    key but one: each key is needed.
+  - With the keys reversed the packet comes back to about one part in ten million at the model's step. What is left is only the stepping method's own
+    error, and it falls 32-fold each time the step is halved.
+  - The direction asymmetry that β pins turns over exactly when β does.
+  - So in the model the construction's "backward" is running with the keys reversed. It is how a magnetic field behaves when time is reversed, which is
+    known.
+- **Post-hoc, worked by hand and not counted as a hit.** The paper size of what is left, T w⁶ dt⁵ / 72, gives 1.49e-7 for n = 2 and 3 (branch frequency
+  w = 1.6289, T = 180) against 1.53e-7 found. For the free lattice (w = 2.0582, T = 120) it gives 4.05e-7 against 4.11e-7. The n = 2 and n = 3 misses
+  agree to three places: the links turn the packet's colour and leave its frequencies alone.
+- **The pass line in JOINING.md** said the error shrinks as the fourth power of the step. It shrinks as the fifth. The line is kept as written, and the
+  correction is recorded beside it.
+- **Known.** The symmetry is standard for terms proportional to the velocity. So is the fifth power for an even-order method run forward and back, as this
+  side recalls it from the theory of adjoint methods; not looked up for this test. So, as with J1 and J2, the hits check the model's structure and the
+  bookkeeping, not nature.
+- **In this folder only,** at the owner's word under J2.
+
+## J5: the crossed wheel is the model's D4 rung (2027-01-02)
+
+J5 runs at the same word of the owner as J4 (the owner chose to keep J2 in this folder and go on to J4 and J5). Predictions were committed before any run
+(f90c8aa). Script `crossed_rung_check.py`, output `crossed_rung_check_output.txt`. Its usage line was changed afterwards from "about a minute and a half" to
+"about a minute".
+
+**What was asked.**
+- The double wheel has an inner wheel of two turns that cross at right angles. A is a quarter turn about one axis; B is a quarter turn about the axis
+  across it. For each turn of the outer wheel, the inner wheel goes A, B, A back, B back, twice over.
+- The model's D4 rung (`04_scripts/rungs/z1_d4_rung.py`) is a single node. Its motion is turned by a held key about one of two crossed axes, R_i or R_j,
+  for a set time: a pulse.
+- The question: are the machine's turns the rung's pulses? The machine's own code and the rung's own code were used, read and not changed.
+
+**Worked out before the run.**
+- **Which pulse is which turn.** A is a pulse about R_j with the key forward, and A back is the same pulse with the key reversed. B is a pulse about R_i
+  with the key reversed, and B back is the same pulse with the key forward. So "back" is the key reversed, as J4 found for the whole model.
+- **An exact formula for the rung's node (this side's, on paper).** The node carries the page the rung reads, and a hidden partner that turns the other
+  way round. The rung's start has none of the partner.
+  - One pulse turns the page exactly as the machine's turn does, however strong the key. A little leaks into the hidden partner, rising and falling with
+    the node's own fast swing.
+  - When the key switches to the crossed axis, the leak comes back into the page turned the other way. That is the rung's "finite-κ deviation". Along one
+    axis it comes back without turning anything.
+  - So the deviation is a switching effect. It shrinks as the square of the key's strength κ, and it rises and falls with the swing's phase at the
+    switches. It is exactly zero at the strengths where every switch falls at a still point of the swing: κ = 2/√15, 2/√63, … (0.5164, 0.2520, …, and
+    0.10013, next to the record's 0.1).
+
+| | predicted | found |
+|---|---|---|
+| P1, the machine's turns, from its own code | A and B as the hand-off gives them, the backs their inverses. The inner wheel once round is a third of a turn about (−1, 1, −1)/√3; twice round, "no" ends at (0, −1, 0); three times round, −1 | 1.1e-16; 120.000000° about (−0.57735, +0.57735, −0.57735); (0, −1, 0); −1 to 4.7e-16. **Hit** |
+| P2, one turn | each single pulse is the machine's turn exactly: all four turns, six starts, miss below 1e-9, at κ = 0.3 and 0.1 | largest 1.0e-14. **Hit** |
+| P3, the formula | the rung's own stepping agrees with it through the whole inner wheel, below 1e-9; the exact solution agrees with it, below 1e-10, for κ from 0.3 to 0.001 | 4.5e-14; 4.4e-12 (11 strengths). **Hit** |
+| P4, the order | A before B against B before A: 89.3106° at κ = 0.3, 90.0001° at 0.1. The rung as it stands: 89.3067° at κ = 0.3 (its own printout, not seen by this side); 89.99917° at 0.1 (the record's 89.9992, post-hoc) | 89.310645°, 90.000110°; 89.306671°, 89.999173°. **Hit** |
+| P5, soft pulses | the inner wheel's miss over κ², largest over a whole turn of the switching phase: 3.12 ± 0.02 at κ₀ = 0.01 and 0.001; within 10 per cent of 3.12 at 0.1 | 3.1238, 3.1234; 3.1623 (1.3 per cent above). **Hit** |
+| P6, the switching points | at κ = 0.5164 and 0.2520 the rung gives the machine's inner wheel exactly, miss below 1e-9; at κ = 0.3 it does not (the guess: between 0.1 and 0.4 rad) | 1.5e-14 and 2.8e-14; 0.212. **Hit** |
+| controls | along one axis (A then A back, B then B back): back to the start, below 1e-9 | 1.0e-14, 3.1e-15. **Hit** |
+
+- **All hit,** the guess included.
+- **What it means.**
+  - The owner's crossed inner wheel and the model's D4 rung are the same turns. Each of the machine's four turns is one pulse of the rung, exactly, at any
+    key strength. Turning back is running the same key reversed.
+  - The wheel's whole round (A, B, A back, B back, twice over) comes out of the rung exactly at the switching points. Elsewhere it comes out within the
+    rung's own finite-κ deviation, which shrinks as κ².
+  - The deviation is accounted for to the last printed digit. The rung's own printout at its own κ = 0.3, 89.306671° where it predicted 90°, was predicted
+    here before this side saw it. The record's 89.9992° at κ = 0.1 comes out too, once the rung's cutting of each pulse to whole steps is included. That
+    one is post-hoc.
+- **The rung's recorded miss: a reading, this side's.**
+  - The record says "the finite-κ deviation is an oscillating switching artifact, not the predicted power law".
+  - It is a switching effect, as the record says, and it does oscillate. But its size follows a power law, κ², and the oscillation has zeros at known
+    strengths.
+  - The record is not changed. Whether to add this reading to it is the owner's decision.
+- **Post-hoc, not counted.**
+  - After the J5 run, the rung's own script was run as it stands. It printed "89.306671 deg", and its other numbers match the record: 0.300000, a drift
+    of 1.5e-14, +842%.
+  - The hand estimate of the leading term at κ = 0.3 was 0.22 rad; found 0.212.
+  - The inner wheel once round is a third of a turn, and three rounds give −1: the page comes back with its sign turned. So a "three" appears in the
+    machine's own geometry. This is noted for J3, not claimed.
+- **Known.**
+  - The pieces are standard. A key proportional to the velocity turns a two-part state exactly; that is Larmor's result. The hidden partner is what
+    physicists call the counter-rotating part, which the "rotating-wave" picture drops.
+  - That its effect vanishes when pulses start and stop at the right phase is likely known in pulse design; this side has not looked it up.
+  - As with J1, J2 and J4, the hits check the model's structure and the bookkeeping, not nature.
+- **In this folder only,** at the owner's word under J2.
+
+## J3: the owner's three and the model's three roles (2027-01-02)
+
+The owner left the definition to this side: "I would say I don't know and that's why I'm using AI for this." Then: "Yes please, open the pull request and
+go on to J3". Predictions were committed before any run (ca81057). Script `three_roles_check.py`, output `three_roles_check_output.txt`.
+
+**The definition, this side's.**
+- At 8 parts the owner's three is a clock: three keys, each the difference of the other two. There are seven clocks.
+- Naming a clock's three keys 0, 1 and 2 is one of the owner's six arrangements. Forward is the base's own reading: 0 then 1 gives 2.
+- The model's three roles sit in the same places, one to a key on each triad. A role colouring is a naming in which every key is named 0 once, 1 once and
+  2 once over its three clocks. This side reads that as the owner's "All six matter as they all are perspectives".
+- **Not tested:** which of 0, 1 and 2 is observer, observed or observation. Every pairing gives the same counts. This side's reading: 2, the difference,
+  is observation, the relation between the other two.
+
+| | predicted | found |
+|---|---|---|
+| P1, the clocks | the construction's own table has both_ways_check's seven clocks; they are a Fano plane; 168 renamings carry the model's triads onto them | yes; yes; 168. **Hit** |
+| P2, the namings | 48 give every key each name once; the model's 48 role colourings, carried over, are the same 48 under every one of the 168 renamings; 8 patterns, each named 6 ways | 48 of 279,936; the same under 168 of 168; the model's reading agrees 48 of 48; 8 patterns of 6. **Hit** |
+| P3, setting the clocks (the pass line) | each of the 48 sets the clocks in one of the 16 that keep the clock in every combination; all 16 reached, 3 to 1 | 16 reached, the same 16, 3 each. **Hit** |
+| P4, the three | the three that set the clocks alike are one naming and its turns by a third | 48 of 48. **Hit** |
+| P5, backwards | swapping any two names runs every clock the other way; each of the 16 run fully backwards is among them | 48 of 48 for each swap; 16 of 16. **Hit** |
+| P6, the construction's own | the owner's doubling at 8 parts is one of the 16, reached by 3 namings | (1, 1, −1, 1, 1, 1, −1), its table exactly; among the 16; 3. **Hit** |
+| P7, the model's test | the model's normed-product test accepts the same 16; the census as it stands prints 16/128 and 48/48 | 16, the same; "16/128 valid", "48/48". **Hit** |
+| controls | no rule: 34,992 of 279,936 keep the clock (one in eight); the cross's rule, only the 2 placed: 3,072 namings, 384 keep it (one in eight); the other reading of forward: all reversed | 34,992; 3,072 and 384; all reversed. **Hit** |
+
+- **All hit.**
+- **What it means.**
+  - On this side's definition, the owner's six arrangements on the seven clocks are the model's role colourings: the same 48, whichever way the two
+    labellings are matched.
+  - Each of the 48 sets the seven clocks so that the clock is kept in every combination. The base's own test and the model's normed test pick out the same
+    16 settings.
+  - The 3 to 1 is exactly the owner's third of a turn: renaming 0 → 1 → 2 → 0 on every clock at once changes nothing in how the clocks are set. Swapping
+    two names, as in the owner's "Backwards would be 1,0,2", runs every clock the other way: the whole piano played backwards.
+  - **The owner's two figures.** On the cross the 2 is special; on the almond all three are alike ("The construction uses both, and which holds where has
+    not been settled", above). Placing only the 2 with care, so that every key is the difference once, keeps the clock one time in eight: no better than
+    no rule at all. What keeps it every time is the almond's rule, every key taking every name. So for setting the seven clocks at 8 parts, it is the
+    almond's.
+  - The owner's doubling at 8 parts is one of the 16, reached by 3 namings.
+  - J5 noted a third of a turn in the machine's inner wheel. Here a third of a turn is what the setting of the clocks forgets. Both are the same
+    elementary symmetry of three things alike; that is all this side claims.
+- **Known.** Classical. There are 16 good orientations of 128, and 480 octonion tables. `00_START_HERE/PROVENANCE.md` §6aa calls the role-colouring
+  correspondence "plausibly forced by how proper role colourings are constructed". So a pass was expected. What is new is only the identification in the
+  owner's terms, and the control that the 2 alone does not do it. As before, the hits check the structure and the bookkeeping, not nature.
+- **In this folder only,** at the owner's word under J2.
