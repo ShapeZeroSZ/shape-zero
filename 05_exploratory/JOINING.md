@@ -80,6 +80,7 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - *Cost.* Small.
 - *Result, 2027-01-02.* Run: all predictions hit. See the table "Where they already meet" above and `TRIAD_CHAIN_NOTE.md`, "J2: the √2 is the
   model's D16 stretch".
+- *The owner's word, 2027-01-02.* Asked whether to add dated lines recording J2 to the model's Ladder Two document, or keep J2 in the exploratory folder for now and go on to J4 and J5, the owner (2027-01-02): "Keep it in the exploratory folder for now, I don't believe we have dimension, gravity or quantum elements yet and those matter and may change other results." So J2 stays here, not written into the model.
 
 **J4. Running backward is the model with its keys reversed.**
 - *Claim.* The construction "can run forward and backwards through itself", and the machine runs backward by reversing every step. In the model, the terms
@@ -175,6 +176,8 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
   are settled; J3's needs the owner. J8 and J9 wait for an idea that can fail.
 - **Added 2027-01-02.** The owner has answered for J3 (above): the definition is this side's to propose. J2 is being run next.
 - **Added 2027-01-02.** J2 has been run: all hit. Next, as planned: J4 and J5.
+- **Added 2027-01-02.** The owner: dimension, gravity and quantum elements are not in yet, "and those matter and may change other results" (under
+  J2). So every join stays in this folder for now, whatever its result; none is written into the model.
 - **Each test, as before.** Predictions and misses committed first. Run. Then record hits and misses in `TRIAD_CHAIN_NOTE.md`, with the owner's words where
   given.
 - **Model documents.** Untouched until a join passes, the result is reported, and the owner says so. A failed join is recorded as a failure and not

@@ -2104,3 +2104,5 @@ centre in three independent senses".
   domain must be the same one. So this is very likely the model's polynomial, written out: 1 − 4t² = 1 − 4u₃ + 4u₁² + 4u₃² + 4u₄² − 4u₁²u₃ + 4u₂²u₃ − 8u₁u₂u₄.
 - **Not written into the model.** The formula, the wider ranges and the written-out polynomial would back or sharpen LADDER_TWO.md §4, §5 and §6a. They
   wait for the owner's word.
+- **The owner's word, 2027-01-02.** Asked whether to add dated lines recording J2 to the model's Ladder Two document, or keep J2 in the exploratory folder for now and go on to J4 and J5, the owner (2027-01-02): "Keep it in the exploratory folder for now, I don't believe we have dimension, gravity or quantum elements yet and those matter and may change other results."
+  So J2 stays in this folder.
