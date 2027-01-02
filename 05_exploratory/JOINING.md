@@ -37,6 +37,7 @@ otherwise.
 | the √2 for each doubling, the owner's prediction, proved (added 2027-01-02) | the D16 distortion σ_max(L_a), sampled 1.128 to 1.411 | `stretch_ceiling_check.py` (J2), predictions first (e7681bf) | **the ceiling.** σ_max² = 1 + 2t with t = \|Im p × Im q\|, at most ½, so σ_max is at most √2. √2 is reached only at the invariants (0, 0, ½, 0), the point the model calls the zero-divisor point. All predictions hit. Reported, **not written into the model** |
 | the machine runs backward by undoing every step (added 2027-01-02) | the model run backward: velocities reversed, and the keys κ, β and W reversed | `reversed_key_check.py` (J4), predictions first (7941cb3) | **backward is the reversed key.** With the keys reversed the packet returns to about 1e-7 at the model's step, the rest shrinking as the fifth power of the step; the motion reversed alone, or all keys but one, misses completely. Reported, **not written into the model** |
 | the crossed wheel's four turns, A, B, A back and B back (added 2027-01-02) | the model's D4 rung: pulses about R_j and R_i, the key forward or reversed | `crossed_rung_check.py` (J5), predictions first (f90c8aa) | **each turn is one pulse, exactly, at any key strength; "back" is the key reversed.** The whole inner wheel comes out exactly at κ = 2/√(16m² − 1), and elsewhere within the rung's finite-κ deviation, which shrinks as κ². The rung's own printout at κ = 0.3, 89.306671°, was predicted before it was seen. Reported, **not written into the model** |
+| the owner's six arrangements of 0, 1 and 2 on the seven clocks (added 2027-01-02) | the model's role colourings: observer, observed and observation on each triad, every point taking every role | `three_roles_check.py` (J3), on this side's definition, predictions first (ca81057) | **the same 48, 3 to 1 onto the same 16 settings.** The three in each are one naming turned by a third; swapping two names runs every clock backwards. The 2 alone keeps the clock one time in eight; all three names alike keep it every time. Which name is which role is not tested. Reported, **not written into the model** |
 | one key held, and moves by two other keys | the model's J-compatible turnings at D8, u(4) | `two_key_moves_check.py`, with the model's `04_scripts/session/d8_passivity_targets.py` | the same 16-dimensional space. Known algebra |
 | a J that holds no single key | the open question: can J-compatibility be derived, or weakened to admit the D8 rung's second generator? | `second_generator_test.py`, predictions first | 14 of 14 hit: such a J admits both generators, the price being u(2) in place of su(3). Reported, **not written into the model**; it waits for the owner's word |
 
@@ -135,6 +136,8 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - *Pass.* The 48 come out 3 to 1 onto the 16.
 - *Fail.* Any other count.
 - *Cost.* Small.
+- *Result, 2027-01-02.* Run, on this side's definition: all predictions hit. See the table "Where they already meet" above and
+  `TRIAD_CHAIN_NOTE.md`, "J3: the owner's three and the model's three roles". Which of 0, 1 and 2 is which role is not settled by it.
 
 **J6. The model's lattice carries one try.**
 - *Claim.* The double wheel finds one place in four in one try, for sure (`one_try_test.py`). The model's node at D8 is four complex parts (n = 4), and
@@ -189,6 +192,8 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - **Added 2027-01-02.** J4 has been run: all hit. Next, as planned: J5.
 - **Added 2027-01-02.** J5 has been run: all hit. J1, J2, J4 and J5 are done. Next, as planned: J3, J6 and J7, once their definitions
   are settled. J3's is this side's to propose, at the owner's answer above.
+- **Added 2027-01-02.** The owner: "Yes please, open the pull request and go on to J3". J3 has been run, on this side's definition: all
+  hit. Next, as planned: J6 and J7, once their definitions are settled.
 - **Each test, as before.** Predictions and misses committed first. Run. Then record hits and misses in `TRIAD_CHAIN_NOTE.md`, with the owner's words where
   given.
 - **Model documents.** Untouched until a join passes, the result is reported, and the owner says so. A failed join is recorded as a failure and not

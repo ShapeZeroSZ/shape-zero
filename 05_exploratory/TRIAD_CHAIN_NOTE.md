@@ -2215,3 +2215,47 @@ J5 runs at the same word of the owner as J4 (the owner chose to keep J2 in this 
   - That its effect vanishes when pulses start and stop at the right phase is likely known in pulse design; this side has not looked it up.
   - As with J1, J2 and J4, the hits check the model's structure and the bookkeeping, not nature.
 - **In this folder only,** at the owner's word under J2.
+
+## J3: the owner's three and the model's three roles (2027-01-02)
+
+The owner left the definition to this side: "I would say I don't know and that's why I'm using AI for this." Then: "Yes please, open the pull request and
+go on to J3". Predictions were committed before any run (ca81057). Script `three_roles_check.py`, output `three_roles_check_output.txt`.
+
+**The definition, this side's.**
+- At 8 parts the owner's three is a clock: three keys, each the difference of the other two. There are seven clocks.
+- Naming a clock's three keys 0, 1 and 2 is one of the owner's six arrangements. Forward is the base's own reading: 0 then 1 gives 2.
+- The model's three roles sit in the same places, one to a key on each triad. A role colouring is a naming in which every key is named 0 once, 1 once and
+  2 once over its three clocks. This side reads that as the owner's "All six matter as they all are perspectives".
+- **Not tested:** which of 0, 1 and 2 is observer, observed or observation. Every pairing gives the same counts. This side's reading: 2, the difference,
+  is observation, the relation between the other two.
+
+| | predicted | found |
+|---|---|---|
+| P1, the clocks | the construction's own table has both_ways_check's seven clocks; they are a Fano plane; 168 renamings carry the model's triads onto them | yes; yes; 168. **Hit** |
+| P2, the namings | 48 give every key each name once; the model's 48 role colourings, carried over, are the same 48 under every one of the 168 renamings; 8 patterns, each named 6 ways | 48 of 279,936; the same under 168 of 168; the model's reading agrees 48 of 48; 8 patterns of 6. **Hit** |
+| P3, setting the clocks (the pass line) | each of the 48 sets the clocks in one of the 16 that keep the clock in every combination; all 16 reached, 3 to 1 | 16 reached, the same 16, 3 each. **Hit** |
+| P4, the three | the three that set the clocks alike are one naming and its turns by a third | 48 of 48. **Hit** |
+| P5, backwards | swapping any two names runs every clock the other way; each of the 16 run fully backwards is among them | 48 of 48 for each swap; 16 of 16. **Hit** |
+| P6, the construction's own | the owner's doubling at 8 parts is one of the 16, reached by 3 namings | (1, 1, −1, 1, 1, 1, −1), its table exactly; among the 16; 3. **Hit** |
+| P7, the model's test | the model's normed-product test accepts the same 16; the census as it stands prints 16/128 and 48/48 | 16, the same; "16/128 valid", "48/48". **Hit** |
+| controls | no rule: 34,992 of 279,936 keep the clock (one in eight); the cross's rule, only the 2 placed: 3,072 namings, 384 keep it (one in eight); the other reading of forward: all reversed | 34,992; 3,072 and 384; all reversed. **Hit** |
+
+- **All hit.**
+- **What it means.**
+  - On this side's definition, the owner's six arrangements on the seven clocks are the model's role colourings: the same 48, whichever way the two
+    labellings are matched.
+  - Each of the 48 sets the seven clocks so that the clock is kept in every combination. The base's own test and the model's normed test pick out the same
+    16 settings.
+  - The 3 to 1 is exactly the owner's third of a turn: renaming 0 → 1 → 2 → 0 on every clock at once changes nothing in how the clocks are set. Swapping
+    two names, as in the owner's "Backwards would be 1,0,2", runs every clock the other way: the whole piano played backwards.
+  - **The owner's two figures.** On the cross the 2 is special; on the almond all three are alike ("The construction uses both, and which holds where has
+    not been settled", above). Placing only the 2 with care, so that every key is the difference once, keeps the clock one time in eight: no better than
+    no rule at all. What keeps it every time is the almond's rule, every key taking every name. So for setting the seven clocks at 8 parts, it is the
+    almond's.
+  - The owner's doubling at 8 parts is one of the 16, reached by 3 namings.
+  - J5 noted a third of a turn in the machine's inner wheel. Here a third of a turn is what the setting of the clocks forgets. Both are the same
+    elementary symmetry of three things alike; that is all this side claims.
+- **Known.** Classical. There are 16 good orientations of 128, and 480 octonion tables. `00_START_HERE/PROVENANCE.md` §6aa calls the role-colouring
+  correspondence "plausibly forced by how proper role colourings are constructed". So a pass was expected. What is new is only the identification in the
+  owner's terms, and the control that the 2 alone does not do it. As before, the hits check the structure and the bookkeeping, not nature.
+- **In this folder only,** at the owner's word under J2.
