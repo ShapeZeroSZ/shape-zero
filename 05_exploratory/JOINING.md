@@ -38,6 +38,7 @@ otherwise.
 | the machine runs backward by undoing every step (added 2027-01-02) | the model run backward: velocities reversed, and the keys κ, β and W reversed | `reversed_key_check.py` (J4), predictions first (7941cb3) | **backward is the reversed key.** With the keys reversed the packet returns to about 1e-7 at the model's step, the rest shrinking as the fifth power of the step; the motion reversed alone, or all keys but one, misses completely. Reported, **not written into the model** |
 | the crossed wheel's four turns, A, B, A back and B back (added 2027-01-02) | the model's D4 rung: pulses about R_j and R_i, the key forward or reversed | `crossed_rung_check.py` (J5), predictions first (f90c8aa) | **each turn is one pulse, exactly, at any key strength; "back" is the key reversed.** The whole inner wheel comes out exactly at κ = 2/√(16m² − 1), and elsewhere within the rung's finite-κ deviation, which shrinks as κ². The rung's own printout at κ = 0.3, 89.306671°, was predicted before it was seen. Reported, **not written into the model** |
 | the owner's six arrangements of 0, 1 and 2 on the seven clocks (added 2027-01-02) | the model's role colourings: observer, observed and observation on each triad, every point taking every role | `three_roles_check.py` (J3), on this side's definition, predictions first (ca81057) | **the same 48, 3 to 1 onto the same 16 settings.** The three in each are one naming turned by a third; swapping two names runs every clock backwards. The 2 alone keeps the clock one time in eight; all three names alike keep it every time. Which name is which role is not tested. Reported, **not written into the model** |
+| the double wheel's one try: one place in four, for sure (added 2027-01-02) | a node of four complex parts (D8), a small packet, and standing lumps held by the model's own well | `lattice_try_check.py` (J6), on this side's definition, predictions first (23299e9) | **the lattice carries it.** 0.9998 of the energy comes out in the hidden part, at each of the four places, with no link. The look is what the well does to a small packet that passes a lump. Sure only for a searcher small beside the lumps; the rows are set up by hand; known for waves. Reported, **not written into the model** |
 | one key held, and moves by two other keys | the model's J-compatible turnings at D8, u(4) | `two_key_moves_check.py`, with the model's `04_scripts/session/d8_passivity_targets.py` | the same 16-dimensional space. Known algebra |
 | a J that holds no single key | the open question: can J-compatibility be derived, or weakened to admit the D8 rung's second generator? | `second_generator_test.py`, predictions first | 14 of 14 hit: such a J admits both generators, the price being u(2) in place of su(3). Reported, **not written into the model**; it waits for the owner's word |
 
@@ -155,6 +156,12 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
 - *Fail.* Below that, because of dispersion, the held key's splitting, or non-linearity.
 - *Known.* The search is known; whether the model's links carry it cleanly is not.
 - *Cost.* Moderate. The model's gates cover node sizes 1 to 3, so n = 4 would be new there.
+- *Definition, this side's, 2027-01-02.* The owner: "Yes please, go on to J6". The look is the meeting of J7: a small packet passes through a row of standing lumps
+  that are all in the hidden part. The well feels one size over all the parts, so it turns the lumps' own part further than the rest. The turn back is a second row, in
+  the searcher's own even mix. No link is used.
+- *Result, 2027-01-02.* **It passes.** `lattice_try_check.py`, predictions first (23299e9). At each of the four places 0.9998 of the energy comes out in the hidden part.
+  Missed: three of the four numbers for a stronger searcher, and one for low lumps that stand too close. The try is sure only while the searcher is small beside what
+  it meets. It is what waves do, and the rows are set up by hand. See `TRIAD_CHAIN_NOTE.md`, "J6: the model's lattice carries one try".
 
 **J7. The square rule and the model's triad.**
 - *Claim.* The square rule here comes from a whole split in three, given that chance goes by amount alone (`SQUARE_RULE.md`). With a split in two, rules other
@@ -184,6 +191,7 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
   - `CHECK_IN.md` proposes a test: do the couplings that keep step with a clock holding one key form exactly the model's classes?
   - `second_generator_test.py` then showed that a J holding no single key also works, at a price.
 - *What is needed.* A way to decide between a held key and none, from the construction. Until then the clock test would move the premise, not remove it.
+- *Added 2027-01-02.* The idea proposed under J9 bears on this. There the held key is what leaves three directions, and not nine.
 
 **J9. Does the owner's base give the model's base?**
 - *Where it stands.*
@@ -194,6 +202,31 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
   Together that is the model's one time and three space.
 - *What is needed.* A mechanism that places nodes side by side from the algebra, not only inside one node. Nothing here yet does that. This is the model's
   largest open question, and no result here bears on it.
+- *An idea that can fail, this side's, 2027-01-02. Not run; it waits for the owner's word.* (The owner, asked whether to look for one: "Yes".)
+  - *From the construction.* The rule ℓ x = x⁻¹ ℓ says that what carries the whole forward carries its inversion back. Read x as one step to the next place. Then, of
+    two parts, one steps forward while the other steps back.
+  - *In the model.* Such steps are there already: its links (`00_START_HERE/MODEL_SPEC.md` §3). For a node of two complex parts (n = 2), passivity allows ten independent kinds;
+    those that respect the held key J are four. The case of two directions was worked out on paper and "not simulated" (§1c there; row 15 of `UNIVERSAL_RELATIONS.md`). How many
+    directions links can open was not asked.
+  - *The question.* Offer a node every kind of step that passivity allows, each along a direction of its own, and choose none. In how many directions does a wave that
+    starts at rest run, at a speed that does not fade as the wave is made longer?
+  - *Pass.* At the model's own κ: exactly three that pull the two parts apart, all at one speed, and one step that both parts take together, just as fast. The other six
+    fade as the wave gets longer. With κ = 0: nine, at uneven speeds. For nodes of one, three and four complex parts, at
+    the model's κ: none, eight and fifteen, the last two uneven.
+  - *Fail.* Any other number than three, or three at different speeds, or others that do not fade. It is then recorded as a failure. And if another
+    node gives three at one speed as well, the two is not what makes it.
+  - *What a pass would say.* Three directions come from a thing of two parts with one key held. The model now takes the three from orbits and gravity (`00_START_HERE/MODEL_SPEC.md` §4) and
+    the held key from a separate principle. They would be one fact, and J8 and J9 one question.
+  - *What a pass would not say.*
+    - *Where places come from.* A place here is only a count of steps taken, and the counting is put in by this side.
+    - *That the other directions are gone.* They fade for long waves. The model's springs tie neighbours in every direction offered, so a short wave can still run along any of them.
+  - *The price, on paper already.* A node of eight real parts cannot have both three directions and three colours. Running in three directions at one speed, it keeps
+    at most u(2), which has no room for colour; with three colours alike, it has one direction. Both together need twelve real parts: two times three complex ones.
+  - *Known.* That space has three directions because it is built from yes-or-no things: C. F. von Weizsäcker, 1954, as a suggestion (told by H. Lyre, https://arxiv.org/abs/quant-ph/0309183).
+    Three, proved from stated assumptions: Müller and Masanes, 2013 (https://arxiv.org/abs/1206.0630). Two-part things stepping on a lattice: Bialynicki-Birula, 1994
+    (https://arxiv.org/abs/hep-th/9304070); D'Ariano and Perinotti, 2014 (https://arxiv.org/abs/1306.1934). The ten as four and six: Fronsdal (told by Vasiliev, https://arxiv.org/abs/0707.1085).
+    Open is only whether this model does it by its own rules, with its held key as the reason.
+  - *How sure.* The formulas for single waves have been worked through on paper, and they say it passes. The lattice has not been run.
 
 ## Order and rules
 
@@ -211,6 +244,9 @@ this folder. Results go in `TRIAD_CHAIN_NOTE.md`. A model document changes only 
   hit. Next, as planned: J6 and J7, once their definitions are settled.
 - **Added 2027-01-02.** The owner: "Yes please, go on to J7". J7 has been run, twice, on this side's definition: **it does not pass**. It is the first join
   that fails, and it is recorded as a failure. Next, as planned: J6, once its definition is settled.
+- **Added 2027-01-02.** The owner: "Yes please, go on to J6". J6 has been run, on this side's definition: **it passes**, with four numbers missed beside the pass line.
+  J1 to J7 have now all been run: six pass and J7 does not. What is left are J8 and J9, which wait for an idea that can fail.
+- **Added 2027-01-02.** The owner: "Yes", to looking for a testable idea for J9. One is proposed under J9. It has not been run, and waits for the owner's word.
 - **Each test, as before.** Predictions and misses committed first. Run. Then record hits and misses in `TRIAD_CHAIN_NOTE.md`, with the owner's words where
   given.
 - **Model documents.** Untouched until a join passes, the result is reported, and the owner says so. A failed join is recorded as a failure and not

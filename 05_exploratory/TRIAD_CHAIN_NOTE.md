@@ -2402,3 +2402,68 @@ observer: 1 (0.1, 0.1), 2 (0.2, 0.2), 5 (0.35, 0.2), 3 (0.8, 0.2), 6 (0.8, 0.3).
   - Lumps 0.1 to 0.8 high are far larger than the 0.001 of the model's usual tests. Links and three dimensions are left out.
 - **For the model.** Open thread B-4 stands as it was: the model does not derive the Born rule. Nothing was written into the model.
 - **In this folder only,** at the owner's word under J2.
+
+## J6: the model's lattice carries one try (2027-01-02)
+
+The owner: "Yes please, go on to J6". Predictions were committed before any run (23299e9). Script `lattice_try_check.py`, output
+`lattice_try_check_output.txt`. What counts as the look was this side's to define.
+
+**The question.** The double wheel finds one place in four in one try, for sure (`one_try_test.py`). Can the model's lattice do the same, with the look made
+from the model's own terms and not by a link set by hand?
+
+**The look, this side's definition.** It is the meeting of J7. The searcher is a small packet, an even mix of the four parts of a node. It passes through a row
+of four standing lumps, all in the hidden part. The well feels one size over all the parts together. A little more in the lump's own part changes that size
+at once; a little in another part stands at right angles to the lump, and does not. So the row turns the hidden part about half round against the other
+three. Then the searcher passes a second row, all in its own even mix. That is the turn back, and it is the same wherever the hidden part is. No link is used.
+
+![one try in the lattice](lattice_try.png)
+
+*One passage, followed on its way (`lattice_try_picture.py`). A picture of the run, not a test.*
+
+| | predicted | found |
+|---|---|---|
+| P1, the try. The pass line: 0.99 of the energy sent in comes out in the hidden part, at each of the four places | passes, 0.999 or more | **0.9998** at each, in 12 lattices of 12. **Hit** |
+| P2, the look alone | every part keeps 0.25; the hidden part is turned 184° | 0.2500 each; 184.2°. **Hit** |
+| P2, the turn back alone | 0.25 each | 0.2500 each. **Hit** |
+| P3, a second row in another even mix | the hidden part comes out empty, and one wrong part full | 0.0000 and 0.996, three times of three. **Hit** |
+| P4, the hidden row in a random mix that holds a quarter of the searcher | everything comes out in that mix | 0.99999, twice of two. **Hit** |
+| P5, rows of 1, 2, 3, 5, 6 lumps | 0.462, 0.827, 0.988, 0.975, 0.766 | 0.462, 0.826, 0.988, 0.975, 0.770. **Hit** |
+| P5, other heights: 0.3 and 0.5 with four lumps; 0.6 with three; 0.2 with six | 0.999, 0.997; 1.000; 1.000 | 0.999, 0.997; 1.000: **hit**. 0.990 for the last: **missed** |
+| P6, one in 2, 3, 5, 6, 8, 16 places | 0.504, 0.927, 0.968, 0.907, 0.780, 0.472 | 0.504, 0.927, 0.968, 0.906, 0.781, 0.472. **Hit** |
+| P6, two places with a quarter of a turn, three with a third | 0.995 or more | 0.9991; 0.9992. **Hit** |
+| P7, a stronger searcher, 0.01, 0.03, 0.05 and 0.1 high (the lumps are 0.4) | 0.999 or more, twice; 0.998 or more; 0.985 or more | 0.9997: **hit**. 0.997, 0.979, 0.930: **missed, all three** |
+| P8, what the look leaves in the lumps outside their own mix | under 0.00001; then about 0.0001 after the searcher of 0.05, and 0.002 after that of 0.1 | 0.00000015; 0.0002; 0.003. **Hit** |
+| Controls: the model's own class and step; read again later; what comes out is what went in | the same within 0.0005; within 0.0005; within 0.001 | 0.99991 against 0.99985; within 0.00003; within 0.00015. **Hit** |
+
+**Why the misses** (looked at after the run):
+- *Six lumps, 0.2 high.* Lumps this low are wide. At 30 nodes apart they disturb one another and give off a faint wave of their own, about 0.7 in a hundred of
+  the searcher's energy, and it arrives where the searcher is read. At 45 apart the same rows give 0.9999. In the main setting that wave is 0.002 in a hundred.
+- *A stronger searcher.* This side's rough theory could leave nothing behind. In the lattice part of a stronger searcher lags among the lumps (3 in a hundred at
+  0.03, 12 at 0.1) and comes out late, little more than half of it in the hidden part. The numbers also shift with the lumps' random clocks: a second lattice
+  each gave 0.9999, 0.998, 0.986 and 0.936. So the try is sure only while the searcher is small beside what it meets.
+
+**What it shows.**
+- **J6 passes.** The base's one try and the model's lattice meet here. The look is not put in by hand as a turn. It is what the model's own well does to any small
+  packet that passes a lump.
+- **The look changes no amount.** It only turns the hidden part. The turn back makes that turn into an amount.
+- **The searcher must meet its own mix.** With a second row in any other even mix the hidden part comes out empty, and a wrong one comes out full.
+- **No fine setting.** Any turn from about 140° to 220° brings about 0.99 of the searcher, or more, into the hidden part.
+- **Chance is not needed.** At the end one part holds everything. So J7's failure, which is about how often each part comes, does not touch this.
+- **It leans on one choice of the model:** the well on the whole node, form (A′) (`00_START_HERE/MODEL_SPEC.md` §1a). Under the earlier form (A) each part had a well
+  of its own, and no lump could have moved anything from one part to another.
+- **The machine's other numbers come too:** 8 places 0.781 and 16 places 0.472, where the machine has 0.7813 and 0.4727. Four is the largest number of
+  places that one try can make sure. Three can be made sure with a third of a turn in each row, and two with a quarter.
+
+**Limits.**
+- *Set by hand:* the two rows, what they are made of, and that they stand there; the even start; the height and the number of the lumps.
+- *One look* is one passage through the hidden row. Each lump gives only an eighth of a turn, so whoever counts each lump as a look counts four. One tall lump will
+  not do: by the formulas it throws the packet back first.
+- *This is what waves do.* It is known, and has been done with light for 32 places (Bhattacharya and others, https://arxiv.org/abs/quant-ph/0110034). The machine, when it is read,
+  gives one place and no more. A wave can be read in full, and whoever may read how far each part is turned has the answer after the look alone. So
+  J6 shows that the model's well can make the look and the turn back. It does not show that the lattice does more than a wave.
+- *Each place needs its own part.* The machine holds 32 places on five yes-or-no pages. The lattice would need a node of 32 parts.
+- *Not used:* the multiplication rule of D8, only its four complex parts. *Not special:* the golden ratio. Another well on the whole size should do as well; that was
+  not tested.
+- *One line of nodes, no links.* The lumps, 0.2 to 0.6 high, are far larger than the 0.001 of the model's usual tests; the searcher is 0.001.
+- *A weak row in the table:* two places with rows of four. It gives 0.504, and 0.5 is also what comes out if nothing happens.
+- **In this folder only,** at the owner's word under J2. Nothing was written into the model.

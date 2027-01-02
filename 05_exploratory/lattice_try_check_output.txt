@@ -1,0 +1,24 @@
+THE TRY  searcher 0.001 high, two rows of four lumps 0.4 high. Of all the energy sent in, in the hidden part (three lattices each):
+   hidden in part 1: 0.99985 0.99984 0.99984   (in range);  the other three parts hold at most 0.00001
+   hidden in part 2: 0.99984 0.99984 0.99984   (in range);  the other three parts hold at most 0.00000
+   hidden in part 3: 0.99985 0.99984 0.99984   (in range);  the other three parts hold at most 0.00001
+   hidden in part 4: 0.99984 0.99984 0.99984   (in range);  the other three parts hold at most 0.00001
+   THE PASS LINE, at least 0.99 at each of the four: True  (predicted: True)
+   what comes out over what went in: 0.99985 to 0.99988 (in range);  read again 20 nodes on: differs by at most 0.000031 (in range)
+   the model's own class and step, first lattice: 0.99991;  this script's stepper 0.99985 (in range)
+   the most any of the 96 lumps holds outside its own mix afterwards: 1.5e-07 (in range)
+THE LOOK ALONE: parts 0.2500 0.2500 0.2500 0.2500 (in range);  the hidden part turned 184.2 184.2 184.2 degrees against the other three (in range)
+THE TURN BACK ALONE: parts 0.2500 0.2500 0.2500 0.2500 (in range)
+A WRONG TURN BACK, signs + - + -: parts 0.0000 0.0019 0.9962 0.0019;  the hidden part 0.00000 (in range), one wrong part 0.9962 (in range)
+A WRONG TURN BACK, signs + + - -: parts 0.0000 0.9963 0.0019 0.0019;  the hidden part 0.00000 (in range), one wrong part 0.9963 (in range)
+A WRONG TURN BACK, signs + - - +: parts 0.0000 0.0019 0.0019 0.9963;  the hidden part 0.00001 (in range), one wrong part 0.9963 (in range)
+A HIDDEN MIX with 0.232 0.477 0.178 0.114 in the four parts, a quarter of the searcher (0.2500): 0.99999 comes out in that mix (in range);  the parts then hold 0.232 0.477 0.178 0.113
+A HIDDEN MIX with 0.008 0.162 0.078 0.752 in the four parts, a quarter of the searcher (0.2500): 0.99999 comes out in that mix (in range);  the parts then hold 0.008 0.161 0.079 0.752
+THE LUMPS  1 a row, 0.4 high: 0.4622 (in range);  2 a row, 0.4 high: 0.8256 (in range);  3 a row, 0.4 high: 0.9877 (in range);  5 a row, 0.4 high: 0.9752 (in range);  6 a row, 0.4 high: 0.7695 (in range);  3 a row, 0.6 high: 1.0000 (in range);  4 a row, 0.3 high: 0.9989 (in range);  4 a row, 0.5 high: 0.9967 (in range);  6 a row, 0.2 high: 0.9896 (OUT OF RANGE)
+HOW MANY PLACES, rows of four, 0.4 high: 2: 0.5035 (in range);  3: 0.9274 (in range);  5: 0.9675 (in range);  6: 0.9064 (in range);  8: 0.7814 (in range);  16: 0.4721 (in range)
+   a smaller turn: two places, rows of two 0.4 high: 0.9991 (in range);  three places, rows of two 0.62 high: 0.9992 (in range)
+A STRONGER SEARCHER, lumps 0.4 high
+   0.01 high: the hidden part has 0.99973 of what comes out (in range);  out over in 0.9952;  the hidden lumps hold 0.00000 outside their part
+   0.03 high: the hidden part has 0.99658 of what comes out (OUT OF RANGE);  out over in 0.9679;  the hidden lumps hold 0.00003 outside their part
+   0.05 high: the hidden part has 0.97887 of what comes out (OUT OF RANGE);  out over in 0.9467;  the hidden lumps hold 0.00021 outside their part (in range)
+   0.10 high: the hidden part has 0.92963 of what comes out (OUT OF RANGE);  out over in 0.8818;  the hidden lumps hold 0.00277 outside their part (in range)
